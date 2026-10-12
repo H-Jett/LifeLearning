@@ -107,6 +107,7 @@ nav:
       - 第 27 章 · ZeRO 与 FSDP: chapters/04-distributed/27-zero-fsdp.md
       - 第 28 章 · 张量并行: chapters/04-distributed/28-tensor-parallel.md
       - 第 29 章 · 流水线并行: chapters/04-distributed/29-pipeline.md
+      - 第 30 章 · 序列、上下文与多维并行: chapters/04-distributed/30-sequence-context.md
   - 思考题参考答案:
       - 第 1 章: qa/01-prefill-decode-qa.md
       - 第 2 章: qa/02-kv-cache-qa.md
@@ -137,6 +138,7 @@ nav:
       - 第 27 章: qa/27-zero-fsdp-qa.md
       - 第 28 章: qa/28-tensor-parallel-qa.md
       - 第 29 章: qa/29-pipeline-qa.md
+      - 第 30 章: qa/30-sequence-context-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="sequence-context-parallel"></a>
+### SP / CP（序列并行 / 上下文并行）
+本书采用 Megatron 用法：SP 分片部分 token 局部激活，CP 切分输入及上下文激活，
+attention 仍需完整可见 key 的归一化。各文献可能采用不同命名，需核对算子和通信范围。
+
 <a id="pipeline-parallel"></a>
 ### Pipeline Parallelism / PP（流水线并行）
 按执行路径划分模型阶段，以 micro-batch 调度让多个阶段同时工作。

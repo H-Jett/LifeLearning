@@ -67,7 +67,8 @@
 - ✅ 第 27 章 [ZeRO 与 FSDP](chapters/04-distributed/27-zero-fsdp.md)
 - ✅ 第 28 章 [张量并行](chapters/04-distributed/28-tensor-parallel.md)
 - ✅ 第 29 章 [流水线并行](chapters/04-distributed/29-pipeline.md)
-- 🔜 第 30 章 · 序列并行、上下文并行与 3D 并行
+- ✅ 第 30 章 [序列、上下文与多维并行](chapters/04-distributed/30-sequence-context.md)
+- 🔜 第 31 章 · 专家并行
 
 ## 学习环境
 
