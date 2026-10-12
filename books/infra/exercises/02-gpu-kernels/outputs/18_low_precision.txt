@@ -1,0 +1,21 @@
+GPU=NVIDIA GeForce RTX 5090, capability=(12, 0)
+torch=2.8.0a0+5228986c39.nv25.05, triton=3.3.0
+
+case=normal, full_fp32_bytes=131072
+torch.float16      relative_L2=0.000362
+torch.bfloat16     relative_L2=0.002864
+int8               relative_L2=0.012931 scale_a=0.030834 zero_fraction_a=0.0109 input_bytes=32768
+  PTX matrix_opcodes=['mma.sync.aligned.m16n8k32.row.col.satfinite.s32.s8.s8.s32']
+fp8                relative_L2=0.036987 scale_a=0.008741 zero_fraction_a=0.0000 input_bytes=32768
+  PTX matrix_opcodes=['mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32']
+
+case=outlier, full_fp32_bytes=131072
+torch.float16      relative_L2=0.000268
+torch.bfloat16     relative_L2=0.003032
+int8               relative_L2=0.256293 scale_a=3.222472 zero_fraction_a=0.8951 input_bytes=32768
+  PTX matrix_opcodes=['mma.sync.aligned.m16n8k32.row.col.satfinite.s32.s8.s8.s32']
+fp8                relative_L2=0.027403 scale_a=0.913513 zero_fraction_a=0.0007 input_bytes=32768
+  PTX matrix_opcodes=['mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32']
+
+INT8/FP8 dot 与独立反量化 float64 参考、全零 scale 边界全部通过。
+仅静态 per-tensor 教学量化；没有性能、训练收敛、动态 scaling 或 weight-only 结论。
