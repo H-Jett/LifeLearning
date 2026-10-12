@@ -7,7 +7,7 @@
 
 - **正文**讲概念，配**真机实验**（代码在每章附录里，可直接复制运行）。
 - **术语**首次出现处有脚注，全称与解释汇总在[术语表](glossary.md)。
-- 每章末尾有"补充"小节，展开硬件/工程背景。
+- 按章节思考题复盘；附录包含源码与真实输出，部分章节另有背景补充。
 
 ## 全书大纲
 
@@ -26,7 +26,7 @@
 
 ★ = 核心目标（算子优化、框架提速、大模型训练工程）。
 
-**第一部分当前进度**：
+**全书章节进度**：
 
 - ✅ 第 1 章 [推理的两个阶段：Prefill 与 Decode](chapters/01-inference/01-prefill-decode.md)
   （含[补充 A · HBM](chapters/01-inference/A1-gpu-storage-hbm.md)、[补充 B · CUDA 同步](chapters/01-inference/A2-cuda-async-sync-benchmark.md)）
@@ -52,7 +52,7 @@
 - ✅ 第 18 章 [低精度算子：输入格式、缩放与实际 MMA](chapters/02-gpu-kernels/18-low-precision.md)
 - ✅ 第 19 章 [NVIDIA 现代 kernel 栈](chapters/02-gpu-kernels/19-modern-kernel-stack.md)
 
-第二部分正文已补齐。**下一站：第三部分 · 框架与编译优化**，从第 20 章计算图与图捕获开始。
+第二部分正文已补齐。第三部分进一步讨论框架与编译。
 
 - ✅ 第 20 章 [计算图与图捕获：CUDA Graph](chapters/03-framework/20-cuda-graph.md)
 - ✅ 第 21 章 [编译栈：从 Python 到 GPU kernel](chapters/03-framework/21-compilation.md)
@@ -61,7 +61,7 @@
 - ✅ 第 24 章 [推理框架内部](chapters/03-framework/24-engine-internals.md)
 - ✅ 第 25 章 [端到端调优实战](chapters/03-framework/25-tuning-loop.md)
 
-第三部分正文已补齐。下一站第四部分 · 分布式训练，从第 26 章 DP/DDP 开始。
+第三部分正文已补齐。第四部分将计算扩展到并行与通信。
 
 - ✅ 第 26 章 [数据并行与 DDP](chapters/04-distributed/26-ddp.md)
 - ✅ 第 27 章 [ZeRO 与 FSDP](chapters/04-distributed/27-zero-fsdp.md)
@@ -72,7 +72,7 @@
 - ✅ 第 32 章 [NCCL 与集合通信](chapters/04-distributed/32-collectives.md)
 - ✅ 第 33 章 [网络拓扑与通信调优](chapters/04-distributed/33-topology.md)
 
-第四部分正文已补齐。下一站第五部分 · 大模型训练工程，从第 34 章显存预算开始。
+第四部分正文已补齐。第五部分讨论训练工程。
 
 - ✅ 第 34 章 [训练显存预算与 offload](chapters/05-training/34-training-memory.md)
 - ✅ 第 35 章 [混合精度与 FP8 训练](chapters/05-training/35-mixed-precision.md)
@@ -83,18 +83,20 @@
 - ✅ 第 40 章 [训练框架内部](chapters/05-training/40-frameworks.md)
 - ✅ 第 41 章 [集群、启动与可观测](chapters/05-training/41-cluster-observability.md)
 
-第五部分正文已补齐。下一站第六部分 · 综合实战，从第42章推理服务开始。
+第五部分正文已补齐。第六部分通过综合项目连接各项技术。
 
 - ✅ 第 42 章 [本地推理服务综合项目](chapters/06-capstone/42-local-serving.md)
 - ✅ 第 43 章 [端到端训练综合项目](chapters/06-capstone/43-training-project.md)
 - ✅ 第 44 章 [自定义融合算子集成](chapters/06-capstone/44-fused-training.md)
 
-第六部分正文已补齐。下一站第七部分 · 拓展与面试，从第45章C++工程基础开始。
+第六部分正文已补齐。第七部分补充工程基础与面试练习。
 
 - ✅ 第 45 章 [C++与工程基础](chapters/07-extra/45-cpp-engineering.md)
 - ✅ 第 46 章 [OS与网络基础](chapters/07-extra/46-os-network.md)
 - ✅ 第 47 章 [ML与CV速览](chapters/07-extra/47-ml-cv.md)
-- 🔜 第 48 章 · AI infra 面试专题
+- ✅ 第 48 章 [AI infra面试专题](chapters/07-extra/48-interview.md)
+
+**全书48章正文、参考答案与配套实验已补齐。** 实验分为GPU/CPU功能验证、通信实测和明确标注的协议模型；生产规模、模型质量与性能结论以各章的实际范围为准。
 
 ## 学习环境
 

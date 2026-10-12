@@ -25,9 +25,9 @@ books:
     dir: books/infra
     title: 算法工程师的 Infra 入门
     subtitle: 从推理到 GPU 算子、分布式训练
-    description: 推理→算子→框架→分布式训练，每章配 RTX 5090 真机实验，力求正确。
-    status: 进行中
-    progress: 第七部分 · 已完成到第 47 章（ML/CV速览）
+    description: 推理→算子→框架→分布式训练，配 CPU/GPU 真机实验与明确范围的数学模型。
+    status: 正文已补齐
+    progress: 七部分 · 48章正文、实验与参考答案已补齐
     palette:                       # 这本书的专属配色（不与其他书重复，见构建脚本的查重）
       primary: "#0E7490"           # 青蓝：页头 / 主色
       accent: "#2AA0BF"            # 链接 hover / 强调

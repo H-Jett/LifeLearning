@@ -129,7 +129,7 @@
 | 45 | [C++与工程基础](chapters/07-extra/45-cpp-engineering.md) | const/virtual/RAII、编译与静态/动态链接、CMake目标导读 | ✅ |
 | 46 | [OS与网络基础](chapters/07-extra/46-os-network.md) | 内存/IO边界、真实atomic发布、TCP帧与sendfile | ✅ |
 | 47 | [ML与CV速览](chapters/07-extra/47-ml-cv.md) | 结构与成本导读、实际MLP梯度/卷积/patch对照 | ✅ |
-| 48 | AI infra 面试专题 | 快问快答清单 + 手撕 kernel 题集（LeetGPU/DeepML）+ 高频考点复盘 | ⬜ |
+| 48 | [AI infra面试专题](chapters/07-extra/48-interview.md) | 问答复盘、练习路线与实际strided masked softmax | ✅ |
 
 > **学完能**：应对 AI infra 岗位面试的广度问答与手撕环节；理解 infra 依赖的底层 CS / C++ 概念。
 
@@ -149,6 +149,8 @@
 - 第二、三部分互为支撑，可交叉；第四、五部分是训练主线，建议连着学。
 
 ## 调整记录
+
+- 2026-10-12：补齐第45–48章，48章正文及对应实验/答案全部完成。面试题改为基于实验的作者复习清单，不宣称招聘频率；带mask/stride题使用明确的空行约定。
 
 - 2026-10-12：补齐第42–44章综合实战，分别运行本地HTTP缓存、attention/编译训练与可微Triton融合；保留compile未叠加提速与最终融合几乎同速的结果，进入拓展与面试。
 
