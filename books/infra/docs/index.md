@@ -16,7 +16,7 @@
 
 | 部分 | 主题 | 你会获得 |
 |------|------|----------|
-| 一 | 推理与服务 | 看懂并配置高性能推理服务（🔜 进行中） |
+| 一 | 推理与服务 | 看懂并配置高性能推理服务（✅ 已完成） |
 | 二 | GPU 架构与算子优化 ★ | 手写/优化算子（reduction/gemm/scan…），用 profiler 定位瓶颈 |
 | 三 | 框架与编译优化 ★ | 用 torch.compile / CUDA Graph 调优真实模型 |
 | 四 | 分布式训练：并行与通信 | 设计并行策略（含 MoE），判断并调优通信瓶颈 |
@@ -44,6 +44,8 @@
 - ✅ 第 10 章 [GPU 架构深入](chapters/02-gpu-kernels/10-gpu-arch.md)
 - ✅ 第 11 章 [CUDA 编程模型](chapters/02-gpu-kernels/11-cuda-model.md)
 - ✅ 第 12 章 [性能分析（Nsight / torch.profiler）](chapters/02-gpu-kernels/12-profiling.md)
+- ✅ 第 13 章 [算子优化基本功：布局、资源与分支](chapters/02-gpu-kernels/13-kernel-basics.md)
+- 🔜 第 14 章 · 手撕经典 kernel ①（reduction / softmax / layernorm / elementwise）
 
 ## 学习环境
 

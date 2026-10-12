@@ -312,3 +312,28 @@ Ampere 起 Tensor Core 的一种精度：19 位有效，介于 fp32 与 bf16 之
 测量程序性能的工具。GPU 三层：**torch.profiler**（框架/kernel 级时间，最易用）、
 **Nsight Systems / nsys**（系统时间线与 trace）、**Nsight Compute / ncu**（单 kernel 硬件计数器，
 需性能计数器权限，容器里常报 `ERR_NVGPUCTRPERM`）。
+
+<a id="bank-conflict"></a>
+### Bank conflict（共享内存 bank 冲突）
+同一 warp 的一次 shared memory 请求访问同 bank 的不同地址时，需要拆分处理。
+标量 32 位模型下，连续 word 映射到连续 bank；同地址读取可以广播。→ 第 13 章
+
+<a id="padding"></a>
+### Padding（布局补齐）
+在物理布局里加入额外空间以改变行跨度或满足对齐要求。
+例如 float32 tile 从 32×32 改为 32×33，可消除本章标量按列读取模型的 bank 冲突。→ 第 13 章
+
+<a id="swizzling"></a>
+### Swizzling（地址重排）
+对逻辑坐标到物理存储位置的映射做置换，使目标访问模式分散到不同 bank。
+读写必须使用一致映射；具体硬件格式有额外约束。→ 第 13、19 章
+
+<a id="vectorized-access"></a>
+### Vectorized memory access（向量化访存）
+一条线程访存指令处理多个元素，例如满足对齐与边界要求时使用 `float4`。
+可能减少指令数，但不减少数学上必需的字节，且可能增加寄存器压力。→ 第 13 章
+
+<a id="register-spill"></a>
+### Register spill（寄存器溢出）
+编译器因寄存器资源不足，把部分活跃值放到其他存储中。
+本书 CUDA 12.9 实验的通常路径是线程私有 local memory；它位于 device memory 并受缓存影响。→ 第 13 章

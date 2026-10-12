@@ -27,7 +27,7 @@ books:
     subtitle: 从推理到 GPU 算子、分布式训练
     description: 推理→算子→框架→分布式训练，每章配 RTX 5090 真机实验，力求正确。
     status: 进行中
-    progress: 第二部分 · 已完成到第 12 章（性能分析）
+    progress: 第二部分 · 已完成到第 13 章（算子优化基本功）
     palette:                       # 这本书的专属配色（不与其他书重复，见构建脚本的查重）
       primary: "#0E7490"           # 青蓝：页头 / 主色
       accent: "#2AA0BF"            # 链接 hover / 强调

@@ -39,8 +39,8 @@
 | 10 | GPU 架构深入 | SM / warp / Tensor Core / roofline / Brent's Theorem | ✅ |
 | 11 | CUDA 编程模型 | grid/block/thread、shared memory、访存合并 | ✅ |
 | 12 | 性能分析 | Nsight Systems/Compute、用 roofline 定位瓶颈 | ✅ |
-| 13 | 算子优化基本功 | bank conflict + padding/swizzling、occupancy、向量化读取、register spill、warp divergence | 🔜 |
-| 14 | 手撕经典 kernel ① | reduction / softmax / layernorm / elementwise（消除 warp divergence） | ⬜ |
+| 13 | [算子优化基本功](chapters/02-gpu-kernels/13-kernel-basics.md) | bank conflict + padding/swizzling、occupancy、向量化读取、register spill、warp divergence | ✅ |
+| 14 | 手撕经典 kernel ① | reduction / softmax / layernorm / elementwise（消除 warp divergence） | 🔜 |
 | 15 | 手撕经典 kernel ② | sgemm（tiling/split-K）、transpose、scan / stream compaction、top-k（bitonic） | ⬜ |
 | 16 | Triton 实战 | 手写高性能融合算子 | ⬜ |
 | 17 | FlashAttention 拆解 | IO-aware、online softmax、tiling；三个版本；手撕简版 | ⬜ |
@@ -149,6 +149,8 @@
 - 第二、三部分互为支撑，可交叉；第四、五部分是训练主线，建议连着学。
 
 ## 调整记录
+
+- 2026-10-12：完成第 13 章；区分地址模型、编译资源统计与 GPU 实测，下一章进入经典 kernel。
 
 - 2026-07-16：初版（五部分）。
 - 2026-07-16：面向大模型训练加厚——第四部分补 MoE 与通信调优；新增第五部分「训练工程与规模化」；实战加 MFU 章。
