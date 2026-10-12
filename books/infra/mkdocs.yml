@@ -90,6 +90,7 @@ nav:
       - 第 14 章 · 手撕经典 kernel ①: chapters/02-gpu-kernels/14-row-kernels.md
       - 第 15 章 · 手撕经典 kernel ②: chapters/02-gpu-kernels/15-matrix-scan.md
       - 第 16 章 · Triton 实战: chapters/02-gpu-kernels/16-triton-practice.md
+      - 第 17 章 · FlashAttention 拆解: chapters/02-gpu-kernels/17-flash-attention.md
   - 思考题参考答案:
       - 第 1 章: qa/01-prefill-decode-qa.md
       - 第 2 章: qa/02-kv-cache-qa.md
@@ -107,6 +108,7 @@ nav:
       - 第 14 章: qa/14-row-kernels-qa.md
       - 第 15 章: qa/15-matrix-scan-qa.md
       - 第 16 章: qa/16-triton-practice-qa.md
+      - 第 17 章: qa/17-flash-attention-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

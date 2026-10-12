@@ -43,8 +43,8 @@
 | 14 | [手撕经典 kernel ①](chapters/02-gpu-kernels/14-row-kernels.md) | reduction / softmax / layernorm / elementwise；边界与精度验证 | ✅ |
 | 15 | [手撕经典 kernel ②](chapters/02-gpu-kernels/15-matrix-scan.md) | sgemm（tiling/split-K）、transpose、scan / stream compaction、top-k（bitonic） | ✅ |
 | 16 | [Triton 实战](chapters/02-gpu-kernels/16-triton-practice.md) | 手写 residual + RMSNorm 前向融合，处理 stride 与调优 | ✅ |
-| 17 | FlashAttention 拆解 | IO-aware、online softmax、tiling；三个版本；手撕简版 | 🔜 |
-| 18 | 低精度算子 | Tensor Core、INT8/FP8 GEMM | ⬜ |
+| 17 | [FlashAttention 拆解](chapters/02-gpu-kernels/17-flash-attention.md) | IO-aware、online softmax、tiling；三个论文版本；手撕简版前向 | ✅ |
+| 18 | 低精度算子 | Tensor Core、INT8/FP8 GEMM | 🔜 |
 | 19 | Nvidia 现代 kernel 栈 | TMA、CUTLASS、CuTe DSL、warp specialization | ⬜ |
 
 > **学完能**：读懂并手写/优化一个 CUDA/Triton 算子（reduction/gemm/scan/topk…），会用 profiler 定位瓶颈。

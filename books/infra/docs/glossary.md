@@ -250,6 +250,11 @@ NVIDIA 官方引擎，走提前编译 (AOT) 路线：把模型编译成高度优
 
 ## GPU 架构与算子
 
+<a id="flash-attention"></a>
+### FlashAttention
+用 IO-aware tiling 与在线 softmax 等方式计算注意力，避免物化大分数/概率矩阵。
+稠密数学目标可保持不变；浮点不保证位级一致，算术复杂度也未自动变为线性。→ 第 17 章
+
 <a id="rmsnorm"></a>
 ### RMSNorm（均方根归一化）
 按输入平方均值的平方根归一化并缩放，不减均值；eps 与累积精度属于具体计算约定。→ 第 16 章
