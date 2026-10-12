@@ -1,5 +1,17 @@
 # 术语表 (Glossary)
 
+<a id="mlp-basic"></a>
+### MLP（多层感知机）
+线性层与非线性激活组成的网络；本书第47章用两层tanh MLP手推完整梯度。
+
+<a id="grouped-convolution"></a>
+### Grouped convolution（分组卷积）
+将输入/输出通道分组，每个输出组仅连接对应输入组。groups需整除通道，参数与direct MAC随连接范围变化。
+
+<a id="patch-embedding"></a>
+### Patch embedding（图像块嵌入）
+把图像划分为patch，将每块展平并映射到模型通道维。无重叠投影可由kernel=stride=patch大小的卷积表达。
+
 <a id="raii-abi"></a>
 ### RAII / ABI（资源生命周期 / 二进制接口）
 RAII将资源管理绑定对象生命周期；ABI约束已编译组件之间的调用、布局和运行时兼容。

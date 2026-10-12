@@ -1,0 +1,6 @@
+MLP loss=2.14008172; manual dx/dW1/db1/dW2/db2 max_error=1.110e-16; SGD matches
+Conv groups=1: output=[2, 8, 16, 16], parameters=576, direct_MACs=294912, convention_2xMAC_FLOPs=589824
+Conv groups=8: output=[2, 8, 16, 16], parameters=72, direct_MACs=36864, convention_2xMAC_FLOPs=73728
+ViT patch projection: image=[2,3,16,16], patch=4, tokens=[2, 16, 12]; flatten+linear matches; no CLS token
+Residual gradient: identity + branch Jacobian verified; not a complete ResNet or guaranteed stable deep network
+全部为随机小张量CPU功能实验；未训练RNN/Transformer/ResNet/ViT/U-Net，未评估识别质量或运行时。
