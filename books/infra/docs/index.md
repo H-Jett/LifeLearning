@@ -57,7 +57,8 @@
 - ✅ 第 20 章 [计算图与图捕获：CUDA Graph](chapters/03-framework/20-cuda-graph.md)
 - ✅ 第 21 章 [编译栈：从 Python 到 GPU kernel](chapters/03-framework/21-compilation.md)
 - ✅ 第 22 章 [内存管理](chapters/03-framework/22-memory-management.md)
-- 🔜 第 23 章 · 调度与重叠
+- ✅ 第 23 章 [调度与重叠](chapters/03-framework/23-overlap.md)
+- 🔜 第 24 章 · 推理框架内部
 
 ## 学习环境
 

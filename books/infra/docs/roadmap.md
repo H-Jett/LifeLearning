@@ -60,8 +60,8 @@
 | 20 | [计算图与图捕获](chapters/03-framework/20-cuda-graph.md) | eager vs graph、CUDA Graph 发射开销与地址约束 | ✅ |
 | 21 | [编译栈](chapters/03-framework/21-compilation.md) | torch.compile / TorchInductor 原理，XLA/TVM 概览 | ✅ |
 | 22 | [内存管理](chapters/03-framework/22-memory-management.md) | caching allocator、碎片、显存复用与生命周期 | ✅ |
-| 23 | 调度与重叠 | 算子调度、H2D/D2H 重叠、多流 | 🔜 |
-| 24 | 推理框架内部 | vLLM/SGLang 的 scheduler / block manager（源码级） | ⬜ |
+| 23 | [调度与重叠](chapters/03-framework/23-overlap.md) | H2D、计算、多流依赖与双缓冲 | ✅ |
+| 24 | 推理框架内部 | vLLM/SGLang 的 scheduler / block manager（源码级） | 🔜 |
 | 25 | 端到端调优实战 | profile → 定位 → 优化 → 复测 | ⬜ |
 
 > **学完能**：用 torch.compile / CUDA Graph / allocator 调优真实模型，并能读框架源码。
