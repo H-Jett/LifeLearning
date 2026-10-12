@@ -94,8 +94,8 @@
 | 章 | 主题 | 一句话学到什么 | 状态 |
 |----|------|----------------|------|
 | 34 | [训练显存预算与 offload](chapters/05-training/34-training-memory.md) | 状态预算、重计算与 CPU 保存张量真机对照 | ✅ |
-| 35 | 混合精度与 FP8 训练 | bf16/fp16、loss scaling、Transformer Engine | 🔜 |
-| 36 | 数据管线与 IO | TB 级加载、sequence packing、shuffle、吞吐、数据混配 | ⬜ |
+| 35 | [混合精度与 FP8 训练](chapters/05-training/35-mixed-precision.md) | AMP/scaler 与实际 TE FP8 前后向误差 | ✅ |
+| 36 | 数据管线与 IO | TB 级加载、sequence packing、shuffle、吞吐、数据混配 | 🔜 |
 | 37 | 分布式 checkpoint 与容错/弹性 | async/sharded ckpt、auto-resume、straggler、弹性训练 | ⬜ |
 | 38 | 训练效率度量与扩展性 | MFU/HFU 怎么算、strong/weak scaling、瓶颈分析 | ⬜ |
 | 39 | 训练稳定性与调试 | loss spike、NaN、梯度裁剪、确定性复现 | ⬜ |

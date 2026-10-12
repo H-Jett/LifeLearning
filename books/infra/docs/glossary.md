@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="mixed-precision"></a>
+### Mixed Precision / AMP（混合精度）
+让不同算子或状态采用不同精度；autocast 与 loss scaling 责任不同。
+FP8 张量量化 scale 控制范围，GradScaler 的 loss scale 控制梯度路径，不能混为同一状态。
+
 <a id="activation-checkpointing"></a>
 ### Activation Checkpointing（激活重计算）
 保存段边界、反向按需重算内部结果，用额外计算交换显存。
