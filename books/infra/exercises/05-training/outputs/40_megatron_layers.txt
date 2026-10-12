@@ -1,0 +1,10 @@
+torch=2.8.0a0+5228986c39.nv25.05; actual Megatron Core TP2, NCCL, FP32; no performance benchmark
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+rank=1, core=0.13.0rc4, col_weight=(4, 4), row_weight=(3, 4), grad_max_error=4.768e-07; forward and SGD step passed
+rank=0, core=0.13.0rc4, col_weight=(4, 4), row_weight=(3, 4), grad_max_error=4.768e-07; forward and SGD step passed
+仅验证安装版的两个 TP Linear；无完整 Megatron/DeepSpeed/torchtitan/NeMo 训练或性能排名。
