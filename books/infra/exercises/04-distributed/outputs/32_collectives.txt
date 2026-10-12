@@ -1,0 +1,7 @@
+torch=2.8.0a0+5228986c39.nv25.05, backend=nccl, ranks=2
+SUM AllReduce == ReduceScatter + AllGather; rank-ordered shards, Broadcast and AllToAll passed
+GPU=NVIDIA GeForce RTX 5090, NCCL=(2, 26, 5)
+AllReduce 1024 bytes: median max-rank CUDA ms/op=0.0220, alg_GB/s=0.047, bus_GB/s=0.047
+AllReduce 1048576 bytes: median max-rank CUDA ms/op=0.0378, alg_GB/s=27.740, bus_GB/s=27.740
+AllReduce 33554432 bytes: median max-rank CUDA ms/op=0.7933, alg_GB/s=42.295, bus_GB/s=42.295
+No forced NCCL algorithm/protocol; measured path is not proof of Ring/Tree or NVLink use.

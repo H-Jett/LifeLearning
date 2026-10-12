@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="collective"></a>
+### Collective（集合通信）
+参与组各 rank 配合执行的数据归约/分发操作。原语定义语义，算法和传输定义执行路径。
+SUM AllReduce 不自动求平均，rank 顺序会影响 shard 布局。
+
 <a id="moe-ep"></a>
 ### MoE / Expert Parallelism（混合专家 / 专家并行）
 router 为 token 选择稀疏专家，EP 将专家分布到设备；dispatch 送入专家，combine 还原加权输出。

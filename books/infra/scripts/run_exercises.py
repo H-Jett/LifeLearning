@@ -4,7 +4,7 @@
 运行每个练习脚本，把它的 stdout 存成输出文件，作为章节里"运行输出"的唯一真源。
 
   - 扫描 exercises/*/NN_name.py（两位数字前缀的练习，不含 plot_*）；
-  - 逐个用 `python` 跑（CUDA_VISIBLE_DEVICES=0），捕获 stdout；
+  - 逐个用 `python` 跑（默认 CUDA_VISIBLE_DEVICES=0，可用 INFRA_EXERCISE_DEVICES 覆盖），捕获 stdout；
   - 存到 exercises/PART/outputs/NN_name.txt；
   - 失败时把 stderr 末尾也追加进日志，方便排查。
 
@@ -13,6 +13,7 @@
 用法：
   python scripts/run_exercises.py                # 跑全部
   python scripts/run_exercises.py 03 07          # 只跑编号 03、07
+  INFRA_EXERCISE_DEVICES=0,1 python scripts/run_exercises.py 32  # 双 GPU 集合通信
 """
 
 import os
@@ -28,7 +29,8 @@ TIMEOUT = 600  # 每个练习最多跑 10 分钟
 def main():
     only = set(sys.argv[1:])  # 可选：只跑指定编号，如 "03"
     targets = sorted(glob.glob(os.path.join(REPO, "exercises", "*", "[0-9][0-9]_*.py")))
-    env = dict(os.environ, CUDA_VISIBLE_DEVICES="0", PYTHONWARNINGS="ignore")
+    env = dict(os.environ, CUDA_VISIBLE_DEVICES=os.environ.get("INFRA_EXERCISE_DEVICES", "0"),
+               PYTHONWARNINGS="ignore")
     print(f"共 {len(targets)} 个练习待运行\n")
 
     for py in targets:

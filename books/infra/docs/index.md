@@ -69,7 +69,8 @@
 - ✅ 第 29 章 [流水线并行](chapters/04-distributed/29-pipeline.md)
 - ✅ 第 30 章 [序列、上下文与多维并行](chapters/04-distributed/30-sequence-context.md)
 - ✅ 第 31 章 [专家并行](chapters/04-distributed/31-moe.md)
-- 🔜 第 32 章 · NCCL 与集合通信
+- ✅ 第 32 章 [NCCL 与集合通信](chapters/04-distributed/32-collectives.md)
+- 🔜 第 33 章 · 网络拓扑与通信调优
 
 ## 学习环境
 

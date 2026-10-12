@@ -80,8 +80,8 @@
 | 29 | [流水线并行 (PP)](chapters/04-distributed/29-pipeline.md) | 两进程激活/梯度传递、micro-batch 与 bubble | ✅ |
 | 30 | [序列 / 上下文 / 3D 并行](chapters/04-distributed/30-sequence-context.md) | 跨分片归一化、逻辑组与 batch 责任 | ✅ |
 | 31 | [专家并行 (MoE)](chapters/04-distributed/31-moe.md) | 路由、容量、dispatch/combine 与梯度 | ✅ |
-| 32 | NCCL 与集合通信 | ring/tree AllReduce、通信原语 | 🔜 |
-| 33 | 网络拓扑与通信调优 | NVLink/NVSwitch/InfiniBand/rail、NCCL 调参、NVSHMEM/PGAS | ⬜ |
+| 32 | [NCCL 与集合通信](chapters/04-distributed/32-collectives.md) | 双 GPU 原语、AllReduce 实测与带宽口径 | ✅ |
+| 33 | 网络拓扑与通信调优 | NVLink/NVSwitch/InfiniBand/rail、NCCL 调参、NVSHMEM/PGAS | 🔜 |
 
 > **学完能**：为一个大模型设计并行策略，判断瓶颈在通信还是计算，并会调通信。
 
