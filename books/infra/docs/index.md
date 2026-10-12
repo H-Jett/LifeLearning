@@ -47,7 +47,8 @@
 - ✅ 第 13 章 [算子优化基本功：布局、资源与分支](chapters/02-gpu-kernels/13-kernel-basics.md)
 - ✅ 第 14 章 [手撕经典 kernel ①（reduction / softmax / layernorm / elementwise）](chapters/02-gpu-kernels/14-row-kernels.md)
 - ✅ 第 15 章 [手撕经典 kernel ②](chapters/02-gpu-kernels/15-matrix-scan.md)
-- 🔜 第 16 章 · Triton 实战
+- ✅ 第 16 章 [Triton 实战：Residual + RMSNorm 融合](chapters/02-gpu-kernels/16-triton-practice.md)
+- 🔜 第 17 章 · FlashAttention 拆解
 
 ## 学习环境
 

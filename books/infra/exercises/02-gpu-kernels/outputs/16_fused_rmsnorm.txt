@@ -1,0 +1,12 @@
+GPU=NVIDIA GeForce RTX 5090, torch=2.8.0a0+5228986c39.nv25.05, triton=3.3.0
+N=1, x_stride=(1, 1): correctness + input-preservation passed
+N=1, x_stride=(2, 2): correctness + input-preservation passed
+N=33, x_stride=(33, 1): correctness + input-preservation passed
+N=33, x_stride=(66, 2): correctness + input-preservation passed
+N=781, x_stride=(781, 1): correctness + input-preservation passed
+N=781, x_stride=(1562, 2): correctness + input-preservation passed
+
+M=4096,连续 float32；cold 秒包含调优/编译，warm 为 Graph GPU 时间
+N=1024 best=num_warps: 1, num_ctas: 1, num_stages: 3, maxnreg: None cold_s=0.558 torch_ms=0.037962 fused_ms=0.010135 ratio=3.746
+N=4096 best=num_warps: 8, num_ctas: 1, num_stages: 3, maxnreg: None cold_s=0.746 torch_ms=0.317030 fused_ms=0.115631 ratio=2.742
+验证的是同一 FP32 公式的前向；没有训练反向、torch.compile 对照或生产形状覆盖。

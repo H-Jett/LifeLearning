@@ -89,6 +89,7 @@ nav:
       - 第 13 章 · 算子优化基本功: chapters/02-gpu-kernels/13-kernel-basics.md
       - 第 14 章 · 手撕经典 kernel ①: chapters/02-gpu-kernels/14-row-kernels.md
       - 第 15 章 · 手撕经典 kernel ②: chapters/02-gpu-kernels/15-matrix-scan.md
+      - 第 16 章 · Triton 实战: chapters/02-gpu-kernels/16-triton-practice.md
   - 思考题参考答案:
       - 第 1 章: qa/01-prefill-decode-qa.md
       - 第 2 章: qa/02-kv-cache-qa.md
@@ -105,6 +106,7 @@ nav:
       - 第 13 章: qa/13-kernel-basics-qa.md
       - 第 14 章: qa/14-row-kernels-qa.md
       - 第 15 章: qa/15-matrix-scan-qa.md
+      - 第 16 章: qa/16-triton-practice-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

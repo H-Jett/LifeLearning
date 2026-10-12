@@ -42,8 +42,8 @@
 | 13 | [算子优化基本功](chapters/02-gpu-kernels/13-kernel-basics.md) | bank conflict + padding/swizzling、occupancy、向量化读取、register spill、warp divergence | ✅ |
 | 14 | [手撕经典 kernel ①](chapters/02-gpu-kernels/14-row-kernels.md) | reduction / softmax / layernorm / elementwise；边界与精度验证 | ✅ |
 | 15 | [手撕经典 kernel ②](chapters/02-gpu-kernels/15-matrix-scan.md) | sgemm（tiling/split-K）、transpose、scan / stream compaction、top-k（bitonic） | ✅ |
-| 16 | Triton 实战 | 手写高性能融合算子 | 🔜 |
-| 17 | FlashAttention 拆解 | IO-aware、online softmax、tiling；三个版本；手撕简版 | ⬜ |
+| 16 | [Triton 实战](chapters/02-gpu-kernels/16-triton-practice.md) | 手写 residual + RMSNorm 前向融合，处理 stride 与调优 | ✅ |
+| 17 | FlashAttention 拆解 | IO-aware、online softmax、tiling；三个版本；手撕简版 | 🔜 |
 | 18 | 低精度算子 | Tensor Core、INT8/FP8 GEMM | ⬜ |
 | 19 | Nvidia 现代 kernel 栈 | TMA、CUTLASS、CuTe DSL、warp specialization | ⬜ |
 
