@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="pgas"></a>
+### PGAS / NVSHMEM（分区全局地址空间）
+PGAS 暴露跨参与者的分区共享地址空间。NVSHMEM 面向 GPU 远端访问，
+对称对象、目标 PE、操作完成与可见性均需按 API 协议处理。
+
 <a id="collective"></a>
 ### Collective（集合通信）
 参与组各 rank 配合执行的数据归约/分发操作。原语定义语义，算法和传输定义执行路径。

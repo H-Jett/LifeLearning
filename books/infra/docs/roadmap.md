@@ -81,7 +81,7 @@
 | 30 | [序列 / 上下文 / 3D 并行](chapters/04-distributed/30-sequence-context.md) | 跨分片归一化、逻辑组与 batch 责任 | ✅ |
 | 31 | [专家并行 (MoE)](chapters/04-distributed/31-moe.md) | 路由、容量、dispatch/combine 与梯度 | ✅ |
 | 32 | [NCCL 与集合通信](chapters/04-distributed/32-collectives.md) | 双 GPU 原语、AllReduce 实测与带宽口径 | ✅ |
-| 33 | 网络拓扑与通信调优 | NVLink/NVSwitch/InfiniBand/rail、NCCL 调参、NVSHMEM/PGAS | 🔜 |
+| 33 | [网络拓扑与通信调优](chapters/04-distributed/33-topology.md) | 真机 PCIe/P2P 查询、rail 调参、NVSHMEM/PGAS 导读 | ✅ |
 
 > **学完能**：为一个大模型设计并行策略，判断瓶颈在通信还是计算，并会调通信。
 
@@ -93,7 +93,7 @@
 
 | 章 | 主题 | 一句话学到什么 | 状态 |
 |----|------|----------------|------|
-| 34 | 训练显存预算与 offload | 手算 params+grads+optim+activations，recompute / CPU/ZeRO-offload | ⬜ |
+| 34 | 训练显存预算与 offload | 手算 params+grads+optim+activations，recompute / CPU/ZeRO-offload | 🔜 |
 | 35 | 混合精度与 FP8 训练 | bf16/fp16、loss scaling、Transformer Engine | ⬜ |
 | 36 | 数据管线与 IO | TB 级加载、sequence packing、shuffle、吞吐、数据混配 | ⬜ |
 | 37 | 分布式 checkpoint 与容错/弹性 | async/sharded ckpt、auto-resume、straggler、弹性训练 | ⬜ |
@@ -149,6 +149,8 @@
 - 第二、三部分互为支撑，可交叉；第四、五部分是训练主线，建议连着学。
 
 ## 调整记录
+
+- 2026-10-12：补齐第四部分第 26–33 章；区分两进程训练验证、单进程数学模型、双 GPU NCCL 实测与只读拓扑查询，进入训练工程。
 
 - 2026-10-12：补齐第三部分第 20–25 章，分别验证 Graph、编译、内存、多流与模型前向；框架源码使用固定 tag，进入分布式训练。
 

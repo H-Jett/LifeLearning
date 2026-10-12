@@ -70,7 +70,9 @@
 - ✅ 第 30 章 [序列、上下文与多维并行](chapters/04-distributed/30-sequence-context.md)
 - ✅ 第 31 章 [专家并行](chapters/04-distributed/31-moe.md)
 - ✅ 第 32 章 [NCCL 与集合通信](chapters/04-distributed/32-collectives.md)
-- 🔜 第 33 章 · 网络拓扑与通信调优
+- ✅ 第 33 章 [网络拓扑与通信调优](chapters/04-distributed/33-topology.md)
+
+第四部分正文已补齐。下一站第五部分 · 大模型训练工程，从第 34 章显存预算开始。
 
 ## 学习环境
 
