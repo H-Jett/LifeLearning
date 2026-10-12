@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="sequence-packing"></a>
+### Sequence Packing（序列打包）
+将多条序列排入容量块以减少 padding；是否隔离文档由训练目标决定。
+attention、位置、target mask 和有效目标分母都需匹配，槽位利用率不等于端到端速度。
+
 <a id="mixed-precision"></a>
 ### Mixed Precision / AMP（混合精度）
 让不同算子或状态采用不同精度；autocast 与 loss scaling 责任不同。
