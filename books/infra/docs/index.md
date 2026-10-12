@@ -92,7 +92,8 @@
 第六部分正文已补齐。下一站第七部分 · 拓展与面试，从第45章C++工程基础开始。
 
 - ✅ 第 45 章 [C++与工程基础](chapters/07-extra/45-cpp-engineering.md)
-- 🔜 第 46 章 · OS与网络基础
+- ✅ 第 46 章 [OS与网络基础](chapters/07-extra/46-os-network.md)
+- 🔜 第 47 章 · ML与CV速览
 
 ## 学习环境
 

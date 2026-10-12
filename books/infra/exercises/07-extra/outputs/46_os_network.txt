@@ -1,0 +1,6 @@
+TCP length frames: sizes=[13, 15]; restored exactly across 5-byte sends/3-byte reads
+Linux sendfile: bytes=1048576, syscall_calls=1; SHA256 matches source
+recv次数是本应用读取次数，不是TCP包数；loopback无物理NIC吞吐结论
+release/acquire published=42 atomic_bool_is_lock_free=true
+fsync实际调用；未做掉电持久性、CPU缓存层级、弱内存架构或lock-free算法性能测试。
+产物保留在 .exercise-artifacts/46-network/ 新子目录。

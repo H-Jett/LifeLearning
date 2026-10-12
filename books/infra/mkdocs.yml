@@ -129,6 +129,7 @@ nav:
   - 第七部分 · 拓展与面试:
       - chapters/07-extra/00-intro.md
       - 第 45 章 · C++与工程基础: chapters/07-extra/45-cpp-engineering.md
+      - 第 46 章 · OS与网络基础: chapters/07-extra/46-os-network.md
   - 思考题参考答案:
       - 第 1 章: qa/01-prefill-decode-qa.md
       - 第 2 章: qa/02-kv-cache-qa.md
@@ -175,6 +176,7 @@ nav:
       - 第 43 章: qa/43-training-project-qa.md
       - 第 44 章: qa/44-fused-training-qa.md
       - 第 45 章: qa/45-cpp-engineering-qa.md
+      - 第 46 章: qa/46-os-network-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改
