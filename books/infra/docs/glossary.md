@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="gradient-clipping"></a>
+### Gradient Clipping（梯度裁剪）
+按定义限制梯度量级。全局范数、逐参数范数和逐元素截断不是同一种操作。
+混合精度先unscale，分片训练还需唯一完整梯度集合的范数语义。
+
 <a id="mfu-hfu"></a>
 ### MFU / HFU（模型 / 硬件FLOPs效率）
 本书采用PaLM口径：MFU计必要模型前后向，HFU估算还计重计算等执行。
