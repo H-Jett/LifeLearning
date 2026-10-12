@@ -64,7 +64,8 @@
 第三部分正文已补齐。下一站第四部分 · 分布式训练，从第 26 章 DP/DDP 开始。
 
 - ✅ 第 26 章 [数据并行与 DDP](chapters/04-distributed/26-ddp.md)
-- 🔜 第 27 章 · ZeRO 与 FSDP
+- ✅ 第 27 章 [ZeRO 与 FSDP](chapters/04-distributed/27-zero-fsdp.md)
+- 🔜 第 28 章 · 张量并行
 
 ## 学习环境
 
