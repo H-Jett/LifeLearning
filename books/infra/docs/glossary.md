@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="activation-checkpointing"></a>
+### Activation Checkpointing（激活重计算）
+保存段边界、反向按需重算内部结果，用额外计算交换显存。
+需保持重跑函数和随机语义；与故障恢复的训练状态 checkpoint 不同。
+
 <a id="pgas"></a>
 ### PGAS / NVSHMEM（分区全局地址空间）
 PGAS 暴露跨参与者的分区共享地址空间。NVSHMEM 面向 GPU 远端访问，

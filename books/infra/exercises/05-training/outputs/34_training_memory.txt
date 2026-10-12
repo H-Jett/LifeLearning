@@ -1,0 +1,7 @@
+torch=2.8.0a0+5228986c39.nv25.05, GPU=NVIDIA GeForce RTX 5090, dtype=float32
+eager: param_bytes=12607488, optimizer_GPU_tensor_bytes=25214976, start_allocated_MiB=56.320, peak_allocated_MiB=180.321, median_wall_ms=3.678
+checkpoint: param_bytes=12607488, optimizer_GPU_tensor_bytes=25214976, start_allocated_MiB=56.320, peak_allocated_MiB=99.324, median_wall_ms=6.490
+checkpoint: same-seed dropout loss, gradients and Adam update match eager
+save_on_cpu: param_bytes=12607488, optimizer_GPU_tensor_bytes=25214976, start_allocated_MiB=56.320, peak_allocated_MiB=83.343, median_wall_ms=8.650
+save_on_cpu: same-seed dropout loss, gradients and Adam update match eager
+峰值为 PyTorch allocated，非进程总显存；CPU 主机占用未测。没有分布式/offloaded optimizer。

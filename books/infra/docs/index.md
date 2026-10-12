@@ -74,6 +74,9 @@
 
 第四部分正文已补齐。下一站第五部分 · 大模型训练工程，从第 34 章显存预算开始。
 
+- ✅ 第 34 章 [训练显存预算与 offload](chapters/05-training/34-training-memory.md)
+- 🔜 第 35 章 · 混合精度与 FP8 训练
+
 ## 学习环境
 
 - 软件：torch 2.8 (CUDA) · transformers 4.55 · numpy 1.26
