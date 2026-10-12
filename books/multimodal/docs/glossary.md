@@ -5,6 +5,9 @@
 
 ## 视觉表征基础
 
+<a id="preprocessing"></a>
+**视觉预处理（Preprocessing）** — 将原图按模型契约转为像素张量，包含颜色/通道、resize/crop、rescale与固定归一化。相同shape不保证相同视野或数值。→ 第5章
+
 <a id="patchify"></a>
 **Patchify（图像分块）** — 把图像切成固定大小（如 16×16 像素）的不重叠小块，每块作为一个 token。
 是"图像的 tokenizer"。→ 第 1 章
