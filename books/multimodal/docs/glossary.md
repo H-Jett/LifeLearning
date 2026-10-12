@@ -103,6 +103,12 @@ EVA-CLIP 是相关的图文对比训练系列。具体模型的训练阶段与�
 **VLM (Vision-Language Model，视觉语言模型)** — 能同时接受图像与文本输入的模型。
 典型结构是"视觉编码器 + 连接器 + LLM"。→ 全书
 
+<a id="q-former"></a>
+**Q-Former（Querying Transformer）** — BLIP-2连接器，使用learned queries与视觉特征交互并输出固定数目向量；其训练还包含query/text mask与多种目标，不等同于平均池化。→ 第6章
+
+<a id="cross-attention"></a>
+**Cross-attention（交叉注意力）** — query与K/V来自不同序列的attention。例如文本hidden读取视觉memory，输出位置由query序列决定。→ 第6章
+
 <a id="connector"></a>
 **连接器（Connector / Projector）** — 把视觉编码器的输出映射成 LLM 能吃的 token 的模块。
 三条主流路线：线性/MLP、Q-Former、cross-attention。→ 第 6 章

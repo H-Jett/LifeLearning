@@ -80,12 +80,16 @@ nav:
       - 第 5 章 · 预处理与分辨率: chapters/01-vision-basics/05-preprocessing.md
       - 第一部分小结: chapters/01-vision-basics/summary.md
       - 🛠 实战项目 1 · 图像 token 预算计算器: chapters/01-vision-basics/P1-token-budget.md
+  - 第二部分 · VLM架构:
+      - chapters/02-vlm-architecture/00-intro.md
+      - 第 6 章 · 连接器三条路线: chapters/02-vlm-architecture/06-connectors.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md
       - 第 2 章: qa/02-vit-qa.md
       - 第 3 章: qa/03-clip-qa.md
       - 第 4 章: qa/04-encoder-families-qa.md
       - 第 5 章: qa/05-preprocessing-qa.md
+      - 第 6 章: qa/06-connectors-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

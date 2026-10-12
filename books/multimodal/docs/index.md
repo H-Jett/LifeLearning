@@ -35,7 +35,7 @@
 | 六 | 生成方向：扩散与统一模型 | 讲清扩散每一步，跑通生成管线 |
 | 七 | 音频、全模态与实战 | 语音这条腿 + 端到端实战 |
 
-**当前进度（第一部分）**：
+**章节进度**：
 
 - ✅ 第 1 章 [图像如何变成 token](chapters/01-vision-basics/01-image-to-tokens.md)
 - ✅ 第 2 章 [ViT：把 Transformer 用到图像上](chapters/01-vision-basics/02-vit.md)
@@ -44,7 +44,8 @@
 - ✅ 第 4 章 [视觉编码器家族（CLIP / SigLIP / DINOv2 / EVA）](chapters/01-vision-basics/04-encoder-families.md)
 - ✅ 第 5 章 [预处理与分辨率](chapters/01-vision-basics/05-preprocessing.md)
 - ✅ [第一部分小结](chapters/01-vision-basics/summary.md)
-- 🔜 第 6 章 · 连接器三条路线
+- ✅ 第 6 章 [连接器三条路线](chapters/02-vlm-architecture/06-connectors.md)
+- 🔜 第 7 章 · LLaVA系
 
 ## 学习环境
 

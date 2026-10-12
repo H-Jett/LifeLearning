@@ -37,7 +37,7 @@ VLM 架构与训练范式、多模态特有的工程问题。
 
 | 章 | 主题 | 一句话学到什么 | 状态 |
 |----|------|----------------|------|
-| 6 | 连接器三条路线 | 线性/MLP projector、Q-Former、cross-attention (Flamingo) | ⬜ |
+| 6 | [连接器三条路线](chapters/02-vlm-architecture/06-connectors.md) | 通道/序列/注入接口及实际Q-Former、门控与冻结梯度 | ✅ |
 | 7 | LLaVA 系：最简架构为什么能打 | 两阶段训练 + 高质量指令数据的威力 | ⬜ |
 | 8 | 动态分辨率 | AnyRes / tiling / NaViT / 原生分辨率 + 2×2 merge | ⬜ |
 | 9 | 位置编码、多图与视频 | M-RoPE、时间维、帧采样策略 | ⬜ |
