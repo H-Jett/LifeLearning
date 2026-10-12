@@ -105,6 +105,7 @@ nav:
       - chapters/04-distributed/00-intro.md
       - 第 26 章 · 数据并行与 DDP: chapters/04-distributed/26-ddp.md
       - 第 27 章 · ZeRO 与 FSDP: chapters/04-distributed/27-zero-fsdp.md
+      - 第 28 章 · 张量并行: chapters/04-distributed/28-tensor-parallel.md
   - 思考题参考答案:
       - 第 1 章: qa/01-prefill-decode-qa.md
       - 第 2 章: qa/02-kv-cache-qa.md
@@ -133,6 +134,7 @@ nav:
       - 第 25 章: qa/25-tuning-loop-qa.md
       - 第 26 章: qa/26-ddp-qa.md
       - 第 27 章: qa/27-zero-fsdp-qa.md
+      - 第 28 章: qa/28-tensor-parallel-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

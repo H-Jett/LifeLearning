@@ -65,7 +65,8 @@
 
 - ✅ 第 26 章 [数据并行与 DDP](chapters/04-distributed/26-ddp.md)
 - ✅ 第 27 章 [ZeRO 与 FSDP](chapters/04-distributed/27-zero-fsdp.md)
-- 🔜 第 28 章 · 张量并行
+- ✅ 第 28 章 [张量并行](chapters/04-distributed/28-tensor-parallel.md)
+- 🔜 第 29 章 · 流水线并行
 
 ## 学习环境
 

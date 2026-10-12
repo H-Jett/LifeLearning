@@ -1,0 +1,5 @@
+CPU float64; mathematical shards=3; hidden sizes=[3, 2, 2]
+forward max_abs_error=4.441e-16; gradients max_abs_error=2.665e-15
+input, both weights and both biases: gradients match; repeated output bias negative case detected
+ReLU(sum(partials)) != sum(ReLU(partials)): negative example passed
+不是多进程 TP/NVLink 测试；没有通信、吞吐或显存扩展性测量。

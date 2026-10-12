@@ -76,8 +76,8 @@
 |----|------|----------------|------|
 | 26 | [数据并行 (DP / DDP)](chapters/04-distributed/26-ddp.md) | 梯度同步、bucketing、真实 CPU/Gloo 全局目标验证 | ✅ |
 | 27 | [ZeRO 与 FSDP](chapters/04-distributed/27-zero-fsdp.md) | 状态分片、Adam 等价与预算边界 | ✅ |
-| 28 | 张量并行 (TP) | 把单层矩阵切到多卡，机内 NVLink | 🔜 |
-| 29 | 流水线并行 (PP) | 按层切分、micro-batch 与 bubble | ⬜ |
+| 28 | [张量并行 (TP)](chapters/04-distributed/28-tensor-parallel.md) | 配对矩阵切分、部分和、bias 与梯度验证 | ✅ |
+| 29 | 流水线并行 (PP) | 按层切分、micro-batch 与 bubble | 🔜 |
 | 30 | 序列并行 / 上下文并行 / 3D 并行 | 长上下文切分与各并行怎么叠加 | ⬜ |
 | 31 | 专家并行 (MoE) | expert parallel、all-to-all、负载均衡 | ⬜ |
 | 32 | NCCL 与集合通信 | ring/tree AllReduce、通信原语 | ⬜ |

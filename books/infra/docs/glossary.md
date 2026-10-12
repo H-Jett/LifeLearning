@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="tensor-parallel"></a>
+### Tensor Parallelism / TP（张量并行）
+将算子张量及层内计算分片。布局决定合并方式：输出特征切片可拼接，内积部分结果需求和。
+通信与反向也必须保持布局语义。
+
 <a id="zero-fsdp"></a>
 ### ZeRO / FSDP（数据并行状态分片）
 ZeRO 逐阶段分片优化器状态、梯度和参数；全分片数据并行按需还原计算所需参数。
