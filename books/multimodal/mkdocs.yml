@@ -78,6 +78,7 @@ nav:
       - 第 3 章 · CLIP：对比学习怎么把图文对齐: chapters/01-vision-basics/03-clip.md
       - 第 4 章 · 视觉编码器家族: chapters/01-vision-basics/04-encoder-families.md
       - 第 5 章 · 预处理与分辨率: chapters/01-vision-basics/05-preprocessing.md
+      - 第一部分小结: chapters/01-vision-basics/summary.md
       - 🛠 实战项目 1 · 图像 token 预算计算器: chapters/01-vision-basics/P1-token-budget.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md

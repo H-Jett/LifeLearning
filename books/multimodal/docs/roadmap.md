@@ -24,7 +24,7 @@ VLM 架构与训练范式、多模态特有的工程问题。
 | 3 | CLIP：对比学习怎么把图文对齐 | InfoNCE / 温度 / zero-shot / 词袋式对齐的结构性上限 | ✅ |
 | 4 | [视觉编码器家族](chapters/01-vision-basics/04-encoder-families.md) | CLIP / SigLIP / DINOv2 / EVA：训练目标与输出接口 | ✅ |
 | 5 | [预处理与分辨率](chapters/01-vision-basics/05-preprocessing.md) | 实际crop视野、归一化与token预算 | ✅ |
-| — | 第一部分小结（速查） | 一页纸复习 | ⬜ |
+| — | [第一部分小结](chapters/01-vision-basics/summary.md) | 输入/输出/预算速查 | ✅ |
 | 🛠 | [**实战项目 1 · 图像 token 预算计算器**](chapters/01-vision-basics/P1-token-budget.md) | 自己复现 smart_resize、算清 token 与显存、反向求解 max_pixels（只依赖第 1 章，可提前做） | ✅ 可做 |
 
 > **学完能**：拿到任一 VLM 的 config，说清它的视觉侧在做什么、一张图会变成多少 token。

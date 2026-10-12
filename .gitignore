@@ -1,6 +1,9 @@
 # MkDocs 构建产物
 site/
 
+# 多模态练习下载/生成的示例图片缓存
+books/multimodal/assets/sample/
+
 # 练习保留的 checkpoint 等可再生成二进制产物
 .exercise-artifacts/
 

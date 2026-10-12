@@ -27,7 +27,7 @@
 
 | 部分 | 主题 | 你会获得 |
 |------|------|----------|
-| 一 | 从 LLM 到 VLM：视觉表征基础 | 看懂图像如何变成序列（🔜 进行中） |
+| 一 | 从 LLM 到 VLM：视觉表征基础 | 看懂图像如何变成序列（✅ 已补齐） |
 | 二 | VLM 架构：把视觉接进 LLM | 读懂任一 VLM 的结构与设计取舍 |
 | 三 | 多模态训练：数据与范式 | 设计一套从零到可用的训练配方 |
 | 四 | 多模态训练工程与规模化 ★ | 变长 token / 显存 / 并行 / 吞吐全打通 |
@@ -43,7 +43,8 @@
 - 🛠 [实战项目 1 · 图像 token 预算计算器](chapters/01-vision-basics/P1-token-budget.md)（可做）
 - ✅ 第 4 章 [视觉编码器家族（CLIP / SigLIP / DINOv2 / EVA）](chapters/01-vision-basics/04-encoder-families.md)
 - ✅ 第 5 章 [预处理与分辨率](chapters/01-vision-basics/05-preprocessing.md)
-- 🔜 第一部分小结
+- ✅ [第一部分小结](chapters/01-vision-basics/summary.md)
+- 🔜 第 6 章 · 连接器三条路线
 
 ## 学习环境
 
