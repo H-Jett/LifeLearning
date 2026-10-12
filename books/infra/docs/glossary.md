@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="moe-ep"></a>
+### MoE / Expert Parallelism（混合专家 / 专家并行）
+router 为 token 选择稀疏专家，EP 将专家分布到设备；dispatch 送入专家，combine 还原加权输出。
+top-k 权重、容量与丢弃策略均是模型语义，不能仅用总参数数推断实际开销。
+
 <a id="sequence-context-parallel"></a>
 ### SP / CP（序列并行 / 上下文并行）
 本书采用 Megatron 用法：SP 分片部分 token 局部激活，CP 切分输入及上下文激活，

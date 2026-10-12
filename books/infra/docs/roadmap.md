@@ -79,8 +79,8 @@
 | 28 | [张量并行 (TP)](chapters/04-distributed/28-tensor-parallel.md) | 配对矩阵切分、部分和、bias 与梯度验证 | ✅ |
 | 29 | [流水线并行 (PP)](chapters/04-distributed/29-pipeline.md) | 两进程激活/梯度传递、micro-batch 与 bubble | ✅ |
 | 30 | [序列 / 上下文 / 3D 并行](chapters/04-distributed/30-sequence-context.md) | 跨分片归一化、逻辑组与 batch 责任 | ✅ |
-| 31 | 专家并行 (MoE) | expert parallel、all-to-all、负载均衡 | 🔜 |
-| 32 | NCCL 与集合通信 | ring/tree AllReduce、通信原语 | ⬜ |
+| 31 | [专家并行 (MoE)](chapters/04-distributed/31-moe.md) | 路由、容量、dispatch/combine 与梯度 | ✅ |
+| 32 | NCCL 与集合通信 | ring/tree AllReduce、通信原语 | 🔜 |
 | 33 | 网络拓扑与通信调优 | NVLink/NVSwitch/InfiniBand/rail、NCCL 调参、NVSHMEM/PGAS | ⬜ |
 
 > **学完能**：为一个大模型设计并行策略，判断瓶颈在通信还是计算，并会调通信。
