@@ -87,7 +87,9 @@
 
 - ✅ 第 42 章 [本地推理服务综合项目](chapters/06-capstone/42-local-serving.md)
 - ✅ 第 43 章 [端到端训练综合项目](chapters/06-capstone/43-training-project.md)
-- 🔜 第 44 章 · 自定义融合算子集成
+- ✅ 第 44 章 [自定义融合算子集成](chapters/06-capstone/44-fused-training.md)
+
+第六部分正文已补齐。下一站第七部分 · 拓展与面试，从第45章C++工程基础开始。
 
 ## 学习环境
 

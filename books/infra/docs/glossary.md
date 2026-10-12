@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="custom-autograd"></a>
+### Custom autograd Function（自定义自动微分接口）
+自定义前向与backward的接入点。需按输入顺序返回梯度，并正确保存反向状态。
+一阶可用不自动意味着高阶导数、AMP、编译或导出兼容。
+
 <a id="rendezvous"></a>
 ### Rendezvous / torchrun（参与组协商 / 进程启动）
 rendezvous协调分布式worker的参与身份；torchrun在节点上创建worker并提供rank环境。

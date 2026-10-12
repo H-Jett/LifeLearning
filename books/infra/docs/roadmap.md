@@ -114,7 +114,7 @@
 |----|------|------|
 | 42 | [本地推理服务综合项目](chapters/06-capstone/42-local-serving.md)（INT8存储 + 分页KV + 连续入槽 + CUDA Graph） | ✅ |
 | 43 | [端到端训练综合项目](chapters/06-capstone/43-training-project.md)（正确性 + attention/编译实测 + checkpoint；并行/FP8扩展） | ✅ |
-| 44 | 自定义融合算子（Triton）集成进模型并测收益 | 🔜 |
+| 44 | [自定义融合算子集成](chapters/06-capstone/44-fused-training.md)（Triton前后向、梯度与完整step） | ✅ |
 
 > **学完能**：独立完成一次从瓶颈定位到落地提速的端到端优化（推理侧 + 训练侧）。
 
@@ -126,7 +126,7 @@
 
 | 章 | 主题 | 一句话学到什么 | 状态 |
 |----|------|----------------|------|
-| 45 | C++ 与工程基础 | const pointer / 虚函数继承、模板元编程、Cmake / 动静态链接、常用设计模式 | ⬜ |
+| 45 | C++ 与工程基础 | const pointer / 虚函数继承、模板元编程、Cmake / 动静态链接、常用设计模式 | 🔜 |
 | 46 | OS 与网络基础 | write-through/back、memory fence、heap/stack、lock-free、内核态/用户态、zero-copy、五层网络、三次握手 | ⬜ |
 | 47 | ML / CV 速览（拓展） | RNN/Transformer/attention；CNN 复杂度/ResNet/ViT/U-Net；forward-backward、MLP 手写 | ⬜ |
 | 48 | AI infra 面试专题 | 快问快答清单 + 手撕 kernel 题集（LeetGPU/DeepML）+ 高频考点复盘 | ⬜ |
@@ -149,6 +149,8 @@
 - 第二、三部分互为支撑，可交叉；第四、五部分是训练主线，建议连着学。
 
 ## 调整记录
+
+- 2026-10-12：补齐第42–44章综合实战，分别运行本地HTTP缓存、attention/编译训练与可微Triton融合；保留compile未叠加提速与最终融合几乎同速的结果，进入拓展与面试。
 
 - 2026-10-12：第42章落为自包含本地小attention服务，逐步验证真实KV/Graph/HTTP；不将其称为生产PagedAttention或LLM压测。综合训练章改为按证据验收的项目，不承诺未经测量的“大模型MFU拉满”。
 
