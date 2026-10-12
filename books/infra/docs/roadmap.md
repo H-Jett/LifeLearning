@@ -57,8 +57,8 @@
 
 | 章 | 主题 | 一句话学到什么 | 状态 |
 |----|------|----------------|------|
-| 20 | 计算图与图捕获 | eager vs graph、CUDA Graph 消除发射开销 | 🔜 |
-| 21 | 编译栈 | torch.compile / TorchInductor 原理，XLA/TVM 概览 | ⬜ |
+| 20 | [计算图与图捕获](chapters/03-framework/20-cuda-graph.md) | eager vs graph、CUDA Graph 发射开销与地址约束 | ✅ |
+| 21 | 编译栈 | torch.compile / TorchInductor 原理，XLA/TVM 概览 | 🔜 |
 | 22 | 内存管理 | caching allocator、碎片、显存复用 | ⬜ |
 | 23 | 调度与重叠 | 算子调度、H2D/D2H 重叠、多流 | ⬜ |
 | 24 | 推理框架内部 | vLLM/SGLang 的 scheduler / block manager（源码级） | ⬜ |

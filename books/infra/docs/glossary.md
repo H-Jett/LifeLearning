@@ -250,6 +250,11 @@ NVIDIA 官方引擎，走提前编译 (AOT) 路线：把模型编译成高度优
 
 ## GPU 架构与算子
 
+<a id="cuda-graph"></a>
+### CUDA Graph
+描述 GPU 工作与依赖并可重复执行的图，用于降低重复提交开销。基础 PyTorch capture/replay 重用捕获地址；
+不自动意味着数学 kernel 融合。→ 第 20 章
+
 <a id="tma"></a>
 ### TMA（Tensor Memory Accelerator）
 用于相应 bulk/tensor 异步数据搬运的硬件/编程机制。tensor map 描述多维布局；

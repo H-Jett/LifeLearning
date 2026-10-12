@@ -1,0 +1,6 @@
+GPU=NVIDIA GeForce RTX 5090, torch=2.8.0a0+5228986c39.nv25.05
+N=4096: copy_ 更新正确，输入/输出地址保持；新分配不更新 graph；旧结果需 clone
+  synchronized wall median: eager_us=79.484, replay_us=12.314, ratio=6.455
+N=1048576: copy_ 更新正确，输入/输出地址保持；新分配不更新 graph；旧结果需 clone
+  synchronized wall median: eager_us=81.847, replay_us=26.648, ratio=3.071
+固定同一个输入重复调用，未计 H2D/copy_/capture；不代表动态服务或训练吞吐。

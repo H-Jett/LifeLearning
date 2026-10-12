@@ -54,6 +54,9 @@
 
 第二部分正文已补齐。**下一站：第三部分 · 框架与编译优化**，从第 20 章计算图与图捕获开始。
 
+- ✅ 第 20 章 [计算图与图捕获：CUDA Graph](chapters/03-framework/20-cuda-graph.md)
+- 🔜 第 21 章 · 编译栈
+
 ## 学习环境
 
 - 软件：torch 2.8 (CUDA) · transformers 4.55 · numpy 1.26
