@@ -46,7 +46,8 @@
 - ✅ [第一部分小结](chapters/01-vision-basics/summary.md)
 - ✅ 第 6 章 [连接器三条路线](chapters/02-vlm-architecture/06-connectors.md)
 - ✅ 第 7 章 [LLaVA系](chapters/02-vlm-architecture/07-llava.md)
-- 🔜 第 8 章 · 动态分辨率
+- ✅ 第 8 章 [动态分辨率](chapters/02-vlm-architecture/08-dynamic-resolution.md)
+- 🔜 第 9 章 · 位置编码、多图与视频
 
 ## 学习环境
 

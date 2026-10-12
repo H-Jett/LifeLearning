@@ -1,0 +1,8 @@
+transformers=4.55.2; vision device=cuda; random depth=2 embed=32 output=48, eager attention
+explicit patch=14, spatial_merge=2, temporal_patch=2, pixels=[784,50176]
+input_WH=[56, 56], resized_WH=[56, 56], grid_THW=[1, 4, 4], raw_patches=16, processor_tensor=[16, 1176], merged_features=[4, 48]
+input_WH=[112, 56], resized_WH=[112, 56], grid_THW=[1, 4, 8], raw_patches=32, processor_tensor=[32, 1176], merged_features=[8, 48]
+input_WH=[224, 112], resized_WH=[224, 112], grid_THW=[1, 8, 16], raw_patches=128, processor_tensor=[128, 1176], merged_features=[32, 48]
+input_WH=[1000, 500], resized_WH=[308, 140], grid_THW=[1, 10, 22], raw_patches=220, processor_tensor=[220, 1176], merged_features=[55, 48]
+packed attention lengths=[3, 5]: block_mask max_error=2.220e-16, no_mask_error=0.767772; allowed_pairs=34, dense_shape_pairs=64
+Qwen输出为真实随机视觉塔merger特征，不是完整LLM input_ids；未评估OCR/NaViT训练/AnyRes实现或吞吐。

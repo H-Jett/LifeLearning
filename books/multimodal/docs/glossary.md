@@ -5,6 +5,9 @@
 
 ## 视觉表征基础
 
+<a id="dynamic-resolution"></a>
+**动态分辨率（Dynamic resolution）** — 视觉输入可随尺寸/预算产生不同网格或视图数量；需区分整图动态网格、tiling和packing，逐阶段计算patch与最终特征数。→ 第8章
+
 <a id="image-placeholder"></a>
 **图像占位符（Image placeholder）** — 文本序列中标识图像输入的位置；processor可能将界面的一次图像标记展开为多个模型位置，再用视觉向量替换其embedding。展开数量和顺序必须匹配特征接口。→ 第7章
 
