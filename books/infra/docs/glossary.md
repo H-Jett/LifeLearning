@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="pipeline-parallel"></a>
+### Pipeline Parallelism / PP（流水线并行）
+按执行路径划分模型阶段，以 micro-batch 调度让多个阶段同时工作。
+相邻阶段前向传激活、反向传边界梯度；同步训练需保持更新边界及 loss 权重一致。
+
 <a id="tensor-parallel"></a>
 ### Tensor Parallelism / TP（张量并行）
 将算子张量及层内计算分片。布局决定合并方式：输出特征切片可拼接，内积部分结果需求和。
