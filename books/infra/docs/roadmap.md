@@ -45,7 +45,7 @@
 | 16 | [Triton 实战](chapters/02-gpu-kernels/16-triton-practice.md) | 手写 residual + RMSNorm 前向融合，处理 stride 与调优 | ✅ |
 | 17 | [FlashAttention 拆解](chapters/02-gpu-kernels/17-flash-attention.md) | IO-aware、online softmax、tiling；三个论文版本；手撕简版前向 | ✅ |
 | 18 | [低精度算子](chapters/02-gpu-kernels/18-low-precision.md) | INT8/FP8 输入 GEMM、scale、误差与实际 MMA 路径 | ✅ |
-| 19 | Nvidia 现代 kernel 栈 | TMA、CUTLASS、CuTe DSL、warp specialization | 🔜 |
+| 19 | [NVIDIA 现代 kernel 栈](chapters/02-gpu-kernels/19-modern-kernel-stack.md) | TMA、CUTLASS、CuTe DSL、warp specialization；布局与协议模型 | ✅ |
 
 > **学完能**：读懂并手写/优化一个 CUDA/Triton 算子（reduction/gemm/scan/topk…），会用 profiler 定位瓶颈。
 
@@ -57,7 +57,7 @@
 
 | 章 | 主题 | 一句话学到什么 | 状态 |
 |----|------|----------------|------|
-| 20 | 计算图与图捕获 | eager vs graph、CUDA Graph 消除发射开销 | ⬜ |
+| 20 | 计算图与图捕获 | eager vs graph、CUDA Graph 消除发射开销 | 🔜 |
 | 21 | 编译栈 | torch.compile / TorchInductor 原理，XLA/TVM 概览 | ⬜ |
 | 22 | 内存管理 | caching allocator、碎片、显存复用 | ⬜ |
 | 23 | 调度与重叠 | 算子调度、H2D/D2H 重叠、多流 | ⬜ |
@@ -149,6 +149,8 @@
 - 第二、三部分互为支撑，可交叉；第四、五部分是训练主线，建议连着学。
 
 ## 调整记录
+
+- 2026-10-12：补齐第二部分第 14–19 章；区分 GPU kernel 实验、量化/实际 MMA、CPU 协议模型及未复现的优化路线，进入框架与编译优化。
 
 - 2026-10-12：完成第 13 章；区分地址模型、编译资源统计与 GPU 实测，下一章进入经典 kernel。
 

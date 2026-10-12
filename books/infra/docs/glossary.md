@@ -250,6 +250,16 @@ NVIDIA 官方引擎，走提前编译 (AOT) 路线：把模型编译成高度优
 
 ## GPU 架构与算子
 
+<a id="tma"></a>
+### TMA（Tensor Memory Accelerator）
+用于相应 bulk/tensor 异步数据搬运的硬件/编程机制。tensor map 描述多维布局；
+消费者读取前仍需正确完成与可见性协议。具体操作有架构约束。→ 第 19 章
+
+<a id="warp-specialization"></a>
+### Warp specialization（warp 角色分工）
+给不同 warp/warp group 分配搬运、计算、输出等角色，以协议协调共享资源；
+可能改善重叠，也增加同步与资源取舍。→ 第 19 章
+
 <a id="flash-attention"></a>
 ### FlashAttention
 用 IO-aware tiling 与在线 softmax 等方式计算注意力，避免物化大分数/概率矩阵。

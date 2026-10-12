@@ -50,7 +50,9 @@
 - ✅ 第 16 章 [Triton 实战：Residual + RMSNorm 融合](chapters/02-gpu-kernels/16-triton-practice.md)
 - ✅ 第 17 章 [FlashAttention 拆解](chapters/02-gpu-kernels/17-flash-attention.md)
 - ✅ 第 18 章 [低精度算子：输入格式、缩放与实际 MMA](chapters/02-gpu-kernels/18-low-precision.md)
-- 🔜 第 19 章 · NVIDIA 现代 kernel 栈
+- ✅ 第 19 章 [NVIDIA 现代 kernel 栈](chapters/02-gpu-kernels/19-modern-kernel-stack.md)
+
+第二部分正文已补齐。**下一站：第三部分 · 框架与编译优化**，从第 20 章计算图与图捕获开始。
 
 ## 学习环境
 
