@@ -45,7 +45,8 @@
 - ✅ 第 5 章 [预处理与分辨率](chapters/01-vision-basics/05-preprocessing.md)
 - ✅ [第一部分小结](chapters/01-vision-basics/summary.md)
 - ✅ 第 6 章 [连接器三条路线](chapters/02-vlm-architecture/06-connectors.md)
-- 🔜 第 7 章 · LLaVA系
+- ✅ 第 7 章 [LLaVA系](chapters/02-vlm-architecture/07-llava.md)
+- 🔜 第 8 章 · 动态分辨率
 
 ## 学习环境
 

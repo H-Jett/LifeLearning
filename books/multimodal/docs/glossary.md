@@ -5,6 +5,9 @@
 
 ## 视觉表征基础
 
+<a id="image-placeholder"></a>
+**图像占位符（Image placeholder）** — 文本序列中标识图像输入的位置；processor可能将界面的一次图像标记展开为多个模型位置，再用视觉向量替换其embedding。展开数量和顺序必须匹配特征接口。→ 第7章
+
 <a id="preprocessing"></a>
 **视觉预处理（Preprocessing）** — 将原图按模型契约转为像素张量，包含颜色/通道、resize/crop、rescale与固定归一化。相同shape不保证相同视野或数值。→ 第5章
 

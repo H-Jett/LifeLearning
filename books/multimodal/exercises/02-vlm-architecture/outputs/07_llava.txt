@@ -1,0 +1,7 @@
+device=cuda, transformers=4.55.2; random tiny CLIP+Llama, no weights downloaded
+vision sequence=[1, 5, 32], selected_patches=[1, 4, 32], projected=[1, 4, 32], logits=[1, 8, 64]
+manual insertion logits max_error=0.000e+00; shifted answer-only CE=4.074197; effective_targets=2
+projector_only: projector_grad_norm=6.870706; update_max vision=0.000e+00, projector=2.840e-02, language/head=0.000e+00
+projector_plus_language: projector_grad_norm=0.906312; update_max vision=0.000e+00, projector=2.979e-03, language/head=1.353e-02
+placeholder 3 vs features 4: explicit mismatch rejected PASS
+只验证接入、mask和更新范围；不是预训练LLaVA、真实caption训练或指令理解质量复现。
