@@ -59,7 +59,9 @@
 - ✅ 第 22 章 [内存管理](chapters/03-framework/22-memory-management.md)
 - ✅ 第 23 章 [调度与重叠](chapters/03-framework/23-overlap.md)
 - ✅ 第 24 章 [推理框架内部](chapters/03-framework/24-engine-internals.md)
-- 🔜 第 25 章 · 端到端调优实战
+- ✅ 第 25 章 [端到端调优实战](chapters/03-framework/25-tuning-loop.md)
+
+第三部分正文已补齐。下一站第四部分 · 分布式训练，从第 26 章 DP/DDP 开始。
 
 ## 学习环境
 

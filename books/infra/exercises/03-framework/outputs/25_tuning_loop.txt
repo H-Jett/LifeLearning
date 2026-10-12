@@ -1,0 +1,14 @@
+GPU=NVIDIA GeForce RTX 5090, torch=2.8.0a0+5228986c39.nv25.05
+batch=16, error_max=2.980e-07
+  eager median/min/max_us=(178.38599625974894, 175.87231006473303, 179.03978005051613)
+  compiled median/min/max_us=(50.58787763118744, 49.64676219969988, 52.17419937252998); ratio=3.526
+batch=512, error_max=2.682e-07
+  eager median/min/max_us=(186.02111842483282, 185.60682889074087, 186.8571201339364)
+  compiled median/min/max_us=(58.771311305463314, 58.01741033792496, 59.50649734586477); ratio=3.165
+
+五次前向的 profiler top entries（名称、调用数、self_device_us）
+eager: [('aten::mm', 10, 46.5), ('aten::tanh', 40, 37.6), ('void at::native::vectorized_elementwise_kernel<4, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>)', 40, 37.6), ('aten::mul', 40, 35.49), ('void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)', 40, 35.49)]
+compiled: [('aten::mm', 10, 46.24), ('void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)', 10, 33.57), ('void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)', 10, 12.67), ('triton_poi_fused_add_mul_tanh_0', 5, 8.45), ('triton_poi_fused_add_mul_tanh_0', 5, 8.45)]
+
+Amdahl 教学计算：优化占比0.2的部分到4倍，总提速上界=1.176
+Amdahl 数字是假设，不是此模型实测占比；计时不含编译、输入准备、网络、排队或反向。

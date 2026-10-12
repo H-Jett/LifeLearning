@@ -100,6 +100,7 @@ nav:
       - 第 22 章 · 内存管理: chapters/03-framework/22-memory-management.md
       - 第 23 章 · 调度与重叠: chapters/03-framework/23-overlap.md
       - 第 24 章 · 推理框架内部: chapters/03-framework/24-engine-internals.md
+      - 第 25 章 · 端到端调优实战: chapters/03-framework/25-tuning-loop.md
   - 思考题参考答案:
       - 第 1 章: qa/01-prefill-decode-qa.md
       - 第 2 章: qa/02-kv-cache-qa.md
@@ -125,6 +126,7 @@ nav:
       - 第 22 章: qa/22-memory-management-qa.md
       - 第 23 章: qa/23-overlap-qa.md
       - 第 24 章: qa/24-engine-internals-qa.md
+      - 第 25 章: qa/25-tuning-loop-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

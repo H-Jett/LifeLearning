@@ -62,7 +62,7 @@
 | 22 | [内存管理](chapters/03-framework/22-memory-management.md) | caching allocator、碎片、显存复用与生命周期 | ✅ |
 | 23 | [调度与重叠](chapters/03-framework/23-overlap.md) | H2D、计算、多流依赖与双缓冲 | ✅ |
 | 24 | [推理框架内部](chapters/03-framework/24-engine-internals.md) | 固定版本 vLLM/SGLang 源码与引用/COW 模型 | ✅ |
-| 25 | 端到端调优实战 | profile → 定位 → 优化 → 复测 | 🔜 |
+| 25 | [端到端调优实战](chapters/03-framework/25-tuning-loop.md) | 小模型前向 profile → 验证 → 编译 → 复测 | ✅ |
 
 > **学完能**：用 torch.compile / CUDA Graph / allocator 调优真实模型，并能读框架源码。
 
@@ -74,7 +74,7 @@
 
 | 章 | 主题 | 一句话学到什么 | 状态 |
 |----|------|----------------|------|
-| 26 | 数据并行 (DP / DDP) | 梯度同步、bucketing、AllReduce | ⬜ |
+| 26 | 数据并行 (DP / DDP) | 梯度同步、bucketing、AllReduce | 🔜 |
 | 27 | ZeRO 与 FSDP | 优化器状态/梯度/参数切分（1/2/3 级） | ⬜ |
 | 28 | 张量并行 (TP) | 把单层矩阵切到多卡，机内 NVLink | ⬜ |
 | 29 | 流水线并行 (PP) | 按层切分、micro-batch 与 bubble | ⬜ |
@@ -149,6 +149,8 @@
 - 第二、三部分互为支撑，可交叉；第四、五部分是训练主线，建议连着学。
 
 ## 调整记录
+
+- 2026-10-12：补齐第三部分第 20–25 章，分别验证 Graph、编译、内存、多流与模型前向；框架源码使用固定 tag，进入分布式训练。
 
 - 2026-10-12：补齐第二部分第 14–19 章；区分 GPU kernel 实验、量化/实际 MMA、CPU 协议模型及未复现的优化路线，进入框架与编译优化。
 
