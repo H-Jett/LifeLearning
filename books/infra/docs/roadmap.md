@@ -113,8 +113,8 @@
 | 章 | 主题 | 状态 |
 |----|------|------|
 | 42 | [本地推理服务综合项目](chapters/06-capstone/42-local-serving.md)（INT8存储 + 分页KV + 连续入槽 + CUDA Graph） | ✅ |
-| 43 | 端到端训练综合项目（正确性 + attention/编译优化 + checkpoint；并行/FP8扩展） | 🔜 |
-| 44 | 自定义融合算子（Triton）集成进模型并测收益 | ⬜ |
+| 43 | [端到端训练综合项目](chapters/06-capstone/43-training-project.md)（正确性 + attention/编译实测 + checkpoint；并行/FP8扩展） | ✅ |
+| 44 | 自定义融合算子（Triton）集成进模型并测收益 | 🔜 |
 
 > **学完能**：独立完成一次从瓶颈定位到落地提速的端到端优化（推理侧 + 训练侧）。
 

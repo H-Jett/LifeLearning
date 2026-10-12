@@ -1,0 +1,11 @@
+torch=2.8.0a0+5228986c39.nv25.05, GPU=NVIDIA GeForce RTX 5090; B=4 S=128 D=128 H=4; BF16 autocast
+math eager: observed SDPA operators=['aten::_scaled_dot_product_attention_math', 'aten::scaled_dot_product_attention']
+math eager: first checked train step seconds=0.414, median wall ms/step=2.0938, start_allocated_MiB=17.255, peak_allocated_MiB=22.794
+flash eager vs BF16 math: relL2 output/grad/updated weights=[0.0005669993697665632, 0.002263882430270314, 1.9211311652611585e-08]
+flash eager: observed SDPA operators=['aten::_scaled_dot_product_flash_attention', 'aten::_scaled_dot_product_flash_attention_backward', 'aten::scaled_dot_product_attention']
+flash eager: first checked train step seconds=0.022, median wall ms/step=1.5555, start_allocated_MiB=17.255, peak_allocated_MiB=20.523
+flash compile vs BF16 math: relL2 output/grad/updated weights=[0.00061967340297997, 0.0023733845446258783, 1.9979557563942762e-08]
+flash compile: observed SDPA operators=['aten::_scaled_dot_product_flash_attention', 'aten::_scaled_dot_product_flash_attention_backward']
+flash compile: first checked train step seconds=6.793, median wall ms/step=1.6053, start_allocated_MiB=17.255, peak_allocated_MiB=20.398
+optimized path BytesIO restore: next two fixed-batch SGD steps match; max weight error=0.000e+00
+单GPU小block；无真实语言模型数据、质量、分布式/FP8组合、故障持久性或MFU结论。
