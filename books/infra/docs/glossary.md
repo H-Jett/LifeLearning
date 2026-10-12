@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="raii-abi"></a>
+### RAII / ABI（资源生命周期 / 二进制接口）
+RAII将资源管理绑定对象生命周期；ABI约束已编译组件之间的调用、布局和运行时兼容。
+所有权、异步使用完成与跨语言接口是不同责任，不能只凭一个指针判断。
+
 <a id="custom-autograd"></a>
 ### Custom autograd Function（自定义自动微分接口）
 自定义前向与backward的接入点。需按输入顺序返回梯度，并正确保存反向状态。

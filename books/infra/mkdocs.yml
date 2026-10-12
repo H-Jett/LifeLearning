@@ -126,6 +126,9 @@ nav:
       - 第 42 章 · 本地推理服务综合项目: chapters/06-capstone/42-local-serving.md
       - 第 43 章 · 端到端训练综合项目: chapters/06-capstone/43-training-project.md
       - 第 44 章 · 自定义融合算子集成: chapters/06-capstone/44-fused-training.md
+  - 第七部分 · 拓展与面试:
+      - chapters/07-extra/00-intro.md
+      - 第 45 章 · C++与工程基础: chapters/07-extra/45-cpp-engineering.md
   - 思考题参考答案:
       - 第 1 章: qa/01-prefill-decode-qa.md
       - 第 2 章: qa/02-kv-cache-qa.md
@@ -171,6 +174,7 @@ nav:
       - 第 42 章: qa/42-local-serving-qa.md
       - 第 43 章: qa/43-training-project-qa.md
       - 第 44 章: qa/44-fused-training-qa.md
+      - 第 45 章: qa/45-cpp-engineering-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

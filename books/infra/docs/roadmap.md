@@ -126,8 +126,8 @@
 
 | 章 | 主题 | 一句话学到什么 | 状态 |
 |----|------|----------------|------|
-| 45 | C++ 与工程基础 | const pointer / 虚函数继承、模板元编程、Cmake / 动静态链接、常用设计模式 | 🔜 |
-| 46 | OS 与网络基础 | write-through/back、memory fence、heap/stack、lock-free、内核态/用户态、zero-copy、五层网络、三次握手 | ⬜ |
+| 45 | [C++与工程基础](chapters/07-extra/45-cpp-engineering.md) | const/virtual/RAII、编译与静态/动态链接、CMake目标导读 | ✅ |
+| 46 | OS 与网络基础 | write-through/back、memory fence、heap/stack、lock-free、内核态/用户态、zero-copy、五层网络、三次握手 | 🔜 |
 | 47 | ML / CV 速览（拓展） | RNN/Transformer/attention；CNN 复杂度/ResNet/ViT/U-Net；forward-backward、MLP 手写 | ⬜ |
 | 48 | AI infra 面试专题 | 快问快答清单 + 手撕 kernel 题集（LeetGPU/DeepML）+ 高频考点复盘 | ⬜ |
 
