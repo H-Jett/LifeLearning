@@ -1,0 +1,16 @@
+GPU=NVIDIA GeForce RTX 5090, torch=2.8.0a0+5228986c39.nv25.05, triton=3.3.0
+正确性：行长 1/31/33/781/1024/4097，随机/常数/极端有限输入
+全部通过；不覆盖 NaN/Inf、反向、非连续输入或空行。
+
+CUDA Graph 7轮×100次；固定地址，float32，行数=4096
+cols operation     torch_ms   triton_ms   torch/triton
+ 781 sum            0.003612    0.002831          1.276
+ 781 softmax        0.006536    0.006028          1.084
+ 781 layernorm      0.030490    0.007378          4.132
+ 781 relu_affine    0.015535    0.006599          2.354
+4096 sum            0.011552    0.010922          1.058
+4096 softmax        0.074434    0.073334          1.015
+4096 layernorm      0.074623    0.069366          1.076
+4096 relu_affine    0.190814    0.073521          2.595
+PyTorch 内置 sum/softmax/LayerNorm 已有优化；relu_affine 基线是多个 eager 算子。
+Graph 排除了逐次 Python 提交间隙；不表示 eager 端到端速度或训练反向速度。

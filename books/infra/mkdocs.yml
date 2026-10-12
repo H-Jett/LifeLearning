@@ -87,6 +87,7 @@ nav:
       - 第 11 章 · CUDA 编程模型: chapters/02-gpu-kernels/11-cuda-model.md
       - 第 12 章 · 性能分析: chapters/02-gpu-kernels/12-profiling.md
       - 第 13 章 · 算子优化基本功: chapters/02-gpu-kernels/13-kernel-basics.md
+      - 第 14 章 · 手撕经典 kernel ①: chapters/02-gpu-kernels/14-row-kernels.md
   - 思考题参考答案:
       - 第 1 章: qa/01-prefill-decode-qa.md
       - 第 2 章: qa/02-kv-cache-qa.md
@@ -101,6 +102,7 @@ nav:
       - 第 11 章: qa/11-cuda-model-qa.md
       - 第 12 章: qa/12-profiling-qa.md
       - 第 13 章: qa/13-kernel-basics-qa.md
+      - 第 14 章: qa/14-row-kernels-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

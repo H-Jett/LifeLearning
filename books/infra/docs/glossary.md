@@ -250,6 +250,15 @@ NVIDIA 官方引擎，走提前编译 (AOT) 路线：把模型编译成高度优
 
 ## GPU 架构与算子
 
+<a id="reduction"></a>
+### Reduction（归约）
+把多个输入合并成少数输出，如求和、最大值。并行归约要处理单位元、同步范围与浮点顺序差异。→ 第 14 章
+
+<a id="layernorm"></a>
+### LayerNorm（层归一化）
+在指定特征维度内按均值与方差归一化，再逐元素应用可学习缩放与偏移。
+PyTorch 使用分母 N 的方差；不等同于跨 batch 统计的 BatchNorm。→ 第 14 章
+
 <a id="sm"></a>
 ### SM（Streaming Multiprocessor，流多处理器）
 GPU 的基本计算单元，内含 CUDA cores、Tensor cores、warp 调度器、shared memory/L1、寄存器。

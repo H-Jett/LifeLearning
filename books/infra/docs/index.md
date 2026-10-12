@@ -45,7 +45,8 @@
 - ✅ 第 11 章 [CUDA 编程模型](chapters/02-gpu-kernels/11-cuda-model.md)
 - ✅ 第 12 章 [性能分析（Nsight / torch.profiler）](chapters/02-gpu-kernels/12-profiling.md)
 - ✅ 第 13 章 [算子优化基本功：布局、资源与分支](chapters/02-gpu-kernels/13-kernel-basics.md)
-- 🔜 第 14 章 · 手撕经典 kernel ①（reduction / softmax / layernorm / elementwise）
+- ✅ 第 14 章 [手撕经典 kernel ①（reduction / softmax / layernorm / elementwise）](chapters/02-gpu-kernels/14-row-kernels.md)
+- 🔜 第 15 章 · 手撕经典 kernel ②
 
 ## 学习环境
 
