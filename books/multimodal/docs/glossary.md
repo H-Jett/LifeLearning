@@ -79,6 +79,23 @@ cross-attention 得到整图表示（SigLIP、CoCa 用），可看作把 CLS 的
 
 ## 模型与架构
 
+<a id="siglip"></a>
+**SigLIP（Sigmoid Loss for Language-Image Pre-training）** — 本书此处指 2023 年原始方法：
+用逐图文 pair 的 sigmoid 损失训练双塔，正负 pair 项求和后按图文对数归一化。
+去掉 softmax 分母不意味着没有负样本或通信。→ 第 4 章
+
+<a id="dinov2"></a>
+**DINOv2** — 用图像级 DINO 与 patch 级 iBOT 等目标训练的教师/学生视觉表征方法。
+教师经 EMA 更新；基础视觉骨干没有配套文本塔对齐。→ 第 4 章
+
+<a id="register-tokens"></a>
+**Register tokens（寄存 token）** — 部分视觉 Transformer 中额外加入的可学习 token，
+不对应图像空间 patch。提取 patch 网格时必须核对并排除这类特殊 token。→ 第 4 章
+
+<a id="eva"></a>
+**EVA / EVA-CLIP** — EVA 原始路线用可见 patches 预测被遮挡的 CLIP 视觉特征；
+EVA-CLIP 是相关的图文对比训练系列。具体模型的训练阶段与输出接口需要按 checkpoint 核对。→ 第 4 章
+
 <a id="vlm"></a>
 **VLM (Vision-Language Model，视觉语言模型)** — 能同时接受图像与文本输入的模型。
 典型结构是"视觉编码器 + 连接器 + LLM"。→ 全书

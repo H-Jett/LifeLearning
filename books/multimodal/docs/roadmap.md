@@ -22,8 +22,8 @@ VLM 架构与训练范式、多模态特有的工程问题。
 | 1 | 图像如何变成 token | patchify = 图像的 tokenizer；视觉 token 数由像素决定 | ✅ |
 | 2 | ViT：把 Transformer 用到图像上 | CLS token / 位置编码 / 注意力距离实测，与 GPT 的异同 | ✅ |
 | 3 | CLIP：对比学习怎么把图文对齐 | InfoNCE / 温度 / zero-shot / 词袋式对齐的结构性上限 | ✅ |
-| 4 | 视觉编码器家族 | CLIP / SigLIP / DINOv2 / EVA：VLM 该选谁、为什么 | 🔜 |
-| 5 | 预处理与分辨率 | resize/crop/归一化怎么影响信息量与 token 数 | ⬜ |
+| 4 | [视觉编码器家族](chapters/01-vision-basics/04-encoder-families.md) | CLIP / SigLIP / DINOv2 / EVA：训练目标与输出接口 | ✅ |
+| 5 | 预处理与分辨率 | resize/crop/归一化怎么影响信息量与 token 数 | 🔜 |
 | — | 第一部分小结（速查） | 一页纸复习 | ⬜ |
 | 🛠 | [**实战项目 1 · 图像 token 预算计算器**](chapters/01-vision-basics/P1-token-budget.md) | 自己复现 smart_resize、算清 token 与显存、反向求解 max_pixels（只依赖第 1 章，可提前做） | ✅ 可做 |
 
@@ -153,6 +153,8 @@ VLM 架构与训练范式、多模态特有的工程问题。
 这本书讲**多模态特有**的部分。遇到通用 infra 概念，本书直接引用那本，不重复造轮子。
 
 ## 调整记录
+
+- 2026-10-12：完成第 4 章，以原始方法和固定实现版本讲解训练目标、输出接口；损失与随机小视觉塔实验只验证机制。
 
 - 2026-07-28：初版路线图，七部分 39 章。
 - 2026-07-28：实战项目从 7 个减到 5 个（第三+四部分合并、第七部分取消），
