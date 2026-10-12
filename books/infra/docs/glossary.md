@@ -250,6 +250,22 @@ NVIDIA 官方引擎，走提前编译 (AOT) 路线：把模型编译成高度优
 
 ## GPU 架构与算子
 
+<a id="split-k"></a>
+### Split-K
+沿矩阵乘归约维度 K 分配并行工作，再把部分矩阵求和。增加并行度的同时，也增加归约与存储成本。→ 第 15 章
+
+<a id="scan"></a>
+### Scan（前缀扫描）
+为每个位置计算此前输入的累计结果；inclusive 包括当前位置，exclusive 不包括。→ 第 15 章
+
+<a id="stream-compaction"></a>
+### Stream compaction（稳定压缩）
+把满足条件的元素连续写出，并保持其原始相对顺序。可用 flags 的 exclusive scan 决定写入位置。→ 第 15 章
+
+<a id="bitonic"></a>
+### Bitonic sorting network（双调排序网络）
+通过固定阶段的 compare-exchange 排序；教学网络通常对 2 的幂长度展开，工作量 O(N log²N)。→ 第 15 章
+
 <a id="reduction"></a>
 ### Reduction（归约）
 把多个输入合并成少数输出，如求和、最大值。并行归约要处理单位元、同步范围与浮点顺序差异。→ 第 14 章
