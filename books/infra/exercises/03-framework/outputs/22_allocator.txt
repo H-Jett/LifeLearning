@@ -1,0 +1,10 @@
+GPU=NVIDIA GeForce RTX 5090, torch=2.8.0a0+5228986c39.nv25.05
+allocator_backend=native
+baseline              : allocated=0B reserved=0B inactive_split=0B
+128MiB tensor         : allocated=134217728B reserved=134217728B inactive_split=0B
+small view retains base: allocated=134218240B reserved=136314880B inactive_split=2096640B
+view released, clone held: allocated=512B reserved=136314880B inactive_split=2096640B
+empty_cache, clone held: allocated=512B reserved=2097152B inactive_split=2096640B
+all tensor refs released: allocated=0B reserved=2097152B inactive_split=0B
+view 保留整块 storage；clone 只有小独立存储。empty_cache 不释放仍活跃的 tensor。
+本次不强制造成 OOM 或碎片；reserved-allocated 不等于全部是外部碎片。

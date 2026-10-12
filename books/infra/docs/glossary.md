@@ -250,6 +250,14 @@ NVIDIA 官方引擎，走提前编译 (AOT) 路线：把模型编译成高度优
 
 ## GPU 架构与算子
 
+<a id="caching-allocator"></a>
+### Caching allocator（缓存分配器）
+保留闲置设备内存块用于后续复用的分配机制；活跃分配与保留内存要分别计量。→ 第 22 章
+
+<a id="tensor-view"></a>
+### Tensor view（张量视图）
+共享原始 storage、改变逻辑索引方式的 tensor；小 view 仍可能保留整块底层分配。→ 第 22 章
+
 <a id="cuda-graph"></a>
 ### CUDA Graph
 描述 GPU 工作与依赖并可重复执行的图，用于降低重复提交开销。基础 PyTorch capture/replay 重用捕获地址；
