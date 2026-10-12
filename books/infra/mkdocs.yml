@@ -96,6 +96,7 @@ nav:
   - 第三部分 · 框架与编译优化:
       - chapters/03-framework/00-intro.md
       - 第 20 章 · 计算图与图捕获: chapters/03-framework/20-cuda-graph.md
+      - 第 21 章 · 编译栈: chapters/03-framework/21-compilation.md
   - 思考题参考答案:
       - 第 1 章: qa/01-prefill-decode-qa.md
       - 第 2 章: qa/02-kv-cache-qa.md
@@ -117,6 +118,7 @@ nav:
       - 第 18 章: qa/18-low-precision-qa.md
       - 第 19 章: qa/19-modern-kernel-stack-qa.md
       - 第 20 章: qa/20-cuda-graph-qa.md
+      - 第 21 章: qa/21-compilation-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改
