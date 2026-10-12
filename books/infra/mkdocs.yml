@@ -117,6 +117,7 @@ nav:
       - 第 35 章 · 混合精度与 FP8 训练: chapters/05-training/35-mixed-precision.md
       - 第 36 章 · 数据管线与 IO: chapters/05-training/36-data-pipeline.md
       - 第 37 章 · 分布式 checkpoint 与容错: chapters/05-training/37-checkpoint.md
+      - 第 38 章 · 训练效率与扩展性: chapters/05-training/38-efficiency.md
   - 思考题参考答案:
       - 第 1 章: qa/01-prefill-decode-qa.md
       - 第 2 章: qa/02-kv-cache-qa.md
@@ -155,6 +156,7 @@ nav:
       - 第 35 章: qa/35-mixed-precision-qa.md
       - 第 36 章: qa/36-data-pipeline-qa.md
       - 第 37 章: qa/37-checkpoint-qa.md
+      - 第 38 章: qa/38-efficiency-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

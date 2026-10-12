@@ -97,8 +97,8 @@
 | 35 | [混合精度与 FP8 训练](chapters/05-training/35-mixed-precision.md) | AMP/scaler 与实际 TE FP8 前后向误差 | ✅ |
 | 36 | [数据管线与 IO](chapters/05-training/36-data-pipeline.md) | sampler 尾部策略、packing 边界和有效目标 | ✅ |
 | 37 | [分布式 checkpoint 与容错](chapters/05-training/37-checkpoint.md) | 真实状态恢复、DCP分片与弹性边界 | ✅ |
-| 38 | 训练效率度量与扩展性 | MFU/HFU 怎么算、strong/weak scaling、瓶颈分析 | 🔜 |
-| 39 | 训练稳定性与调试 | loss spike、NaN、梯度裁剪、确定性复现 | ⬜ |
+| 38 | [训练效率与扩展性](chapters/05-training/38-efficiency.md) | 完整步吞吐、FLOPs口径与扩展模型 | ✅ |
+| 39 | 训练稳定性与调试 | loss spike、NaN、梯度裁剪、确定性复现 | 🔜 |
 | 40 | 训练框架内部 | Megatron-LM / DeepSpeed / torchtitan / NeMo | ⬜ |
 | 41 | 集群、多机启动与可观测 | torchrun/rendezvous、SLURM/K8s、DCGM 监控、大规模 profiling | ⬜ |
 

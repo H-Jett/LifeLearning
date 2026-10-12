@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="mfu-hfu"></a>
+### MFU / HFU（模型 / 硬件FLOPs效率）
+本书采用PaLM口径：MFU计必要模型前后向，HFU估算还计重计算等执行。
+两者均需匹配时间、精度和peak分母，不是设备忙碌时间百分比。
+
 <a id="training-checkpoint"></a>
 ### Training Checkpoint / DCP（训练状态快照 / 分布式 checkpoint）
 训练恢复需保存模型之外的优化器、精度、RNG、数据位置和计数等状态。

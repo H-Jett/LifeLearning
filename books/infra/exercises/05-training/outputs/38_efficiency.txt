@@ -1,0 +1,9 @@
+torch=2.8.0a0+5228986c39.nv25.05, GPU=NVIDIA GeForce RTX 5090; BF16 autocast, FP32 parameters
+B=32: median full step ms=0.5109, examples/s=62633.8, estimated useful GEMM TFLOP/s=0.394
+B=256: median full step ms=0.5207, examples/s=491660.0, estimated useful GEMM TFLOP/s=3.093
+B=1024: median full step ms=0.5366, examples/s=1908444.7, estimated useful GEMM TFLOP/s=12.007
+ASSUMED NUMBERS ONLY: MFU=0.250, HFU=0.375
+ASSUMED strong scaling: W=1, seconds=0.10, speedup=1.000, efficiency=1.000
+ASSUMED strong scaling: W=2, seconds=0.06, speedup=1.667, efficiency=0.833
+ASSUMED strong scaling: W=4, seconds=0.04, speedup=2.500, efficiency=0.625
+实际 GPU 未采用核实的对应精度 dense peak 分母，不报告 MFU/HFU；非多 GPU 扩展评测。

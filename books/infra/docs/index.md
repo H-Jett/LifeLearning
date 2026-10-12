@@ -78,7 +78,8 @@
 - ✅ 第 35 章 [混合精度与 FP8 训练](chapters/05-training/35-mixed-precision.md)
 - ✅ 第 36 章 [数据管线与 IO](chapters/05-training/36-data-pipeline.md)
 - ✅ 第 37 章 [分布式 checkpoint 与容错](chapters/05-training/37-checkpoint.md)
-- 🔜 第 38 章 · 训练效率与扩展性
+- ✅ 第 38 章 [训练效率与扩展性](chapters/05-training/38-efficiency.md)
+- 🔜 第 39 章 · 训练稳定性与调试
 
 ## 学习环境
 
