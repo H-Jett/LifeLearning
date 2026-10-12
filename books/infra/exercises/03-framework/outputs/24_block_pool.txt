@@ -1,0 +1,7 @@
+共享 partial block: A=[0] B=[0] refs=2
+A 追加后 COW：B 保持 [11,12]；A 得到独立 [11,12,13]
+A 尾部满后分配新 block，block table 长度=2
+A 完成：B 的共享 block 仍存活
+B 完成：全部 4 blocks 归还；引用计数账本闭合
+满池分配显式拒绝，已有请求内容保持
+CPU 模型只验证引用/COW/边界；与生产缓存 ownership、调度策略或性能不等价。

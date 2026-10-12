@@ -58,7 +58,8 @@
 - ✅ 第 21 章 [编译栈：从 Python 到 GPU kernel](chapters/03-framework/21-compilation.md)
 - ✅ 第 22 章 [内存管理](chapters/03-framework/22-memory-management.md)
 - ✅ 第 23 章 [调度与重叠](chapters/03-framework/23-overlap.md)
-- 🔜 第 24 章 · 推理框架内部
+- ✅ 第 24 章 [推理框架内部](chapters/03-framework/24-engine-internals.md)
+- 🔜 第 25 章 · 端到端调优实战
 
 ## 学习环境
 

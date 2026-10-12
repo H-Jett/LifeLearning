@@ -61,8 +61,8 @@
 | 21 | [编译栈](chapters/03-framework/21-compilation.md) | torch.compile / TorchInductor 原理，XLA/TVM 概览 | ✅ |
 | 22 | [内存管理](chapters/03-framework/22-memory-management.md) | caching allocator、碎片、显存复用与生命周期 | ✅ |
 | 23 | [调度与重叠](chapters/03-framework/23-overlap.md) | H2D、计算、多流依赖与双缓冲 | ✅ |
-| 24 | 推理框架内部 | vLLM/SGLang 的 scheduler / block manager（源码级） | 🔜 |
-| 25 | 端到端调优实战 | profile → 定位 → 优化 → 复测 | ⬜ |
+| 24 | [推理框架内部](chapters/03-framework/24-engine-internals.md) | 固定版本 vLLM/SGLang 源码与引用/COW 模型 | ✅ |
+| 25 | 端到端调优实战 | profile → 定位 → 优化 → 复测 | 🔜 |
 
 > **学完能**：用 torch.compile / CUDA Graph / allocator 调优真实模型，并能读框架源码。
 
