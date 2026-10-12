@@ -250,6 +250,11 @@ NVIDIA 官方引擎，走提前编译 (AOT) 路线：把模型编译成高度优
 
 ## GPU 架构与算子
 
+<a id="ddp"></a>
+### DDP（DistributedDataParallel）
+在各 rank 的模型副本间同步梯度的数据并行封装；调用者负责分配输入。
+默认梯度平均的全局目标依局部 loss 分母与权重而定。→ 第 26 章
+
 <a id="caching-allocator"></a>
 ### Caching allocator（缓存分配器）
 保留闲置设备内存块用于后续复用的分配机制；活跃分配与保留内存要分别计量。→ 第 22 章

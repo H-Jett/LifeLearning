@@ -63,6 +63,9 @@
 
 第三部分正文已补齐。下一站第四部分 · 分布式训练，从第 26 章 DP/DDP 开始。
 
+- ✅ 第 26 章 [数据并行与 DDP](chapters/04-distributed/26-ddp.md)
+- 🔜 第 27 章 · ZeRO 与 FSDP
+
 ## 学习环境
 
 - 软件：torch 2.8 (CUDA) · transformers 4.55 · numpy 1.26
