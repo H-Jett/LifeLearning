@@ -100,7 +100,7 @@
 | 38 | [训练效率与扩展性](chapters/05-training/38-efficiency.md) | 完整步吞吐、FLOPs口径与扩展模型 | ✅ |
 | 39 | [训练稳定性与调试](chapters/05-training/39-stability.md) | 裁剪、非有限值拦截与同配置复现 | ✅ |
 | 40 | [训练框架内部](chapters/05-training/40-frameworks.md) | 固定源码责任与实际Megatron TP层对照 | ✅ |
-| 41 | 集群、多机启动与可观测 | torchrun/rendezvous、SLURM/K8s、DCGM 监控、大规模 profiling | 🔜 |
+| 41 | [集群、启动与可观测](chapters/05-training/41-cluster-observability.md) | 真实torchrun、晚到注入及集群/监控导读 | ✅ |
 
 > **学完能**：把一次大规模训练跑稳、跑快、跑省——OOM 会救、挂了能续、慢了能定位、MFU 能拉满。
 
@@ -112,7 +112,7 @@
 
 | 章 | 主题 | 状态 |
 |----|------|------|
-| 42 | 部署优化版推理服务（量化 + PagedAttention + continuous batching + CUDA Graph） | ⬜ |
+| 42 | 部署优化版推理服务（量化 + PagedAttention + continuous batching + CUDA Graph） | 🔜 |
 | 43 | 端到端训练调优：把一个大模型的 MFU 拉满（并行 + FlashAttention + FP8 + torch.compile + 容错） | ⬜ |
 | 44 | 自定义融合算子（Triton）集成进模型并测收益 | ⬜ |
 
@@ -149,6 +149,8 @@
 - 第二、三部分互为支撑，可交叉；第四、五部分是训练主线，建议连着学。
 
 ## 调整记录
+
+- 2026-10-12：补齐第五部分第34–41章；实测重计算/offload、AMP/TE FP8、DCP、吞吐与Megatron TP，并验证packing、裁剪和torchrun，进入综合实战。
 
 - 2026-10-12：补齐第四部分第 26–33 章；区分两进程训练验证、单进程数学模型、双 GPU NCCL 实测与只读拓扑查询，进入训练工程。
 

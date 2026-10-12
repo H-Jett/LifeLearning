@@ -120,6 +120,7 @@ nav:
       - 第 38 章 · 训练效率与扩展性: chapters/05-training/38-efficiency.md
       - 第 39 章 · 训练稳定性与调试: chapters/05-training/39-stability.md
       - 第 40 章 · 训练框架内部: chapters/05-training/40-frameworks.md
+      - 第 41 章 · 集群、启动与可观测: chapters/05-training/41-cluster-observability.md
   - 思考题参考答案:
       - 第 1 章: qa/01-prefill-decode-qa.md
       - 第 2 章: qa/02-kv-cache-qa.md
@@ -161,6 +162,7 @@ nav:
       - 第 38 章: qa/38-efficiency-qa.md
       - 第 39 章: qa/39-stability-qa.md
       - 第 40 章: qa/40-frameworks-qa.md
+      - 第 41 章: qa/41-cluster-observability-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

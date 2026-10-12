@@ -81,7 +81,9 @@
 - ✅ 第 38 章 [训练效率与扩展性](chapters/05-training/38-efficiency.md)
 - ✅ 第 39 章 [训练稳定性与调试](chapters/05-training/39-stability.md)
 - ✅ 第 40 章 [训练框架内部](chapters/05-training/40-frameworks.md)
-- 🔜 第 41 章 · 集群、启动与可观测
+- ✅ 第 41 章 [集群、启动与可观测](chapters/05-training/41-cluster-observability.md)
+
+第五部分正文已补齐。下一站第六部分 · 综合实战，从第42章推理服务开始。
 
 ## 学习环境
 

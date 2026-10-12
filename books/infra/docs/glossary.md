@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="rendezvous"></a>
+### Rendezvous / torchrun（参与组协商 / 进程启动）
+rendezvous协调分布式worker的参与身份；torchrun在节点上创建worker并提供rank环境。
+资源分配、进程启动和训练通信是不同层，elastic重建后rank未必保持不变。
+
 <a id="gradient-clipping"></a>
 ### Gradient Clipping（梯度裁剪）
 按定义限制梯度量级。全局范数、逐参数范数和逐元素截断不是同一种操作。

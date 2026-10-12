@@ -1,0 +1,11 @@
+torch=2.8.0a0+5228986c39.nv25.05; launch torch.distributed.run --standalone, nodes=1, workers=2, backend=gloo
+[Gloo] Rank [Gloo] Rank 10 is connected to  is connected to 11 peer ranks.  peer ranks. Expected number of connected peer ranks is : Expected number of connected peer ranks is : 11
+
+torchrun assigned identities=[{'rank': 0, 'local_rank': 0, 'world': 2}, {'rank': 1, 'local_rank': 1, 'world': 2}]
+injected_rank1_delay=False
+  rank=0: work_ms=0.000, allreduce_call_ms=0.091, phase_ms=0.114
+  rank=1: work_ms=0.000, allreduce_call_ms=0.102, phase_ms=0.123
+injected_rank1_delay=True
+  rank=0: work_ms=0.000, allreduce_call_ms=30.111, phase_ms=30.119
+  rank=1: work_ms=30.056, allreduce_call_ms=0.065, phase_ms=30.129
+真实单机启动/环境/归约检查通过；30ms注入仅解释等待，不是网络性能或故障恢复测试。
