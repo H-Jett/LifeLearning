@@ -5,6 +5,9 @@
 
 ## 视觉表征基础
 
+<a id="m-rope"></a>
+**M-RoPE（Multimodal Rotary Position Embedding）** — 为语言侧不同rotary通道段使用时间/高度/宽度坐标；文本三轴相同，视觉按网格/时间生成。位置跨度与实际token数量不同。→ 第9章
+
 <a id="dynamic-resolution"></a>
 **动态分辨率（Dynamic resolution）** — 视觉输入可随尺寸/预算产生不同网格或视图数量；需区分整图动态网格、tiling和packing，逐阶段计算patch与最终特征数。→ 第8章
 

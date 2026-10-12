@@ -85,6 +85,7 @@ nav:
       - 第 6 章 · 连接器三条路线: chapters/02-vlm-architecture/06-connectors.md
       - 第 7 章 · LLaVA系: chapters/02-vlm-architecture/07-llava.md
       - 第 8 章 · 动态分辨率: chapters/02-vlm-architecture/08-dynamic-resolution.md
+      - 第 9 章 · 位置编码、多图与视频: chapters/02-vlm-architecture/09-positions-video.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md
       - 第 2 章: qa/02-vit-qa.md
@@ -94,6 +95,7 @@ nav:
       - 第 6 章: qa/06-connectors-qa.md
       - 第 7 章: qa/07-llava-qa.md
       - 第 8 章: qa/08-dynamic-resolution-qa.md
+      - 第 9 章: qa/09-positions-video-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

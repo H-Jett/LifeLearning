@@ -1,0 +1,8 @@
+CPU position interface, transformers=4.55.2; random small model, no vision/language forward
+multi-image grids=[[1, 4, 4], [1, 2, 4]], expanded_positions_THW=[[0, 1, 2, 2, 2, 2, 4, 5, 6, 7, 7, 9, 10], [0, 1, 2, 2, 3, 3, 4, 5, 6, 7, 7, 9, 10], [0, 1, 2, 3, 2, 3, 4, 5, 6, 7, 8, 9, 10]], rope_delta=-2; independent integer expectation PASS
+text only: all three axes=[0,1,2,3], rope_delta=0 PASS
+video second_per_grid=0.5: actual_relative_time=[0, 0, 0], float_interval_formula=[0, 2, 4], same=False, rope_delta=-10
+video second_per_grid=1.0: actual_relative_time=[0, 4, 8], float_interval_formula=[0, 4, 8], same=True, rope_delta=-3
+video second_per_grid=2.0: actual_relative_time=[0, 8, 16], float_interval_formula=[0, 8, 16], same=True, rope_delta=5
+v4.55.2该接口0.5秒间隔在整数转换中变0；这不是时间编码的普遍规律，也没有修库/评估视频能力。
+synthetic sampling times=[0.5, 1.5, 2.5, 3.5, 4.5, 5.5, 6.5, 7.5]; event=[3.1,3.2) missed=True; geometric example, no real video decoding
