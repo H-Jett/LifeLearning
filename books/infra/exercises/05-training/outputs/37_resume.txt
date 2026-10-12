@@ -1,0 +1,5 @@
+CPU float64; serialized_bytes=16560; snapshot_after_steps=3; replay_steps=5
+model + Adam + scheduler + torch/Python RNG + data cursor: subsequent losses and final weights match exactly
+without optimizer moments: final weight max_abs_error=0.035008; trajectory differs
+live state_dict tensors changed during continued training; serialized snapshot stayed stable
+BytesIO 恢复验证：不测磁盘持久性、故障注入、多机或弹性。

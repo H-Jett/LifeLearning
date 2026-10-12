@@ -1,0 +1,10 @@
+torch=2.8.0a0+5228986c39.nv25.05; DCP save ranks=2, CPU DTensor Shard(0)
+[Gloo] Rank 1 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+[Gloo] Rank 0 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+[Gloo] Rank 0 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+[Gloo] Rank 1 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+rank=1: local shard restored exactly
+rank=0: local shard restored exactly
+single-process full tensor restored=[0.0, 1.0, 2.0, 3.0, 104.0, 105.0, 106.0, 107.0]
+实际 DCP 分片保存/本地恢复/完整布局读取通过；非完整训练的弹性恢复。
+产物保留在 .exercise-artifacts/37-dcp/ 的新子目录，不覆盖或清理旧产物。

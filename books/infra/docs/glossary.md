@@ -1,5 +1,10 @@
 # 术语表 (Glossary)
 
+<a id="training-checkpoint"></a>
+### Training Checkpoint / DCP（训练状态快照 / 分布式 checkpoint）
+训练恢复需保存模型之外的优化器、精度、RNG、数据位置和计数等状态。
+DCP支持分片保存与按目标布局读取；张量重分片不等于完整训练轨迹的弹性恢复。
+
 <a id="sequence-packing"></a>
 ### Sequence Packing（序列打包）
 将多条序列排入容量块以减少 padding；是否隔离文档由训练目标决定。

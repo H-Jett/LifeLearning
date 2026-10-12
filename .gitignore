@@ -1,6 +1,9 @@
 # MkDocs 构建产物
 site/
 
+# 练习保留的 checkpoint 等可再生成二进制产物
+.exercise-artifacts/
+
 # Python
 __pycache__/
 *.pyc
