@@ -112,8 +112,8 @@
 
 | 章 | 主题 | 状态 |
 |----|------|------|
-| 42 | 部署优化版推理服务（量化 + PagedAttention + continuous batching + CUDA Graph） | 🔜 |
-| 43 | 端到端训练调优：把一个大模型的 MFU 拉满（并行 + FlashAttention + FP8 + torch.compile + 容错） | ⬜ |
+| 42 | [本地推理服务综合项目](chapters/06-capstone/42-local-serving.md)（INT8存储 + 分页KV + 连续入槽 + CUDA Graph） | ✅ |
+| 43 | 端到端训练综合项目（正确性 + attention/编译优化 + checkpoint；并行/FP8扩展） | 🔜 |
 | 44 | 自定义融合算子（Triton）集成进模型并测收益 | ⬜ |
 
 > **学完能**：独立完成一次从瓶颈定位到落地提速的端到端优化（推理侧 + 训练侧）。
@@ -149,6 +149,8 @@
 - 第二、三部分互为支撑，可交叉；第四、五部分是训练主线，建议连着学。
 
 ## 调整记录
+
+- 2026-10-12：第42章落为自包含本地小attention服务，逐步验证真实KV/Graph/HTTP；不将其称为生产PagedAttention或LLM压测。综合训练章改为按证据验收的项目，不承诺未经测量的“大模型MFU拉满”。
 
 - 2026-10-12：补齐第五部分第34–41章；实测重计算/offload、AMP/TE FP8、DCP、吞吐与Megatron TP，并验证packing、裁剪和torchrun，进入综合实战。
 

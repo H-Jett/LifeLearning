@@ -85,6 +85,9 @@
 
 第五部分正文已补齐。下一站第六部分 · 综合实战，从第42章推理服务开始。
 
+- ✅ 第 42 章 [本地推理服务综合项目](chapters/06-capstone/42-local-serving.md)
+- 🔜 第 43 章 · 端到端训练综合项目
+
 ## 学习环境
 
 - 软件：torch 2.8 (CUDA) · transformers 4.55 · numpy 1.26

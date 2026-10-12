@@ -1,0 +1,8 @@
+HTTP quantized=False: generated=18, ticks=9, peak_request_pages=4, logit_checks=18, max_logit_error=4.470e-08
+  QKV storage=3072 B, scale=0 B, KV incl dummy pages=3072 B
+HTTP quantized=True: generated=18, ticks=9, peak_request_pages=4, logit_checks=18, max_logit_error=2.235e-08
+  QKV storage=768 B, scale=4 B, KV incl dummy pages=3072 B
+greedy sequences differing between FP32 and INT8-storage models=0/4; no quality conclusion
+fixed two-request batch groups require 11 modeled decode rounds; actual continuous admission used 9
+loopback HTTP closed normally after two requests; all request pages returned; captured pointers stayed fixed
+随机小单层attention；完整前缀逐步真源检查计入执行。无LLM质量、生产PagedAttention kernel或服务性能结论。
