@@ -39,7 +39,7 @@
 - ✅ 第 8 章 [服务指标与压测（TTFT/TPOT/吞吐/goodput）](chapters/01-inference/08-serving-metrics.md)
 - ✅ 第 9 章 [推理引擎全景（vLLM / SGLang / TensorRT-LLM）](chapters/01-inference/09-engines.md)
 
-**🎉 第一部分（推理与服务）全部完成！** → [第一部分小结（速查）](chapters/01-inference/summary.md)。**下一站：第二部分 · GPU 架构与算子优化**（🔜 进行中）：
+第一部分正文与[速查小结](chapters/01-inference/summary.md)已完成。第二部分进入GPU架构与算子优化：
 
 - ✅ 第 10 章 [GPU 架构深入](chapters/02-gpu-kernels/10-gpu-arch.md)
 - ✅ 第 11 章 [CUDA 编程模型](chapters/02-gpu-kernels/11-cuda-model.md)
