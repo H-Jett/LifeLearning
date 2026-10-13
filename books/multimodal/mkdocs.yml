@@ -109,6 +109,7 @@ nav:
   - 第五部分 · 多模态推理与部署:
       - chapters/05-inference/00-intro.md
       - 第 23 章 · VLM推理特征: chapters/05-inference/23-vlm-inference.md
+      - 第 24 章 · 缓存与复用: chapters/05-inference/24-cache-reuse.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md
       - 第 2 章: qa/02-vit-qa.md
@@ -133,6 +134,7 @@ nav:
       - 第 21 章: qa/21-stability-debugging-qa.md
       - 第 22 章: qa/22-mfu-profiling-qa.md
       - 第 23 章: qa/23-vlm-inference-qa.md
+      - 第 24 章: qa/24-cache-reuse-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

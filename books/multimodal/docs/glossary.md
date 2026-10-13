@@ -154,6 +154,9 @@ EVA-CLIP 是相关的图文对比训练系列。具体模型的训练阶段与�
 
 ## 推理与工程
 
+<a id="prefix-caching"></a>
+**Prefix caching（前缀缓存）** — 复用已计算合法前缀的模型状态，跳过对应prefill。多模态身份、位置、模型/adapter及完整前文需匹配；不能仅按图像占位token命中。→ 第24章
+
 <a id="ttft"></a>
 **TTFT（Time To First Token）** — 从明确的请求起点到首个答案token可见的延迟，需说明是否包含网络、排队、取图、解码和视觉编码。模型prefill时间只是其中一部分。→ 第23章
 
