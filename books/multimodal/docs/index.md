@@ -66,7 +66,8 @@
 - 🛠 [实战项目3 · 训一个VLM](chapters/04-training-engineering/P3-vlm-sft.md)（骨架与评分器可用）
 - ✅ 第 23 章 [VLM推理特征](chapters/05-inference/23-vlm-inference.md)
 - ✅ 第 24 章 [缓存与复用](chapters/05-inference/24-cache-reuse.md)
-- 🔜 第 25 章 · 引擎支持
+- ✅ 第 25 章 [引擎支持](chapters/05-inference/25-engine-support.md)
+- 🔜 第 26 章 · 量化与端侧
 
 ## 学习环境
 

@@ -1,0 +1,7 @@
+valid text then image: actual HTTP status=200, parsed_result={'order': ['text', 'image_url'], 'texts': ['读取图片后的问题'], 'images': [{'size': [16, 16], 'mode': 'RGB', 'pixel': [200, 40, 10]}], 'inference_executed': False}
+valid image then text: actual HTTP status=200, parsed_result={'order': ['image_url', 'text'], 'texts': ['读取图片后的问题'], 'images': [{'size': [16, 16], 'mode': 'RGB', 'pixel': [200, 40, 10]}], 'inference_executed': False}
+two images violates probe limit: actual HTTP status=400, parsed_result={'error': 'exactly one image required by probe policy', 'inference_executed': False}
+malformed base64: actual HTTP status=400, parsed_result={'error': 'Only base64 data is allowed', 'inference_executed': False}
+wrong type in probe schema: actual HTTP status=400, parsed_result={'error': 'unsupported content type', 'inference_executed': False}
+真实发送5个loopback HTTP请求并解码PNG；协议探针没有tokenizer、模型、streaming、调度或引擎支持验证。
+此环境未安装vLLM/SGLang；官方文档支持项与本地HTTP验证必须分开报告。
