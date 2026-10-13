@@ -59,7 +59,7 @@ VLM 架构与训练范式、多模态特有的工程问题。
 | 12 | [训练阶段与冻结策略](chapters/03-training-paradigms/12-training-stages.md) | 实际更新范围、stale grad与train/eval边界 | ✅ |
 | 13 | [多模态数据管线](chapters/03-training-paradigms/13-data-pipeline.md) | 来源/配对导读、同像素hash与组split实际反例 | ✅ |
 | 14 | [指令数据构造](chapters/03-training-paradigms/14-instruction-data.md) | 任务证据、实际多轮mask与坐标/模板边界 | ✅ |
-| 15 | 偏好对齐与幻觉 | 多模态 DPO/RLHF，"看图说瞎话"怎么治 | ⬜ |
+| 15 | [偏好对齐与幻觉](chapters/03-training-paradigms/15-preference-grounding.md) | 条件DPO公式/反例与细粒度反馈、评测边界 | ✅ |
 | 16 | 评测体系 | MMMU / MathVista / DocVQA / MMBench 与评测污染 | ⬜ |
 
 > **学完能**：设计一套从零到可用的 VLM 训练配方，并说清每个阶段的验收指标。

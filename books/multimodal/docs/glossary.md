@@ -5,6 +5,12 @@
 
 ## 视觉表征基础
 
+<a id="visual-hallucination"></a>
+**视觉幻觉（Visual hallucination）** — 将当前视觉证据不支持的对象、数量、属性或关系作为事实输出；需要区分错误、观察缺失与不确定，并与任务指标共同评测。→ 第15章
+
+<a id="dpo"></a>
+**DPO（Direct Preference Optimization）** — 使用chosen/rejected相对固定reference的log概率比差优化偏好；多模态条件/回答mask需一致，相对margin不保证chosen绝对概率或视觉正确率上升。→ 第15章
+
 <a id="instruction-contract"></a>
 **指令监督契约（Instruction supervision contract）** — 规定问题/答案、可见证据、坐标/格式及模板中哪些token计入目标；JSON或mask可返回不代表语义和边界正确。→ 第14章
 

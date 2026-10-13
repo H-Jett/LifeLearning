@@ -55,7 +55,8 @@
 - ✅ 第 12 章 [训练阶段与冻结策略](chapters/03-training-paradigms/12-training-stages.md)
 - ✅ 第 13 章 [多模态数据管线](chapters/03-training-paradigms/13-data-pipeline.md)
 - ✅ 第 14 章 [指令数据构造](chapters/03-training-paradigms/14-instruction-data.md)
-- 🔜 第 15 章 · 偏好对齐与幻觉
+- ✅ 第 15 章 [偏好对齐与幻觉](chapters/03-training-paradigms/15-preference-grounding.md)
+- 🔜 第 16 章 · 评测体系
 
 ## 学习环境
 
