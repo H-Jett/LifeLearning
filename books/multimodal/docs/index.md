@@ -75,7 +75,8 @@
 - ✅ 第 30 章 [架构演进](chapters/06-generation/30-architecture-evolution.md)
 - ✅ 第 31 章 [条件与可控](chapters/06-generation/31-conditioning-control.md)
 - ✅ 第 32 章 [视频生成](chapters/06-generation/32-video-generation.md)
-- 🔜 第 33 章 · 理解与生成统一
+- ✅ 第 33 章 [理解与生成统一](chapters/06-generation/33-unified-understanding-generation.md)
+- 🔜 实战项目5 · 从零实现扩散
 
 ## 学习环境
 
