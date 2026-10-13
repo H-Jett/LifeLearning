@@ -148,6 +148,12 @@ EVA-CLIP 是相关的图文对比训练系列。具体模型的训练阶段与�
 
 ## 推理与工程
 
+<a id="sequence-parallelism"></a>
+**Sequence parallelism（SP）** — 本书采用Megatron 2022论文语义：与TP配合，将部分逐token模块的激活沿序列分配。名称在其他实现中可能含义不同。→ 第19章
+
+<a id="context-parallelism"></a>
+**Context parallelism（CP）** — 将完整上下文的输入和激活沿序列分配，attention通过通信保留完整合法读取范围；位置与样本边界仍需正确。→ 第19章
+
 <a id="bucketing"></a>
 **Bucketing（分桶组批）** — 将长度或成本相近的样本组为batch，减少padding或负载差异；需要同时保留随机性与覆盖率。→ 第18章
 
