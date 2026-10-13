@@ -80,7 +80,8 @@
 - ✅ 第 34 章 [语音表征与ASR](chapters/07-audio-omni/34-audio-asr.md)
 - ✅ 第 35 章 [Speech LLM](chapters/07-audio-omni/35-speech-llm.md)
 - ✅ 第 36 章 [Omni模型](chapters/07-audio-omni/36-omni.md)
-- 🔜 第 37 章 · 从零训一个mini-VLM
+- ✅ 第 37 章 [从零训一个mini-VLM](chapters/07-audio-omni/37-train-mini-vlm.md)
+- 🔜 第 38 章 · VLM提速与评测
 
 ## 学习环境
 

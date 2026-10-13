@@ -1,0 +1,11 @@
+actual cuda FP32, transformers=4.55.2, random tiny CLIP+Llama; train=240, heldout=120 questions
+accuracy [overall,color,side] before: [0.0, 0.0, 0.0]
+actual step=1, answer_only_loss=2.883546
+actual step=100, answer_only_loss=0.140854
+actual step=400, answer_only_loss=0.002846
+actual step=800, answer_only_loss=0.000753
+heldout normal: [1.0, 1.0, 1.0]
+heldout swapped: [0.25, 0.5, 0.0]
+heldout blank: [0.4166666865348816, 0.3333333432674408, 0.5]
+frozen vision exact unchanged; saved ignored relative .exercise-artifacts/mm37_model.pt for chapter38
+任务为受控图像属性问答，不是预训练CLIP、自然语言、真实图片或通用VLM能力。
