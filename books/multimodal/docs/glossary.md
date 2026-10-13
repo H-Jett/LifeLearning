@@ -118,6 +118,9 @@ cross-attention 得到整图表示（SigLIP、CoCa 用），可看作把 CLS 的
 
 ## 模型与架构
 
+<a id="audio-codec"></a>
+**神经音频codec** — 将波形编码为可解码表示的模型；离散方案可能每帧有多个codebook。采样率、帧布局、词表、流状态与decoder需匹配，不能与log-mel或文本token混同。→ 第35章
+
 <a id="stft"></a>
 **STFT（Short-Time Fourier Transform，短时傅里叶变换）** — 对波形局部滑窗作频谱，window/hop/center与采样率共同定义时间和频率解释；log-mel还需滤波及模型特定后处理。→ 第34章
 
