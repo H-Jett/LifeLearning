@@ -32,7 +32,7 @@ CPU用n10、c3、k2精确枚举45个子集，与公式均.533333。[HumanEval原
 
 ## 21.4 配对、分组与区间
 
-CPU在声明的6prompt×4response fixture计算：before.375、after.5，配对差.125。按prompt簇重采样10000次的95%百分位区间见输出；同一prompt四回答一起抽，保持前后配对，不把24条回答当独立prompt。只有6簇，区间很粗，不包含训练seed或judge系统误差；包含0时不应声称已证明提升。
+CPU在声明的6prompt×4response fixture计算：before.375、after.5，配对差.125。按prompt簇重采样10000次的95%百分位区间为[−.041667,.250000]；同一prompt四回答一起抽，保持前后配对，不把24条回答当独立prompt。只有6簇，区间很粗，不包含训练seed或judge系统误差；本次包含0，不能声称已证明提升。
 
 \`\`\`mermaid
 flowchart LR

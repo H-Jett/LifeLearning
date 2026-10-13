@@ -29,7 +29,7 @@
 
 ## 当前进度
 
-已开始第一部分（见[学习路线图](roadmap.md)）；第 1 章的环境、真实运行输出与答案册均已就位。
+七部分21章的正文、真实练习输出与答案册已补齐，四个项目提供读者骨架与独立评分器。任务与实验边界见各章和[学习路线图](roadmap.md)。
 
 - ✅ 第 1 章 [从监督学习到强化学习：MDP 骨架](chapters/01-foundations/01-mdp.md)
 - ✅ 第 2 章 [回报、价值与贝尔曼方程](chapters/01-foundations/02-returns-bellman.md)
@@ -52,10 +52,10 @@
 - ✅ 第 19 章 [训练稳定性](chapters/07-engineering/19-stability.md)
 - ✅ 第 20 章 [rollout与分布式](chapters/07-engineering/20-rollout-distributed.md)
 - ✅ 第 21 章 [评测与回归](chapters/07-engineering/21-evaluation.md)
-- 🛠 [项目4 · tiny Llama GRPO单步](chapters/06-preference-methods/P4-grpo-step.md)（骨架与独立评分器可用）
-- 🛠 [项目3 · 奖励学习与压力测试](chapters/05-rlhf/P3-reward-audit.md)（骨架与独立评分器可用）
-- 🛠 [项目2 · PPO裁剪与GAE](chapters/04-policy-optimization/P2-ppo-gae.md)（骨架与独立评分器可用）
 - 🛠 [项目1 · 手写REINFORCE](chapters/03-policy-gradient/P1-reinforce.md)（骨架与独立评分器可用）
+- 🛠 [项目2 · PPO裁剪与GAE](chapters/04-policy-optimization/P2-ppo-gae.md)（骨架与独立评分器可用）
+- 🛠 [项目3 · 奖励学习与压力测试](chapters/05-rlhf/P3-reward-audit.md)（骨架与独立评分器可用）
+- 🛠 [项目4 · tiny Llama GRPO单步](chapters/06-preference-methods/P4-grpo-step.md)（骨架与独立评分器可用）
 - 硬件：NVIDIA RTX 5090 (32 GiB) 单卡即可跑完前几部分的练习；LLM 后训练部分按需上更大显存。
 
 章节按路线图依次补齐，练习输出与答案随章节同步；具体进度见上方列表。

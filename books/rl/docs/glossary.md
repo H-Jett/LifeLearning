@@ -123,8 +123,8 @@ episode 是从初始条件到结束的一轮交互，记录也可能因外部截
 ## 学习范式
 
 <a id="on-off-policy"></a>
-**on-policy / off-policy**：用来更新策略的数据是不是由**当前这个策略**产生的。
-on-policy（如 PPO）只用当前策略最近采的数据；off-policy（如 Q-learning）可以复用旧策略/回放的数据。
+**on-policy / off-policy**：生成数据的行为策略与所评估/优化的目标策略是否一致。
+Q-learning以探索行为数据学习greedy目标，属于off-policy。PPO通常归为on-policy算法，但本轮old策略数据可作有限多epoch更新，并用比率与裁剪控制偏移；不是每次梯度更新都重新采样。
 
 <a id="exploration"></a>
 **探索与利用（exploration vs exploitation）**：利用是"选目前看起来最好的动作"，
