@@ -5,6 +5,9 @@
 
 ## 视觉表征基础
 
+<a id="token-reduction"></a>
+**Token reduction（token数量压缩）** — 通过prune、merge、pool或query减少某阶段序列长度。需说明压缩位置、选择成本与信息损失；token减少不自动等于服务提速或质量不变。→ 第11章
+
 <a id="pixel-unshuffle"></a>
 **Pixel unshuffle（空间到通道重排）** — 将局部空间元素重排到通道维，减少空间位置数并增加通道；重排本身区别于平均池化，后续映射可能另有压缩。→ 第10章
 

@@ -1,0 +1,7 @@
+duplicate identical K/V: 3->2 tokens, mass=[2.0, 1.0], proportional_error=2.220e-16, no_mass_error=0.305324
+pruning calibration weights=[0.9441927807928303, 0.055807219207169745], kept=0; different_query original=0.996519, pruned=0.000000
+GPU=NVIDIA GeForce RTX 5090; FP32 Q=[1,4,128,32], KV N=1024->256; mean-group output_rel_L2=0.730549
+original_SDPA GPU_event_median_ms=0.085077; warmup=10, repeats=5x20
+precomputed_compressed_SDPA GPU_event_median_ms=0.022850; warmup=10, repeats=5x20
+pool_plus_SDPA GPU_event_median_ms=0.034198; warmup=10, repeats=5x20
+duplicate特例不是一般merge等价证明；计时不含CPU预处理/H2D/视觉塔/LLM，随机mean-group非ToMe或FastV完整实现。
