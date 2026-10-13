@@ -64,7 +64,8 @@
 - ✅ 第 21 章 [稳定性与调试](chapters/04-training-engineering/21-stability-debugging.md)
 - ✅ 第 22 章 [MFU与性能剖析](chapters/04-training-engineering/22-mfu-profiling.md)
 - 🛠 [实战项目3 · 训一个VLM](chapters/04-training-engineering/P3-vlm-sft.md)（骨架与评分器可用）
-- 🔜 第 23 章 · VLM推理特征
+- ✅ 第 23 章 [VLM推理特征](chapters/05-inference/23-vlm-inference.md)
+- 🔜 第 24 章 · 缓存与复用
 
 ## 学习环境
 

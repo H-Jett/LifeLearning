@@ -106,6 +106,9 @@ nav:
       - 第 21 章 · 稳定性与调试: chapters/04-training-engineering/21-stability-debugging.md
       - 第 22 章 · MFU与性能剖析: chapters/04-training-engineering/22-mfu-profiling.md
       - 🛠 实战项目 3 · 训一个VLM: chapters/04-training-engineering/P3-vlm-sft.md
+  - 第五部分 · 多模态推理与部署:
+      - chapters/05-inference/00-intro.md
+      - 第 23 章 · VLM推理特征: chapters/05-inference/23-vlm-inference.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md
       - 第 2 章: qa/02-vit-qa.md
@@ -129,6 +132,7 @@ nav:
       - 第 20 章: qa/20-data-throughput-qa.md
       - 第 21 章: qa/21-stability-debugging-qa.md
       - 第 22 章: qa/22-mfu-profiling-qa.md
+      - 第 23 章: qa/23-vlm-inference-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

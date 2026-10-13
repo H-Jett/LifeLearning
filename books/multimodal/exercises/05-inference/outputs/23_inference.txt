@@ -1,0 +1,11 @@
+GPU=NVIDIA GeForce RTX 5090, torch=2.8.0a0+5228986c39.nv25.05, transformers=4.55.2; FP32, eager, random tiny HF LLaVA, DynamicCache
+size=32, visual_tokens=16, prefix_length=20, projected_features=[1, 16, 64], KV_tensor_bytes=10240, analytical_bytes=10240, cached_vs_full_next_logits_error=8.941e-08
+  actual batch1 CUDA events: visual_plus_connector_median_ms=0.738, full_prefill_median_ms=5.165, forced8_decode_avg_ms_median=3.631
+  两个prefill计时是独立调用，不能相加；decode强制固定普通token，不是生成质量/HTTP TTFT。
+size=64, visual_tokens=64, prefix_length=68, projected_features=[1, 64, 64], KV_tensor_bytes=34816, analytical_bytes=34816, cached_vs_full_next_logits_error=8.941e-08
+  actual batch1 CUDA events: visual_plus_connector_median_ms=0.745, full_prefill_median_ms=5.176, forced8_decode_avg_ms_median=3.644
+  两个prefill计时是独立调用，不能相加；decode强制固定普通token，不是生成质量/HTTP TTFT。
+size=128, visual_tokens=256, prefix_length=260, projected_features=[1, 256, 64], KV_tensor_bytes=133120, analytical_bytes=133120, cached_vs_full_next_logits_error=5.960e-08
+  actual batch1 CUDA events: visual_plus_connector_median_ms=0.748, full_prefill_median_ms=5.190, forced8_decode_avg_ms_median=3.654
+  两个prefill计时是独立调用，不能相加；decode强制固定普通token，不是生成质量/HTTP TTFT。
+KV字节仅统计实际K/V tensor，不含视觉特征、logits、输入、allocator缓存与服务调度开销。
