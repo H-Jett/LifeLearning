@@ -68,7 +68,8 @@
 - ✅ 第 24 章 [缓存与复用](chapters/05-inference/24-cache-reuse.md)
 - ✅ 第 25 章 [引擎支持](chapters/05-inference/25-engine-support.md)
 - ✅ 第 26 章 [量化与端侧](chapters/05-inference/26-quantization-edge.md)
-- 🔜 实战项目4 · VLM服务压测与调优
+- 🛠 [实战项目4 · VLM服务压测与调优](chapters/05-inference/P4-serving-bench.md)（骨架与评分器可用）
+- 🔜 第 27 章 · 生成范式总览
 
 ## 学习环境
 

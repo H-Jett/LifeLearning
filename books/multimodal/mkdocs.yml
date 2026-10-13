@@ -112,6 +112,7 @@ nav:
       - 第 24 章 · 缓存与复用: chapters/05-inference/24-cache-reuse.md
       - 第 25 章 · 引擎支持: chapters/05-inference/25-engine-support.md
       - 第 26 章 · 量化与端侧: chapters/05-inference/26-quantization-edge.md
+      - 🛠 实战项目 4 · VLM服务压测: chapters/05-inference/P4-serving-bench.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md
       - 第 2 章: qa/02-vit-qa.md
