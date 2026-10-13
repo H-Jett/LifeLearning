@@ -148,6 +148,9 @@ EVA-CLIP 是相关的图文对比训练系列。具体模型的训练阶段与�
 
 ## 推理与工程
 
+<a id="activation-memory"></a>
+**激活内存（Activation memory）** — 前向中间结果及为反向保存的张量所占内存。依赖序列长度、后端与checkpoint策略，不能仅用参数量推出；它只是训练峰值的一部分。→ 第17章
+
 <a id="kv-cache"></a>
 **KV Cache（键值缓存）** — 缓存历史 token 的 Key/Value，避免解码时重复计算。
 显存占用 = `2 × 层数 × KV头数 × head_dim × 序列长 × batch × 每元素字节`。
