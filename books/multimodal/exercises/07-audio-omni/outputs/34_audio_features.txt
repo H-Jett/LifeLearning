@@ -1,0 +1,7 @@
+torch=2.8.0a0+5228986c39.nv25.05, transformers=4.55.2; CPU, 1s synthetic 440Hz sine, no speech recording
+actual WhisperFeatureExtractor: shape=[1, 80, 3000], attention_mask_shape=[1, 3000], marked_valid_frames=100, independent_STFT_logmel_max_error=0.000e+00, dominant_FFT_bin_Hz=440.0
+window=25ms, hop=10ms, FFT frequency_spacing=40Hz; normalized_logmel_range=[-0.672720,1.327280], not guaranteed [-1,1]
+declared sampling_rate=8000 rejected by 16000Hz extractor; it does not resample automatically
+ANALYTICAL relabeling: recording at 8000Hz but declaring16000 doubles interpreted frequency and halves duration; no actual resampler used
+actual random tiny Whisper: encoder_hidden=[1, 1500, 32], decoder_logits=[1, 3, 32]; same feature frame count, conv downsample by2
+随机模型无ASR能力；未下载Whisper权重、转写语音、测WER/语言识别/流式或音频质量。mel滤波矩阵取实际HF接口，独立核对的是STFT与后处理。

@@ -77,7 +77,8 @@
 - ✅ 第 32 章 [视频生成](chapters/06-generation/32-video-generation.md)
 - ✅ 第 33 章 [理解与生成统一](chapters/06-generation/33-unified-understanding-generation.md)
 - 🛠 [实战项目5 · 从零实现扩散](chapters/06-generation/P5-ddpm.md)（骨架与评分器可用）
-- 🔜 第 34 章 · 语音表征与ASR
+- ✅ 第 34 章 [语音表征与ASR](chapters/07-audio-omni/34-audio-asr.md)
+- 🔜 第 35 章 · Speech LLM
 
 ## 学习环境
 

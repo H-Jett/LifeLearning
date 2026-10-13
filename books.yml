@@ -40,7 +40,7 @@ books:
     subtitle: 从纯文本 LLM 出发，讲清多模态
     description: 面向熟悉纯文本 LLM、零多模态基础的工程师；处处从文本世界做类比再讲差异，配 RTX 5090 真机实验。
     status: 进行中
-    progress: 第六部分 · 已完成第 1–33 章 + 实战项目 1–5
+    progress: 第七部分 · 已完成第 1–34 章 + 实战项目 1–5
     palette:                       # 赤橙，与 infra 的青蓝感知距离 ≥ 120
       primary: "#B5541F"           # 赤橙：页头 / 主色
       accent: "#D2743C"            # 链接 hover / 强调

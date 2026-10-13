@@ -118,6 +118,9 @@ cross-attention 得到整图表示（SigLIP、CoCa 用），可看作把 CLS 的
 
 ## 模型与架构
 
+<a id="stft"></a>
+**STFT（Short-Time Fourier Transform，短时傅里叶变换）** — 对波形局部滑窗作频谱，window/hop/center与采样率共同定义时间和频率解释；log-mel还需滤波及模型特定后处理。→ 第34章
+
 <a id="video-vae"></a>
 **时空自动编码器（Video VAE等）** — 将视频压缩为带时间维的latent并解码；时间压缩、首帧、因果性、边界和分块状态按实际实现核对，压缩率不证明无损重构。→ 第32章
 
