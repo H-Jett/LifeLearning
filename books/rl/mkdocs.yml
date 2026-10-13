@@ -94,6 +94,7 @@ nav:
       - 第 10 章 · 信赖域与TRPO: chapters/04-policy-optimization/10-trpo.md
       - 第 11 章 · PPO: chapters/04-policy-optimization/11-ppo.md
       - 第 12 章 · 广义优势估计: chapters/04-policy-optimization/12-gae.md
+      - 🛠 项目2 · PPO与GAE: chapters/04-policy-optimization/P2-ppo-gae.md
   - 思考题参考答案:
       - 第 1 章: qa/01-mdp-qa.md
       - 第 2 章: qa/02-returns-bellman-qa.md
