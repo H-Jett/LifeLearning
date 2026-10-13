@@ -5,6 +5,9 @@
 
 ## 视觉表征基础
 
+<a id="instruction-contract"></a>
+**指令监督契约（Instruction supervision contract）** — 规定问题/答案、可见证据、坐标/格式及模板中哪些token计入目标；JSON或mask可返回不代表语义和边界正确。→ 第14章
+
 <a id="data-provenance"></a>
 **数据来源与组（Provenance / source group）** — 记录原始图像/文档/视频来源、派生视图和文本生成历史；group split防止关联样本跨训练/验收，但不等于已完成语义去重。→ 第13章
 
