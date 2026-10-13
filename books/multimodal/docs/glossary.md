@@ -118,6 +118,9 @@ cross-attention 得到整图表示（SigLIP、CoCa 用），可看作把 CLS 的
 
 ## 模型与架构
 
+<a id="video-vae"></a>
+**时空自动编码器（Video VAE等）** — 将视频压缩为带时间维的latent并解码；时间压缩、首帧、因果性、边界和分块状态按实际实现核对，压缩率不证明无损重构。→ 第32章
+
 <a id="cfg"></a>
 **CFG（Classifier-Free Guidance）** — 组合条件与基准预测来改变采样场；系数约定、空条件/negative条件以及是否使用guidance embedding需明确。更强引导不保证更好质量或更多样性。→ 第31章
 

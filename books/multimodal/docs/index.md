@@ -74,7 +74,8 @@
 - ✅ 第 29 章 [采样加速](chapters/06-generation/29-sampling-acceleration.md)
 - ✅ 第 30 章 [架构演进](chapters/06-generation/30-architecture-evolution.md)
 - ✅ 第 31 章 [条件与可控](chapters/06-generation/31-conditioning-control.md)
-- 🔜 第 32 章 · 视频生成
+- ✅ 第 32 章 [视频生成](chapters/06-generation/32-video-generation.md)
+- 🔜 第 33 章 · 理解与生成统一
 
 ## 学习环境
 
