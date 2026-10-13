@@ -1,0 +1,8 @@
+packing lengths=[5, 9, 4], effective_targets=6, logits_max_error=4.441e-16, gradient_max_error=1.110e-16, loss=3.561954
+negative controls: cross_sample_attention_error=1.002556, unreset_absolute_position_error=2.729443
+all-token teaching case: naive_shift_targets=17, safe_with_boundaries=15, extra_boundary_targets=2
+dense packed score entries=324; separate sum(n^2)=122; block mask alone does not skip dense matmul
+lengths=[24, 264, 48, 144, 28, 268, 52, 148], useful=976, original_padded_slots=1648, bucketed_slots=992, utilization=0.5922->0.9839
+SIMULATED attention-cost DP: round_robin=[6368, 184160], greedy=[95440, 95088], greedy_indices=[[5, 3, 2, 0], [1, 7, 6, 4]]; proxy only, not latency
+SIMULATED DDP average: target_counts=[2,5], global_token_mean_grad=-1.028571, mean_of_local_means=-0.600000, count_weighted_grad=-1.028571
+无真实图像编码/FlashAttention变长kernel/分布式执行/吞吐测量；随机attention只验证packing语义。

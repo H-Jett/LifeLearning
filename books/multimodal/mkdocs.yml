@@ -100,6 +100,7 @@ nav:
   - 第四部分 · 多模态训练工程:
       - chapters/04-training-engineering/00-intro.md
       - 第 17 章 · 显存预算: chapters/04-training-engineering/17-memory-budget.md
+      - 第 18 章 · 变长视觉token: chapters/04-training-engineering/18-variable-tokens.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md
       - 第 2 章: qa/02-vit-qa.md
@@ -118,6 +119,7 @@ nav:
       - 第 15 章: qa/15-preference-grounding-qa.md
       - 第 16 章: qa/16-evaluation-qa.md
       - 第 17 章: qa/17-memory-budget-qa.md
+      - 第 18 章: qa/18-variable-tokens-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

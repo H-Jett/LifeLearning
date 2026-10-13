@@ -58,7 +58,8 @@
 - ✅ 第 15 章 [偏好对齐与幻觉](chapters/03-training-paradigms/15-preference-grounding.md)
 - ✅ 第 16 章 [评测体系](chapters/03-training-paradigms/16-evaluation.md)
 - ✅ 第 17 章 [多模态显存预算](chapters/04-training-engineering/17-memory-budget.md)
-- 🔜 第 18 章 · 变长视觉token
+- ✅ 第 18 章 [变长视觉token](chapters/04-training-engineering/18-variable-tokens.md)
+- 🔜 第 19 章 · 并行策略
 
 ## 学习环境
 

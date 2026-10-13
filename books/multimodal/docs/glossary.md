@@ -148,6 +148,12 @@ EVA-CLIP 是相关的图文对比训练系列。具体模型的训练阶段与�
 
 ## 推理与工程
 
+<a id="bucketing"></a>
+**Bucketing（分桶组批）** — 将长度或成本相近的样本组为batch，减少padding或负载差异；需要同时保留随机性与覆盖率。→ 第18章
+
+<a id="sequence-packing"></a>
+**Sequence packing（序列打包）** — 把多个逻辑样本放到一个物理序列，并保留边界、位置、模态映射和损失契约。减少padding是否变成加速取决于kernel与调度。→ 第18章
+
 <a id="activation-memory"></a>
 **激活内存（Activation memory）** — 前向中间结果及为反向保存的张量所占内存。依赖序列长度、后端与checkpoint策略，不能仅用参数量推出；它只是训练峰值的一部分。→ 第17章
 
