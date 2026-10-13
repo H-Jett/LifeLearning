@@ -46,7 +46,8 @@
 - ✅ 第 13 章 [为什么LLM需要RL](chapters/05-rlhf/13-why-rl.md)
 - ✅ 第 14 章 [奖励模型](chapters/05-rlhf/14-reward-model.md)
 - ✅ 第 15 章 [把PPO用到LLM上](chapters/05-rlhf/15-llm-ppo.md)
-- 🔜 第 16 章 · DPO及其变体
+- ✅ 第 16 章 [DPO及其变体](chapters/06-preference-methods/16-dpo.md)
+- 🔜 第 17 章 · GRPO与组内相对优势
 - 🛠 [项目3 · 奖励学习与压力测试](chapters/05-rlhf/P3-reward-audit.md)（骨架与独立评分器可用）
 - 🛠 [项目2 · PPO裁剪与GAE](chapters/04-policy-optimization/P2-ppo-gae.md)（骨架与独立评分器可用）
 - 🛠 [项目1 · 手写REINFORCE](chapters/03-policy-gradient/P1-reinforce.md)（骨架与独立评分器可用）

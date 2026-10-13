@@ -1,5 +1,8 @@
 # 术语表
 
+<a id="dpo"></a>
+**直接偏好优化（DPO）**：利用回答在策略与reference之间的序列log概率比值构造偏好分类损失；经典离线DPO无在线rollout和独立critic。
+
 <a id="response-mask"></a>
 **回答mask（response mask）**：指定生成回答中的有效动作位置；排除prompt/padding，EOS是否包含按任务明确，因果logit需错位对齐。
 

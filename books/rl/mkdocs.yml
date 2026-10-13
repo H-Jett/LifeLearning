@@ -101,6 +101,9 @@ nav:
       - 第 14 章 · 奖励模型: chapters/05-rlhf/14-reward-model.md
       - 第 15 章 · 把PPO用到LLM上: chapters/05-rlhf/15-llm-ppo.md
       - 🛠 项目3 · 奖励学习与压力测试: chapters/05-rlhf/P3-reward-audit.md
+  - 第六部分 · 偏好优化与组内优势:
+      - chapters/06-preference-methods/00-intro.md
+      - 第 16 章 · DPO及其变体: chapters/06-preference-methods/16-dpo.md
   - 思考题参考答案:
       - 第 1 章: qa/01-mdp-qa.md
       - 第 2 章: qa/02-returns-bellman-qa.md
@@ -117,6 +120,7 @@ nav:
       - 第 13 章: qa/13-why-rl-qa.md
       - 第 14 章: qa/14-reward-model-qa.md
       - 第 15 章: qa/15-llm-ppo-qa.md
+      - 第 16 章: qa/16-dpo-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改
