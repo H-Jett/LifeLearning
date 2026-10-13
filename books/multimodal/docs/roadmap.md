@@ -21,7 +21,7 @@ VLM 架构与训练范式、多模态特有的工程问题。
 |----|------|----------------|------|
 | 1 | 图像如何变成 token | patchify = 图像的 tokenizer；视觉 token 数由像素决定 | ✅ |
 | 2 | ViT：把 Transformer 用到图像上 | CLS token / 位置编码 / 注意力距离实测，与 GPT 的异同 | ✅ |
-| 3 | CLIP：对比学习怎么把图文对齐 | InfoNCE / 温度 / zero-shot / 词袋式对齐的结构性上限 | ✅ |
+| 3 | CLIP：对比学习怎么把图文对齐 | InfoNCE / 温度 / zero-shot / 组合探针与证据边界 | ✅ |
 | 4 | [视觉编码器家族](chapters/01-vision-basics/04-encoder-families.md) | CLIP / SigLIP / DINOv2 / EVA：训练目标与输出接口 | ✅ |
 | 5 | [预处理与分辨率](chapters/01-vision-basics/05-preprocessing.md) | 实际crop视野、归一化与token预算 | ✅ |
 | — | [第一部分小结](chapters/01-vision-basics/summary.md) | 输入/输出/预算速查 | ✅ |

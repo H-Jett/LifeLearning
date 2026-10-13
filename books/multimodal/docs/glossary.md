@@ -112,7 +112,7 @@ cross-attention 得到整图表示（SigLIP、CoCa 用），可看作把 CLS 的
 <a id="bag-of-words"></a>
 **词袋式对齐（Bag-of-Words Behavior）** — 对比模型只优化整句 ↔ 整图的相似度，
 对词序、数量、属性绑定不敏感的现象（Winoground、ARO 等基准量化了这一点）。
-这是 CLIP 的**结构性**上限，也是 VLM 必须接 LLM 做细粒度推理的原因。→ 第 3、15 章
+这是部分受测模型的经验现象，不是结构无法表达关系的定理；训练数据与监督可改变表现，接LLM也需独立验收。→ 第3、15章
 
 <a id="penultimate-layer"></a>
 **倒数第二层特征（Penultimate Layer）** — LLaVA 系 VLM 取视觉塔**倒数第二层**的 patch token

@@ -9,7 +9,7 @@ python check.py --verbose  # 看失败样例的详细对比
 
 完整题目、验收标准、提示与常见坑：
 [`docs/chapters/01-vision-basics/P1-token-budget.md`](../../docs/chapters/01-vision-basics/P1-token-budget.md)
-（网页版：<https://h-jett.github.io/MultiModalLearning/chapters/01-vision-basics/P1-token-budget/>）
+网页版地址见本书首页的项目导航。
 
 需要的依赖：`transformers`、`pillow`（不下载模型权重，纯 CPU 可跑）。
 模型可用 `MM_VLM` 环境变量指向本地副本。

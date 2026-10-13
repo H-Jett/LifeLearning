@@ -6,7 +6,7 @@
   A) 双塔 + 相似度矩阵：4 张图 × 6 句话，看对角线是否亮；顺手验证"投影后归一化"这套流程；
   B) 温度系数：CLIP 学出来的 logit_scale 是多少？把温度调大调小，概率分布怎么变；
   C) prompt 工程：裸标签 vs "a photo of a {}" vs 多模板集成，zero-shot 分数差多少；
-  D) CLIP 的短板（诚实说明）：计数、空间关系、属性绑定——这些是"词袋式对齐"的代价；
+  D) 单图探针：计数、空间关系、属性绑定，仅作当前模型/输入的示例；
   E) VLM 到底取哪一层：投影后的 512 维 pooled 特征 vs 倒数第二层的 patch token。
 
 单卡即可。图片由 exercises/common.py 准备（下载失败会退化成合成图，实验仍能跑）。
@@ -77,7 +77,7 @@ def part_b(model, sim):
     scale = model.logit_scale.exp().item()
     print(f"CLIP 学出来的 logit_scale.exp() = {scale:.2f}"
           f"   → 等价温度 τ = 1/{scale:.2f} = {1 / scale:.4f}")
-    print("（论文里 τ 被参数化成 exp(logit_scale) 并做了上限裁剪，防止训练早期爆掉）")
+    print("（inverse temperature=exp(logit_scale)，τ=exp(-logit_scale)；论文训练限幅不等于本HF推理会自动clip）")
 
     row = sim[1]           # 拿第二张图（两只猫）那一行做演示
     print(f"\n以『两只猫』那张图为例，看不同温度下的 softmax：")
@@ -144,7 +144,7 @@ def part_c(model, processor, imgs):
 
 def part_d(model, processor, imgs):
     print("\n" + SEP)
-    print("D) CLIP 的短板：它更像『词袋匹配』而不是『理解』")
+    print("D) 当前CLIP单图组合探针：计数、空间关系与属性绑定")
     print(SEP)
     two_cats = [i for n, i, _ in imgs if n == "two_cats.jpg"][0]
 
@@ -168,8 +168,8 @@ def part_d(model, processor, imgs):
 
     print("\n诚实说明：这是**单张图的几个探针**，不是基准评测，别当成定量结论。")
     print("但方向和文献一致（Winoground、ARO 等基准）：对比学习优化的是**整句 ↔ 整图**的相似度，")
-    print("句子里的词序、数量、绑定关系很容易被『平均掉』——所以 CLIP 常被形容为词袋式对齐。")
-    print("这也正是 VLM 需要一个 LLM 接在后面的原因：细粒度推理交给 LLM，CLIP 只负责给好特征。")
+    print("文献发现部分受测模型对组合关系不敏感；本例不能证明CLIP结构无法表达关系。")
+    print("可以改数据/难负样本、加定位监督或接语言模型；各路线均需独立下游验收。")
 
 
 def part_e(model, processor, imgs):
@@ -193,10 +193,9 @@ def part_e(model, processor, imgs):
     same = cos(last[:, 1:], penult[:, 1:], dim=-1)
     print(f"\n最后一层与倒数第二层的 patch token 逐个比 cosine："
           f"均值 {same.mean():.3f}  最小 {same.min():.3f}  最大 {same.max():.3f}")
-    print("→ 两层**并不相同**，差异主要来自最后一层为了『对比学习目标』做的特化。")
-    print("\nLLaVA 论文的经验做法与解读：最后一层被训练成『为图文对比服务的全局摘要』，")
-    print("局部细节相对被压缩；倒数第二层保留更多空间/细节信息，更适合喂给 LLM 做细粒度问答。")
-    print("（诚实说明：这是消融实验得到的工程经验，不是理论定理；也有模型选别的层或多层融合。）")
+    print("→ 两层数值不同，cosine对照不能识别差异的原因或下游哪层更好。")
+    print("经典HF LLaVA配置采用倒数第二层；选择其它层或多层融合应做下游消融。")
+    print("本例没有运行选层质量消融，不把结构接口选择称为细节保留量的定理。")
 
 
 def main():
