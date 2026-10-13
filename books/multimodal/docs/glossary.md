@@ -118,6 +118,12 @@ cross-attention 得到整图表示（SigLIP、CoCa 用），可看作把 CLS 的
 
 ## 模型与架构
 
+<a id="dit"></a>
+**DiT（Diffusion Transformer）** — 原始工作在latent patches上采用Transformer作为生成预测器骨干；骨干本身不决定全部训练路径、条件和采样器。→ 第30章
+
+<a id="adaln"></a>
+**adaLN（Adaptive Layer Normalization）** — 用条件预测归一化后hidden的shift/scale；adaLN-zero还含初始为零的残差门控等设置。梯度启动需按完整输出图判断。→ 第30章
+
 <a id="flow-matching"></a>
 **Flow Matching** — 按定义的概率路径回归速度场，以ODE等生成采样；路径、端点耦合、时间方向和求解器需明确。它不是简单将epsilon重命名为velocity。→ 第29章
 

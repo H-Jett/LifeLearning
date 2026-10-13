@@ -1,0 +1,8 @@
+latent=[2, 4, 8, 8], patch=2, patch_vectors=[2, 16, 16], exact_unpatchify=True, input_gradient_all_one=True
+ANALYTICAL latent grid8x8 patch=1: tokens=64, dense attention score entries per head=4096
+ANALYTICAL latent grid8x8 patch=2: tokens=16, dense attention score entries per head=256
+ANALYTICAL latent grid8x8 patch=4: tokens=4, dense attention score entries per head=16
+toy UNet skip: down=[2, 8, 4, 4], up=[2, 8, 8, 8], concatenated=[2, 12, 8, 8], out=[2, 4, 8, 8]
+adaLN-zero initial: identity_error=0.0, attention_weight_grad_norm=0.0, modulation_grad_norm=0.060360
+after one modulation update: attention_weight_grad_norm=0.000283
+本block为单头、无完整位置/时间/类别embed与输出层的机制实现，不是完整DiT；UNet是shape示例。没有SD/SDXL/FLUX权重、VAE或生成质量/性能复现。
