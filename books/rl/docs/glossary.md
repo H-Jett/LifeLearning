@@ -1,5 +1,8 @@
 # 术语表
 
+<a id="gae"></a>
+**广义优势估计（GAE）**：对多步TD残差作gamma×lambda加权和；终止、截断、padding与采样边界分别决定bootstrap和递推。
+
 <a id="ppo-clip"></a>
 **PPO裁剪目标**：对重要性比率乘优势及其裁剪版本取较小者；限制有利方向的surrogate收益，不是概率比率或KL的硬约束。
 
