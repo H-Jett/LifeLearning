@@ -44,7 +44,8 @@
 - ✅ 第 11 章 [PPO](chapters/04-policy-optimization/11-ppo.md)
 - ✅ 第 12 章 [广义优势估计](chapters/04-policy-optimization/12-gae.md)
 - ✅ 第 13 章 [为什么LLM需要RL](chapters/05-rlhf/13-why-rl.md)
-- 🔜 第 14 章 · 奖励模型
+- ✅ 第 14 章 [奖励模型](chapters/05-rlhf/14-reward-model.md)
+- 🔜 第 15 章 · 把PPO用到LLM上
 - 🛠 [项目2 · PPO裁剪与GAE](chapters/04-policy-optimization/P2-ppo-gae.md)（骨架与独立评分器可用）
 - 🛠 [项目1 · 手写REINFORCE](chapters/03-policy-gradient/P1-reinforce.md)（骨架与独立评分器可用）
 - 硬件：NVIDIA RTX 5090 (32 GiB) 单卡即可跑完前几部分的练习；LLM 后训练部分按需上更大显存。

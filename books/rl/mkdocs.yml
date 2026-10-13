@@ -98,6 +98,7 @@ nav:
   - 第五部分 · RLHF:
       - chapters/05-rlhf/00-intro.md
       - 第 13 章 · 为什么LLM需要RL: chapters/05-rlhf/13-why-rl.md
+      - 第 14 章 · 奖励模型: chapters/05-rlhf/14-reward-model.md
   - 思考题参考答案:
       - 第 1 章: qa/01-mdp-qa.md
       - 第 2 章: qa/02-returns-bellman-qa.md
@@ -112,6 +113,7 @@ nav:
       - 第 11 章: qa/11-ppo-qa.md
       - 第 12 章: qa/12-gae-qa.md
       - 第 13 章: qa/13-why-rl-qa.md
+      - 第 14 章: qa/14-reward-model-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

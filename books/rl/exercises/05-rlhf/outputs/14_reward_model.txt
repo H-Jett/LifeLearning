@@ -1,0 +1,4 @@
+actual CPU BT confounded: weight[quality,verbosity]=[1.5035504140472342, 1.5035504140472342], train_pair_accuracy=1.000, loss=0.002448, counterfactual_margin=0.000000, optimizer_selected_index=1, true_quality=-1, proxy_score=6.014202
+actual CPU BT balanced: weight[quality,verbosity]=[2.4682155460165243, 0.0], train_pair_accuracy=1.000, loss=0.007176, counterfactual_margin=4.936431, optimizer_selected_index=0, true_quality=1, proxy_score=2.468216
+actual stable pair loss extreme margins=[0.0, 1000.0]; common score offset cancels, scale changes calibration
+quality/verbosity是公开受控特征，不是从真实文本提取；无LLM、真实标注、人类胜率或大规模reward hacking复现。
