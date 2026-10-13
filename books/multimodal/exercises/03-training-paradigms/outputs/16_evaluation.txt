@@ -1,0 +1,6 @@
+custom choice protocol: Answer: B -> B; appended rationale -> invalid; no guessing from substring
+custom ratio protocol: 50% == 0.5; NaN rejected; OCR exact AB12S/AB123=0, ANLS-like=.8; normalized edit distance exactly .5 ->0
+toy scores=[1.0, 0.0, 0.8, 1.0, 1.0, 0.0], all_rows_mean=0.633333; mixed metrics not comparable to official leaderboard
+format-invalid kept as failures: denominator=6, score=0.633333; silently dropping invalid denominator=5, inflated_score=0.760000
+simulation rows=32, source_groups=16, mean=0.500, percentile bootstrap repeats=5000; row_interval=[0.34375, 0.65625], group_interval=[0.25, 0.75]
+所有prediction/score为自拟或模拟；未下载MMMU/MathVista/DocVQA/MMBench，未调用评审模型，未证明无评测污染。

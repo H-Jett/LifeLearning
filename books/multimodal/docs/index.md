@@ -56,7 +56,8 @@
 - ✅ 第 13 章 [多模态数据管线](chapters/03-training-paradigms/13-data-pipeline.md)
 - ✅ 第 14 章 [指令数据构造](chapters/03-training-paradigms/14-instruction-data.md)
 - ✅ 第 15 章 [偏好对齐与幻觉](chapters/03-training-paradigms/15-preference-grounding.md)
-- 🔜 第 16 章 · 评测体系
+- ✅ 第 16 章 [评测体系](chapters/03-training-paradigms/16-evaluation.md)
+- 🔜 第 17 章 · 多模态显存预算
 
 ## 学习环境
 

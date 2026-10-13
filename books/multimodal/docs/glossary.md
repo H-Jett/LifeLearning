@@ -5,6 +5,9 @@
 
 ## 视觉表征基础
 
+<a id="evaluation-protocol"></a>
+**评测协议（Evaluation protocol）** — 固定数据/split、输入处理、prompt/生成、答案抽取、评分与失败分母的约定；同名任务在不同协议下的分数不必可比较。→ 第16章
+
 <a id="visual-hallucination"></a>
 **视觉幻觉（Visual hallucination）** — 将当前视觉证据不支持的对象、数量、属性或关系作为事实输出；需要区分错误、观察缺失与不确定，并与任务指标共同评测。→ 第15章
 
