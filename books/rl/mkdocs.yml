@@ -107,6 +107,9 @@ nav:
       - 第 17 章 · GRPO与组内相对优势: chapters/06-preference-methods/17-grpo.md
       - 第 18 章 · 可验证奖励与RLAIF: chapters/06-preference-methods/18-rlvr-rlaif.md
       - 🛠 项目4 · tiny Llama GRPO单步: chapters/06-preference-methods/P4-grpo-step.md
+  - 第七部分 · 工程实战:
+      - chapters/07-engineering/00-intro.md
+      - 第 19 章 · 训练稳定性: chapters/07-engineering/19-stability.md
   - 思考题参考答案:
       - 第 1 章: qa/01-mdp-qa.md
       - 第 2 章: qa/02-returns-bellman-qa.md
@@ -126,6 +129,7 @@ nav:
       - 第 16 章: qa/16-dpo-qa.md
       - 第 17 章: qa/17-grpo-qa.md
       - 第 18 章: qa/18-rlvr-rlaif-qa.md
+      - 第 19 章: qa/19-stability-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

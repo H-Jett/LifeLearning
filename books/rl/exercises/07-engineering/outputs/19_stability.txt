@@ -1,0 +1,6 @@
+actual CPU population reward optimization beta=0.0: proxy 1.120000->1.994482, independent_quality 0.850000->0.005148, KL=2.254701, entropy=0.038462
+actual CPU population reward optimization beta=0.2: proxy 1.120000->1.935582, independent_quality 0.850000->0.059374, KL=1.910773, entropy=0.285825
+actual CPU population reward optimization beta=2.0: proxy 1.120000->1.173868, independent_quality 0.850000->0.795301, KL=0.014251, entropy=0.741402
+actual exp(logratio20): FP16_finite=False, FP32_finite=True
+nonfinite loss检查在backward/step前拒绝，本例参数未更新；不把裁剪梯度当修复inf。
+本例枚举三候选目标，不是PPO/GRPO实训；奖励代理人为错设，KL限制偏移但不修正错误代理。
