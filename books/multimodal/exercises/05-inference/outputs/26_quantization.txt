@@ -1,0 +1,9 @@
+controlled row scales: per_row=False, per_row_relative_RMSE=[1.0, 0.2663005292415619, 0.02442578785121441, 0.00300241238437593], stored_weight_plus_scale_bytes=68, original_FP32_bytes=256
+controlled row scales: per_row=True, per_row_relative_RMSE=[0.0037769051268696785, 0.004768032114952803, 0.005162469111382961, 0.00300241238437593], stored_weight_plus_scale_bytes=80, original_FP32_bytes=256
+ANALYTICAL toy activation calibration range=[-1,1], evaluation range=[-20,20], out_of_range_fraction=0.947631, dequantized_max=1.0
+actual CPU FP32 tiny HF LLaVA, torch=2.8.0a0+5228986c39.nv25.05, transformers=4.55.2, model_tensor_payload_bytes=119736
+vision_only: replaced_linears=12, tensor_payload_bytes=108344, logits_max_error=0.001561, logits_relative_L2=0.002567, two_last_position_argmax_agreement=1.00
+language_only: replaced_linears=15, tensor_payload_bytes=63544, logits_max_error=0.003316, logits_relative_L2=0.010617, two_last_position_argmax_agreement=1.00
+vision_connector_language: replaced_linears=29, tensor_payload_bytes=47800, logits_max_error=0.004093, logits_relative_L2=0.010949, two_last_position_argmax_agreement=1.00
+weight-only存储：保留conv、embedding、norm等原dtype；每次forward反量化到FP32并创建临时权重，未运行原生INT8算子。
+payload不含临时反量化、allocator、KV或并行副本；两样本随机logits一致率不等于视觉任务质量、端侧容量或速度。未复现AWQ/SmoothQuant。

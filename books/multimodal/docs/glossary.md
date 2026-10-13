@@ -154,6 +154,9 @@ EVA-CLIP 是相关的图文对比训练系列。具体模型的训练阶段与�
 
 ## 推理与工程
 
+<a id="ptq"></a>
+**PTQ（Post-Training Quantization）** — 训练完成后对权重/激活等做量化；校准、格式、保留模块、kernel与验证任务决定实际效果。低bit存储不自动等于低bit计算。→ 第26章
+
 <a id="prefix-caching"></a>
 **Prefix caching（前缀缓存）** — 复用已计算合法前缀的模型状态，跳过对应prefill。多模态身份、位置、模型/adapter及完整前文需匹配；不能仅按图像占位token命中。→ 第24章
 

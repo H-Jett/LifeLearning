@@ -67,7 +67,8 @@
 - ✅ 第 23 章 [VLM推理特征](chapters/05-inference/23-vlm-inference.md)
 - ✅ 第 24 章 [缓存与复用](chapters/05-inference/24-cache-reuse.md)
 - ✅ 第 25 章 [引擎支持](chapters/05-inference/25-engine-support.md)
-- 🔜 第 26 章 · 量化与端侧
+- ✅ 第 26 章 [量化与端侧](chapters/05-inference/26-quantization-edge.md)
+- 🔜 实战项目4 · VLM服务压测与调优
 
 ## 学习环境
 
