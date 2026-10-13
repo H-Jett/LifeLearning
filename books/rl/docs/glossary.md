@@ -1,5 +1,8 @@
 # 术语表
 
+<a id="actor-critic"></a>
+**Actor-Critic**：actor表示并优化策略，critic估计回报或优势供actor更新；critic目标误差和actor策略误差需要分别验收。
+
 <a id="baseline"></a>
 **策略梯度基线（baseline）**：从回报权重减去不依赖当前动作的量，条件score期望为0时不改期望梯度；有限batch基线和梯度传播需另检查。
 
