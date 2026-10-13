@@ -50,6 +50,7 @@
 - ✅ 第 17 章 [GRPO与组内相对优势](chapters/06-preference-methods/17-grpo.md)
 - ✅ 第 18 章 [可验证奖励与RLAIF](chapters/06-preference-methods/18-rlvr-rlaif.md)
 - 🔜 第 19 章 · 训练稳定性
+- 🛠 [项目4 · tiny Llama GRPO单步](chapters/06-preference-methods/P4-grpo-step.md)（骨架与独立评分器可用）
 - 🛠 [项目3 · 奖励学习与压力测试](chapters/05-rlhf/P3-reward-audit.md)（骨架与独立评分器可用）
 - 🛠 [项目2 · PPO裁剪与GAE](chapters/04-policy-optimization/P2-ppo-gae.md)（骨架与独立评分器可用）
 - 🛠 [项目1 · 手写REINFORCE](chapters/03-policy-gradient/P1-reinforce.md)（骨架与独立评分器可用）

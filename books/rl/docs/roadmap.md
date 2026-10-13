@@ -85,7 +85,7 @@
 - ✅ [**项目1 · 手写REINFORCE**](chapters/03-policy-gradient/P1-reinforce.md)（第三部分后）：两步延迟奖励，回报/梯度/单步更新与两seed在线学习评分；
 - ✅ [**项目2 · PPO裁剪与GAE**](chapters/04-policy-optimization/P2-ppo-gae.md)（第四部分后）：有限和、分段导数、终止/截断与一次SGD独立评分；
 - ✅ [**项目3 · 奖励学习与压力测试**](chapters/05-rlhf/P3-reward-audit.md)（第五部分后）：受控BT学习、混杂反事实与独立质量差评分；
-- **项目 4 · 在小模型上跑通 GRPO 的一次更新**（第六部分后）。
+- ✅ [**项目4 · tiny Llama GRPO单步**](chapters/06-preference-methods/P4-grpo-step.md)（第六部分后）：固定候选fixture、真实HF动作概率与独立SGD对齐，在线生成留作加分项。
 
 具体交付物与验收标准等写到对应部分时再定稿。
 
