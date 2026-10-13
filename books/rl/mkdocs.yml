@@ -78,10 +78,14 @@ nav:
       - 第 1 章 · 从监督学习到强化学习：MDP 骨架: chapters/01-foundations/01-mdp.md
       - 第 2 章 · 回报、价值与贝尔曼方程: chapters/01-foundations/02-returns-bellman.md
       - 第 3 章 · 探索与利用: chapters/01-foundations/03-exploration.md
+  - 第二部分 · 值方法:
+      - chapters/02-value-methods/00-intro.md
+      - 第 4 章 · 动态规划与蒙特卡洛: chapters/02-value-methods/04-dp-mc.md
   - 思考题参考答案:
       - 第 1 章: qa/01-mdp-qa.md
       - 第 2 章: qa/02-returns-bellman-qa.md
       - 第 3 章: qa/03-exploration-qa.md
+      - 第 4 章: qa/04-dp-mc-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

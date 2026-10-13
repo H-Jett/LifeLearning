@@ -1,5 +1,8 @@
 # 术语表
 
+<a id="monte-carlo"></a>
+**蒙特卡洛价值估计（MC）**：用实际采样的完整回报估计价值，不用下一状态的当前价值作目标；first-visit与every-visit的采样统计不同。
+
 <a id="regret"></a>
 **遗憾（regret）**：相对明确参照策略的累计回报损失；pseudo-regret使用真实期望奖励差，不能混同单次采样奖励差。
 
