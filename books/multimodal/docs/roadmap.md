@@ -57,7 +57,7 @@ VLM 架构与训练范式、多模态特有的工程问题。
 | 章 | 主题 | 一句话学到什么 | 状态 |
 |----|------|----------------|------|
 | 12 | [训练阶段与冻结策略](chapters/03-training-paradigms/12-training-stages.md) | 实际更新范围、stale grad与train/eval边界 | ✅ |
-| 13 | 多模态数据管线 | 图文对来源、caption 合成、清洗与去重 | ⬜ |
+| 13 | [多模态数据管线](chapters/03-training-paradigms/13-data-pipeline.md) | 来源/配对导读、同像素hash与组split实际反例 | ✅ |
 | 14 | 指令数据构造 | OCR / 图表 / 定位 / 多轮：能力是被数据教出来的 | ⬜ |
 | 15 | 偏好对齐与幻觉 | 多模态 DPO/RLHF，"看图说瞎话"怎么治 | ⬜ |
 | 16 | 评测体系 | MMMU / MathVista / DocVQA / MMBench 与评测污染 | ⬜ |

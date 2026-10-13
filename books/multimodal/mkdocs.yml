@@ -93,6 +93,7 @@ nav:
   - 第三部分 · 多模态训练范式:
       - chapters/03-training-paradigms/00-intro.md
       - 第 12 章 · 训练阶段与冻结策略: chapters/03-training-paradigms/12-training-stages.md
+      - 第 13 章 · 多模态数据管线: chapters/03-training-paradigms/13-data-pipeline.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md
       - 第 2 章: qa/02-vit-qa.md
@@ -106,6 +107,7 @@ nav:
       - 第 10 章: qa/10-model-interfaces-qa.md
       - 第 11 章: qa/11-token-compression-qa.md
       - 第 12 章: qa/12-training-stages-qa.md
+      - 第 13 章: qa/13-data-pipeline-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

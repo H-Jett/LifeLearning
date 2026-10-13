@@ -5,6 +5,9 @@
 
 ## 视觉表征基础
 
+<a id="data-provenance"></a>
+**数据来源与组（Provenance / source group）** — 记录原始图像/文档/视频来源、派生视图和文本生成历史；group split防止关联样本跨训练/验收，但不等于已完成语义去重。→ 第13章
+
 <a id="freezing-policy"></a>
 **冻结策略（Freezing policy）** — 指定阶段中哪些参数记录梯度并被optimizer更新；还需独立规定模块train/eval、已有grad、buffer及optimizer state。→ 第12章
 
