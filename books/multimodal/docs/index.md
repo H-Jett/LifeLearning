@@ -62,7 +62,8 @@
 - ✅ 第 19 章 [并行策略](chapters/04-training-engineering/19-parallel-strategies.md)
 - ✅ 第 20 章 [数据吞吐](chapters/04-training-engineering/20-data-throughput.md)
 - ✅ 第 21 章 [稳定性与调试](chapters/04-training-engineering/21-stability-debugging.md)
-- 🔜 第 22 章 · MFU与性能剖析
+- ✅ 第 22 章 [MFU与性能剖析](chapters/04-training-engineering/22-mfu-profiling.md)
+- 🔜 实战项目3 · 训一个VLM
 
 ## 学习环境
 
