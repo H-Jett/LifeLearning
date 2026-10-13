@@ -75,7 +75,7 @@ VLM 架构与训练范式、多模态特有的工程问题。
 | 17 | 显存预算 | 视觉塔 + 连接器 + LLM 三段式怎么算，激活为什么更凶 | ✅ |
 | 18 | 变长视觉 token | packing / bucketing / DP 间负载不均衡 | ✅ |
 | 19 | 并行策略 | 视觉塔与 LLM 切法不同；序列并行、MoE 的多模态变体 | ✅ |
-| 20 | 数据吞吐 | 图像/视频解码是 CPU 瓶颈：dataloader、WebDataset | ⬜ |
+| 20 | 数据吞吐 | 读取、解码、组批与等待：DataLoader、WebDataset | ✅ |
 | 21 | 稳定性与调试 | loss spike、模态坍塌、bf16/fp8 的坑 | ⬜ |
 | 22 | MFU 与性能剖析 | 多模态训练怎么算 MFU、瓶颈怎么定位 | ⬜ |
 | 🛠 | **实战项目 3 · 训一个 VLM（第三+第四部分合并）** | 造一份小规模多模态 SFT 数据 → LoRA 微调 → 用 packing 把吞吐调上去 → 评测 before/after | ⬜ |

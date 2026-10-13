@@ -148,6 +148,9 @@ EVA-CLIP 是相关的图文对比训练系列。具体模型的训练阶段与�
 
 ## 推理与工程
 
+<a id="webdataset"></a>
+**WebDataset** — 以tar shard保存与顺序读取样本的数据格式/工具生态，常用相同stem配对多个模态成员。分片、采样、解码和重复统计仍需明确。→ 第20章
+
 <a id="sequence-parallelism"></a>
 **Sequence parallelism（SP）** — 本书采用Megatron 2022论文语义：与TP配合，将部分逐token模块的激活沿序列分配。名称在其他实现中可能含义不同。→ 第19章
 

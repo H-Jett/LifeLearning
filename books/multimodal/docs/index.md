@@ -60,7 +60,8 @@
 - ✅ 第 17 章 [多模态显存预算](chapters/04-training-engineering/17-memory-budget.md)
 - ✅ 第 18 章 [变长视觉token](chapters/04-training-engineering/18-variable-tokens.md)
 - ✅ 第 19 章 [并行策略](chapters/04-training-engineering/19-parallel-strategies.md)
-- 🔜 第 20 章 · 数据吞吐
+- ✅ 第 20 章 [数据吞吐](chapters/04-training-engineering/20-data-throughput.md)
+- 🔜 第 21 章 · 稳定性与调试
 
 ## 学习环境
 

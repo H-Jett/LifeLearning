@@ -102,6 +102,7 @@ nav:
       - 第 17 章 · 显存预算: chapters/04-training-engineering/17-memory-budget.md
       - 第 18 章 · 变长视觉token: chapters/04-training-engineering/18-variable-tokens.md
       - 第 19 章 · 并行策略: chapters/04-training-engineering/19-parallel-strategies.md
+      - 第 20 章 · 数据吞吐: chapters/04-training-engineering/20-data-throughput.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md
       - 第 2 章: qa/02-vit-qa.md
@@ -122,6 +123,7 @@ nav:
       - 第 17 章: qa/17-memory-budget-qa.md
       - 第 18 章: qa/18-variable-tokens-qa.md
       - 第 19 章: qa/19-parallel-strategies-qa.md
+      - 第 20 章: qa/20-data-throughput-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改
