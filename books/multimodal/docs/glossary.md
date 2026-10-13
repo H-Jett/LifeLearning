@@ -86,6 +86,9 @@ cross-attention 得到整图表示（SigLIP、CoCa 用），可看作把 CLS 的
 
 ## 图文对齐
 
+<a id="modality-collapse"></a>
+**模态坍塌（Modality collapse）** — 在本应依赖多模态的任务中，模型对某些模态利用不足的现象。需用任务相关干预、接口与梯度证据诊断，低训练loss本身不足以排除。→ 第21章
+
 <a id="clip"></a>
 **CLIP (Contrastive Language-Image Pre-training)** — 用对比学习把图像与文本对齐到同一空间的**双塔**模型
 （Radford et al., 2021）。两塔独立编码，只在最后算点积，因此可离线建索引、但**没有跨模态细粒度交互**。→ 第 3 章

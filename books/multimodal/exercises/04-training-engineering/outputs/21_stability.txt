@@ -1,0 +1,18 @@
+torch=2.8.0a0+5228986c39.nv25.05, GPU=NVIDIA GeForce RTX 5090
+cast torch.float16: 1.001->1.0009765625, 100000->inf
+cast torch.bfloat16: 1.001->1.0, 100000->99840.0
+naive_exp_softmax=[nan, nan], stable_softmax=[0.2689414322376251, 0.7310585975646973]
+zero_effective_targets: naive 0/0=nan; 必须先定义拒绝/跳过/图连接零损失与分布式一致策略
+toy shortcut correlated_cues: train_accuracy=1.00, balanced_counterfactual_accuracy=0.50, weights(image,text)=[0.845330536365509, 0.845330536365509], final_train_loss=0.000499
+toy shortcut half_text_zero: train_accuracy=1.00, balanced_counterfactual_accuracy=0.50, weights(image,text)=[3.6775193214416504, 0.7658246159553528], final_train_loss=0.012602
+toy shortcut text_zero: train_accuracy=1.00, balanced_counterfactual_accuracy=1.00, weights(image,text)=[3.935708999633789, 0.0], final_train_loss=0.019480
+actual BF16 autocast: output=torch.bfloat16, weight=torch.float32, gradient=torch.float32, finite=True
+actual FP16 GradScaler: injected_inf=True, scale=128.0->64.0, weight_max_update=0.000000
+actual FP16 GradScaler: injected_inf=False, scale=64.0->64.0, weight_max_update=0.031909
+actual Transformer Engine=2.5.0+f05f12c9, FP8 DelayedScaling HYBRID, amax_history_len=16; fixed weights, no optimizer
+  pass=0, input_factor=1, output_relative_L2=0.040250, weight_gradient_relative_L2=0.054753
+  pass=1, input_factor=1, output_relative_L2=0.036710, weight_gradient_relative_L2=0.053496
+  pass=2, input_factor=1000, output_relative_L2=0.996883, weight_gradient_relative_L2=0.999992
+  pass=3, input_factor=1000, output_relative_L2=0.036710, weight_gradient_relative_L2=0.990240
+  pass=4, input_factor=1000, output_relative_L2=0.036710, weight_gradient_relative_L2=0.054390
+数值与toy捷径是机制实验；未运行完整VLM收敛、生产质量评测或低精度性能压测。
