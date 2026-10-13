@@ -100,6 +100,7 @@ nav:
       - 第 13 章 · 为什么LLM需要RL: chapters/05-rlhf/13-why-rl.md
       - 第 14 章 · 奖励模型: chapters/05-rlhf/14-reward-model.md
       - 第 15 章 · 把PPO用到LLM上: chapters/05-rlhf/15-llm-ppo.md
+      - 🛠 项目3 · 奖励学习与压力测试: chapters/05-rlhf/P3-reward-audit.md
   - 思考题参考答案:
       - 第 1 章: qa/01-mdp-qa.md
       - 第 2 章: qa/02-returns-bellman-qa.md

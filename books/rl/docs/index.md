@@ -47,6 +47,7 @@
 - ✅ 第 14 章 [奖励模型](chapters/05-rlhf/14-reward-model.md)
 - ✅ 第 15 章 [把PPO用到LLM上](chapters/05-rlhf/15-llm-ppo.md)
 - 🔜 第 16 章 · DPO及其变体
+- 🛠 [项目3 · 奖励学习与压力测试](chapters/05-rlhf/P3-reward-audit.md)（骨架与独立评分器可用）
 - 🛠 [项目2 · PPO裁剪与GAE](chapters/04-policy-optimization/P2-ppo-gae.md)（骨架与独立评分器可用）
 - 🛠 [项目1 · 手写REINFORCE](chapters/03-policy-gradient/P1-reinforce.md)（骨架与独立评分器可用）
 - 硬件：NVIDIA RTX 5090 (32 GiB) 单卡即可跑完前几部分的练习；LLM 后训练部分按需上更大显存。
