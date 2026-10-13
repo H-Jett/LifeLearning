@@ -52,7 +52,8 @@
 - ✅ 第 11 章 [视觉token压缩](chapters/02-vlm-architecture/11-token-compression.md)
 - ✅ [第二部分小结](chapters/02-vlm-architecture/summary.md)
 - 🛠 [实战项目2 · 手搓mini-VLM](chapters/02-vlm-architecture/P2-mini-vlm.md)（骨架与评分器可用）
-- 🔜 第 12 章 · 训练阶段与冻结策略
+- ✅ 第 12 章 [训练阶段与冻结策略](chapters/03-training-paradigms/12-training-stages.md)
+- 🔜 第 13 章 · 多模态数据管线
 
 ## 学习环境
 

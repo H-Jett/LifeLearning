@@ -5,6 +5,9 @@
 
 ## 视觉表征基础
 
+<a id="freezing-policy"></a>
+**冻结策略（Freezing policy）** — 指定阶段中哪些参数记录梯度并被optimizer更新；还需独立规定模块train/eval、已有grad、buffer及optimizer state。→ 第12章
+
 <a id="token-reduction"></a>
 **Token reduction（token数量压缩）** — 通过prune、merge、pool或query减少某阶段序列长度。需说明压缩位置、选择成本与信息损失；token减少不自动等于服务提速或质量不变。→ 第11章
 
