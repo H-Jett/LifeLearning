@@ -1,5 +1,8 @@
 # 术语表
 
+<a id="policy-gradient"></a>
+**策略梯度**：对参数化策略的期望回报求梯度；score-function估计通过动作log概率求导，不要求对环境或离散动作求导。
+
 <a id="target-network"></a>
 **目标网络（target network）**：用于构造自举目标的延迟参数副本；硬复制与软更新是不同同步方案，不是冻结全部学习。
 
