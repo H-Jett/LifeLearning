@@ -1,5 +1,8 @@
 # 术语表
 
+<a id="response-mask"></a>
+**回答mask（response mask）**：指定生成回答中的有效动作位置；排除prompt/padding，EOS是否包含按任务明确，因果logit需错位对齐。
+
 <a id="bradley-terry"></a>
 **Bradley–Terry偏好模型**：两候选被选择概率用其标量分数差的sigmoid建模；只约束相对分数，不能直接解释为绝对质量。
 

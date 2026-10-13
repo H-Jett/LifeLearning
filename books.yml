@@ -53,7 +53,7 @@ books:
     subtitle: 从 MDP、策略梯度到 RLHF/GRPO
     description: 面向懂深度学习与 LLM、但没系统学过 RL 的工程师；从最小 RL 骨架讲到今天 LLM 后训练在用的方法。
     status: 进行中
-    progress: 已完成第 1–14 章（正文、实验与答案）
+    progress: 已完成第 1–15 章（正文、实验与答案）
     palette:                       # 紫罗兰，与 infra 青蓝(185)、mm 赤橙(257)均 ≥ 120
       primary: "#6D3FB0"           # 紫罗兰：页头 / 主色
       accent: "#8A5CD0"            # 链接 hover / 强调

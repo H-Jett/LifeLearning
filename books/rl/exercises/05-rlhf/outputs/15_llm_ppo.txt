@@ -1,0 +1,4 @@
+actual CPU tiny Llama, prompt2, response_lengths=[1, 2, 3, 2], response_valid=8, sampled_response_IDs=[[12, 0, 0], [11, 7, 0], [9, 1, 4], [13, 5, 0]], terminal_parity_rewards=[1.0, -1.0, 1.0, -1.0]
+actual one update: policy_loss=-0.184743, value_MSE=1.634609, actor_parameter_max_change=0.040526, padding_logp_grad=0, reference_grad=None, after_new_old_ratio_range=[0.901860,1.469261]
+actual tensor parameter bytes: actor=41344, shared_backbone_critic_head=132, reference=41344; reward is rule, no RM weights
+gamma1 lambda.95；末token奇偶为自定奖励、固定response长度非EOS任务；无真实语义、TRL调用或训练后质量提升结论。
