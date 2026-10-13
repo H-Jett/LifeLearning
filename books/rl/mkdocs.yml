@@ -104,6 +104,7 @@ nav:
   - 第六部分 · 偏好优化与组内优势:
       - chapters/06-preference-methods/00-intro.md
       - 第 16 章 · DPO及其变体: chapters/06-preference-methods/16-dpo.md
+      - 第 17 章 · GRPO与组内相对优势: chapters/06-preference-methods/17-grpo.md
   - 思考题参考答案:
       - 第 1 章: qa/01-mdp-qa.md
       - 第 2 章: qa/02-returns-bellman-qa.md
@@ -121,6 +122,7 @@ nav:
       - 第 14 章: qa/14-reward-model-qa.md
       - 第 15 章: qa/15-llm-ppo-qa.md
       - 第 16 章: qa/16-dpo-qa.md
+      - 第 17 章: qa/17-grpo-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改
