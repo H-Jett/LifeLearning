@@ -50,7 +50,9 @@
 - ✅ 第 9 章 [位置编码、多图与视频](chapters/02-vlm-architecture/09-positions-video.md)
 - ✅ 第 10 章 [主流模型拆解对比](chapters/02-vlm-architecture/10-model-interfaces.md)
 - ✅ 第 11 章 [视觉token压缩](chapters/02-vlm-architecture/11-token-compression.md)
-- 🔜 第二部分小结与实战项目2
+- ✅ [第二部分小结](chapters/02-vlm-architecture/summary.md)
+- 🛠 [实战项目2 · 手搓mini-VLM](chapters/02-vlm-architecture/P2-mini-vlm.md)（骨架与评分器可用）
+- 🔜 第 12 章 · 训练阶段与冻结策略
 
 ## 学习环境
 

@@ -88,6 +88,8 @@ nav:
       - 第 9 章 · 位置编码、多图与视频: chapters/02-vlm-architecture/09-positions-video.md
       - 第 10 章 · 主流模型拆解对比: chapters/02-vlm-architecture/10-model-interfaces.md
       - 第 11 章 · 视觉token压缩: chapters/02-vlm-architecture/11-token-compression.md
+      - 第二部分小结: chapters/02-vlm-architecture/summary.md
+      - 🛠 实战项目 2 · 手搓mini-VLM: chapters/02-vlm-architecture/P2-mini-vlm.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md
       - 第 2 章: qa/02-vit-qa.md

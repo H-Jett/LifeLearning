@@ -43,8 +43,8 @@ VLM 架构与训练范式、多模态特有的工程问题。
 | 9 | [位置编码、多图与视频](chapters/02-vlm-architecture/09-positions-video.md) | 实际M-RoPE偏移、时间dtype反例与采样边界 | ✅ |
 | 10 | [主流模型拆解对比](chapters/02-vlm-architecture/10-model-interfaces.md) | 固定config与四类接口、真实小Gemma projector | ✅ |
 | 11 | [视觉token压缩](chapters/02-vlm-architecture/11-token-compression.md) | 质量权重特例、query反例与含pool成本的实测 | ✅ |
-| — | 第二部分小结（速查） | 一页纸复习 | ⬜ |
-| 🛠 | **实战项目 2 · 手搓一个 mini-VLM** | CLIP + 小 LLM + MLP projector 拼出能跑前向的 VLM，输出与 HF 实现逐层对齐 | ⬜ |
+| — | [第二部分小结](chapters/02-vlm-architecture/summary.md) | 接口、位置、压缩与证据复盘 | ✅ |
+| 🛠 | [**实战项目2 · 手搓mini-VLM**](chapters/02-vlm-architecture/P2-mini-vlm.md) | 随机tiny CLIP+Llama逐层/整体对齐HF，CPU评分 | ✅ 可做 |
 
 > **学完能**：读懂任一 VLM 的 modeling 代码，解释它为什么这么设计。
 
@@ -153,6 +153,8 @@ VLM 架构与训练范式、多模态特有的工程问题。
 这本书讲**多模态特有**的部分。遇到通用 infra 概念，本书直接引用那本，不重复造轮子。
 
 ## 调整记录
+
+- 2026-10-13：完成第二部分第6–11章、小结与项目2。项目2用自包含随机tiny HF架构验收接口/梯度，不宣称语义能力，预训练接入留作加分项；记录Qwen2.5-VL固定实现的时间dtype反例及压缩输出误差。
 
 - 2026-10-12：完成第 4 章，以原始方法和固定实现版本讲解训练目标、输出接口；损失与随机小视觉塔实验只验证机制。
 
