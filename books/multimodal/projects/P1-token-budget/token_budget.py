@@ -3,7 +3,7 @@
 """
 实战项目 1：图像 token 预算计算器 —— 骨架代码（你要填的地方标了 TODO）
 
-任务说明见 docs/projects/P1-token-budget.md。
+任务说明见 docs/chapters/01-vision-basics/P1-token-budget.md。
 验收：`python check.py`（对照 transformers 的真实 processor 打分）。
 
 四个要实现的函数：
@@ -23,14 +23,14 @@ import math
 
 # --------------------------------------------------------------------------- 1
 def smart_resize(height, width, factor=28, min_pixels=56 * 56, max_pixels=12845056):
-    """把 (height, width) 调整成能被 factor 整除、且像素总数落在 [min_pixels, max_pixels] 的尺寸。
+    """复现官方smart_resize；像素边界验收限于题目声明的可行配置与用例。
 
     要求：
       - 尽量保持原始长宽比；
       - 返回的 h、w 都是 factor 的整数倍，且都 >= factor；
       - factor 对齐后如果像素数超过 max_pixels，要等比缩小到不超过（注意取整方向）；
       - 如果像素数小于 min_pixels，要等比放大到不小于（注意取整方向）；
-      - 极端长宽比（如 4000×50）也不能崩。
+      - 题目六组边界用例需通过；任意比例/像素区间不承诺总可行。
 
     Args:
         height, width: 原图高、宽（像素）

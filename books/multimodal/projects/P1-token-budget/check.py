@@ -4,14 +4,14 @@
 实战项目 1 的自动评分脚本。
 
 对照真源 = transformers 里 Qwen2.5-VL 的**真实 image processor 输出**（不是我的实现），
-所以过了就是真的对了。
+通过仅代表当前版本与这些用例的对照通过。
 
 用法：
     python check.py              # 打分
     python check.py --verbose    # 打印失败样例的详细对比
     python check.py --n 500      # 随机样例数（默认 200）
 
-题目：docs/projects/P1-token-budget.md
+题目：docs/chapters/01-vision-basics/P1-token-budget.md
 """
 
 import argparse
@@ -69,11 +69,13 @@ def main():
     ap.add_argument("--verbose", action="store_true")
     ap.add_argument("--n", type=int, default=200, help="随机样例数")
     args = ap.parse_args()
+    if args.n < 1:
+        ap.error('--n 必须为正数')
 
     from transformers import AutoConfig, AutoProcessor
 
     print(f"加载对照真源：{VLM_MODEL}（只读 processor/config，不下权重）")
-    proc = AutoProcessor.from_pretrained(VLM_MODEL)
+    proc = AutoProcessor.from_pretrained(VLM_MODEL, use_fast=False)
     ip = proc.image_processor
     cfg = AutoConfig.from_pretrained(VLM_MODEL)
     tcfg = getattr(cfg, "text_config", cfg)
