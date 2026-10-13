@@ -105,6 +105,7 @@ nav:
       - 第 20 章 · 数据吞吐: chapters/04-training-engineering/20-data-throughput.md
       - 第 21 章 · 稳定性与调试: chapters/04-training-engineering/21-stability-debugging.md
       - 第 22 章 · MFU与性能剖析: chapters/04-training-engineering/22-mfu-profiling.md
+      - 🛠 实战项目 3 · 训一个VLM: chapters/04-training-engineering/P3-vlm-sft.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md
       - 第 2 章: qa/02-vit-qa.md

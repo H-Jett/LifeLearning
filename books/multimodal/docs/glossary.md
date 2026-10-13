@@ -118,6 +118,9 @@ cross-attention 得到整图表示（SigLIP、CoCa 用），可看作把 CLS 的
 
 ## 模型与架构
 
+<a id="lora"></a>
+**LoRA（Low-Rank Adaptation）** — 冻结原矩阵W，学习低秩更新`alpha/r × BA`。注入层、rank、缩放、其他可训练模块需明确；只训练输出头adapter不等于给所有attention层加LoRA。→ 项目3
+
 <a id="siglip"></a>
 **SigLIP（Sigmoid Loss for Language-Image Pre-training）** — 本书此处指 2023 年原始方法：
 用逐图文 pair 的 sigmoid 损失训练双塔，正负 pair 项求和后按图文对数归一化。
