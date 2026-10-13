@@ -127,6 +127,7 @@ nav:
       - chapters/07-audio-omni/00-intro.md
       - 第 34 章 · 语音表征与ASR: chapters/07-audio-omni/34-audio-asr.md
       - 第 35 章 · Speech LLM: chapters/07-audio-omni/35-speech-llm.md
+      - 第 36 章 · Omni模型: chapters/07-audio-omni/36-omni.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md
       - 第 2 章: qa/02-vit-qa.md
@@ -163,6 +164,7 @@ nav:
       - 第 33 章: qa/33-unified-understanding-generation-qa.md
       - 第 34 章: qa/34-audio-asr-qa.md
       - 第 35 章: qa/35-speech-llm-qa.md
+      - 第 36 章: qa/36-omni-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

@@ -79,7 +79,8 @@
 - 🛠 [实战项目5 · 从零实现扩散](chapters/06-generation/P5-ddpm.md)（骨架与评分器可用）
 - ✅ 第 34 章 [语音表征与ASR](chapters/07-audio-omni/34-audio-asr.md)
 - ✅ 第 35 章 [Speech LLM](chapters/07-audio-omni/35-speech-llm.md)
-- 🔜 第 36 章 · Omni模型
+- ✅ 第 36 章 [Omni模型](chapters/07-audio-omni/36-omni.md)
+- 🔜 第 37 章 · 从零训一个mini-VLM
 
 ## 学习环境
 
