@@ -1,5 +1,8 @@
 # 术语表
 
+<a id="target-network"></a>
+**目标网络（target network）**：用于构造自举目标的延迟参数副本；硬复制与软更新是不同同步方案，不是冻结全部学习。
+
 <a id="bootstrap"></a>
 **自举（bootstrapping）**：更新目标包含已有的价值估计；不是统计bootstrap重采样。TD误差为一步奖励加折扣下一价值减当前价值。
 

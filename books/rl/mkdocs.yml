@@ -82,12 +82,14 @@ nav:
       - chapters/02-value-methods/00-intro.md
       - 第 4 章 · 动态规划与蒙特卡洛: chapters/02-value-methods/04-dp-mc.md
       - 第 5 章 · 时序差分与Q-learning: chapters/02-value-methods/05-td-q-learning.md
+      - 第 6 章 · 深度Q网络: chapters/02-value-methods/06-dqn.md
   - 思考题参考答案:
       - 第 1 章: qa/01-mdp-qa.md
       - 第 2 章: qa/02-returns-bellman-qa.md
       - 第 3 章: qa/03-exploration-qa.md
       - 第 4 章: qa/04-dp-mc-qa.md
       - 第 5 章: qa/05-td-q-learning-qa.md
+      - 第 6 章: qa/06-dqn-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

@@ -36,7 +36,8 @@
 - ✅ 第 3 章 [探索与利用](chapters/01-foundations/03-exploration.md)
 - ✅ 第 4 章 [动态规划与蒙特卡洛](chapters/02-value-methods/04-dp-mc.md)
 - ✅ 第 5 章 [时序差分与Q-learning](chapters/02-value-methods/05-td-q-learning.md)
-- 🔜 第 6 章 · 深度Q网络
+- ✅ 第 6 章 [深度Q网络](chapters/02-value-methods/06-dqn.md)
+- 🔜 第 7 章 · 策略梯度与REINFORCE
 - 硬件：NVIDIA RTX 5090 (32 GiB) 单卡即可跑完前几部分的练习；LLM 后训练部分按需上更大显存。
 
 章节按路线图依次补齐，练习输出与答案随章节同步；具体进度见上方列表。
