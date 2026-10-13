@@ -1,7 +1,7 @@
 # 第 10 章 GPU 架构深入
 
-> 本章目标：搞清 GPU 怎么组织和执行计算（SM / warp / SIMT / Tensor Core），把第 1 章的
-> memory/compute-bound 升级成定量的 **roofline** 模型，并用 **Brent 定理**理解并行加速的上限。
+> 本章目标：搞清GPU怎么组织和执行计算（SM[^sm] / warp[^warp] / SIMT / Tensor Core[^tc]），把第1章的
+> memory/compute-bound升级成定量的 **roofline**[^roofline] 模型，并用 **Brent 定理**理解并行加速的上限。
 > 数据在 RTX 5090 上实测。
 
 ## 10.1 GPU vs CPU：吞吐 vs 延迟
