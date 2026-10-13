@@ -1,0 +1,9 @@
+analytic CFG w=0, condition=positive-class: mean=-0.006316, std=1.025210, positive_fraction=0.497500, within_positive_center_radius_.5=0.473850
+analytic CFG w=1, condition=positive-class: mean=0.997653, std=0.243430, positive_fraction=1.000000, within_positive_center_radius_.5=0.959200
+analytic CFG w=3, condition=positive-class: mean=1.255303, std=0.152763, positive_fraction=1.000000, within_positive_center_radius_.5=0.929300
+analytic CFG w=7, condition=positive-class: mean=1.504473, std=0.123522, positive_fraction=1.000000, within_positive_center_radius_.5=0.535600
+条件分布真实mean=1,std=.25；CFG采样场为已知Gaussian混合的解析式，不是训练好的图像网络。
+toy zero-projection control: base_output_error=0.0, initial_trunk_grad=0.0, zero_projection_grad=0.510947
+after one projection update: trunk_grad=0.011235, frozen_base_unchanged=True; not complete ControlNet
+LoRA B=0 initialization: A_grad_norm=0.0, B_grad_norm=0.030842, adapter_params=32 vs full_weight=64
+编辑强度/掩码/VAE/文本条件未复现；没有ControlNet或LoRA图像训练、真实图片美观/约束指标或推理加速数据。

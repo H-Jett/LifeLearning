@@ -73,7 +73,8 @@
 - ✅ 第 28 章 [扩散基础](chapters/06-generation/28-ddpm-basics.md)
 - ✅ 第 29 章 [采样加速](chapters/06-generation/29-sampling-acceleration.md)
 - ✅ 第 30 章 [架构演进](chapters/06-generation/30-architecture-evolution.md)
-- 🔜 第 31 章 · 条件与可控
+- ✅ 第 31 章 [条件与可控](chapters/06-generation/31-conditioning-control.md)
+- 🔜 第 32 章 · 视频生成
 
 ## 学习环境
 

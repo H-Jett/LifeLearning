@@ -118,6 +118,9 @@ cross-attention 得到整图表示（SigLIP、CoCa 用），可看作把 CLS 的
 
 ## 模型与架构
 
+<a id="cfg"></a>
+**CFG（Classifier-Free Guidance）** — 组合条件与基准预测来改变采样场；系数约定、空条件/negative条件以及是否使用guidance embedding需明确。更强引导不保证更好质量或更多样性。→ 第31章
+
 <a id="dit"></a>
 **DiT（Diffusion Transformer）** — 原始工作在latent patches上采用Transformer作为生成预测器骨干；骨干本身不决定全部训练路径、条件和采样器。→ 第30章
 
