@@ -111,6 +111,7 @@ nav:
       - chapters/07-engineering/00-intro.md
       - 第 19 章 · 训练稳定性: chapters/07-engineering/19-stability.md
       - 第 20 章 · rollout与分布式: chapters/07-engineering/20-rollout-distributed.md
+      - 第 21 章 · 评测与回归: chapters/07-engineering/21-evaluation.md
   - 思考题参考答案:
       - 第 1 章: qa/01-mdp-qa.md
       - 第 2 章: qa/02-returns-bellman-qa.md
@@ -132,6 +133,7 @@ nav:
       - 第 18 章: qa/18-rlvr-rlaif-qa.md
       - 第 19 章: qa/19-stability-qa.md
       - 第 20 章: qa/20-rollout-distributed-qa.md
+      - 第 21 章: qa/21-evaluation-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

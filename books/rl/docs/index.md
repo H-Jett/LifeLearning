@@ -51,7 +51,7 @@
 - ✅ 第 18 章 [可验证奖励与RLAIF](chapters/06-preference-methods/18-rlvr-rlaif.md)
 - ✅ 第 19 章 [训练稳定性](chapters/07-engineering/19-stability.md)
 - ✅ 第 20 章 [rollout与分布式](chapters/07-engineering/20-rollout-distributed.md)
-- 🔜 第 21 章 · 评测与回归
+- ✅ 第 21 章 [评测与回归](chapters/07-engineering/21-evaluation.md)
 - 🛠 [项目4 · tiny Llama GRPO单步](chapters/06-preference-methods/P4-grpo-step.md)（骨架与独立评分器可用）
 - 🛠 [项目3 · 奖励学习与压力测试](chapters/05-rlhf/P3-reward-audit.md)（骨架与独立评分器可用）
 - 🛠 [项目2 · PPO裁剪与GAE](chapters/04-policy-optimization/P2-ppo-gae.md)（骨架与独立评分器可用）
