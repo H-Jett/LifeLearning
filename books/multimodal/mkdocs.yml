@@ -122,6 +122,7 @@ nav:
       - 第 31 章 · 条件与可控: chapters/06-generation/31-conditioning-control.md
       - 第 32 章 · 视频生成: chapters/06-generation/32-video-generation.md
       - 第 33 章 · 理解与生成统一: chapters/06-generation/33-unified-understanding-generation.md
+      - 🛠 实战项目 5 · 从零实现扩散: chapters/06-generation/P5-ddpm.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md
       - 第 2 章: qa/02-vit-qa.md

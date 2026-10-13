@@ -76,7 +76,8 @@
 - ✅ 第 31 章 [条件与可控](chapters/06-generation/31-conditioning-control.md)
 - ✅ 第 32 章 [视频生成](chapters/06-generation/32-video-generation.md)
 - ✅ 第 33 章 [理解与生成统一](chapters/06-generation/33-unified-understanding-generation.md)
-- 🔜 实战项目5 · 从零实现扩散
+- 🛠 [实战项目5 · 从零实现扩散](chapters/06-generation/P5-ddpm.md)（骨架与评分器可用）
+- 🔜 第 34 章 · 语音表征与ASR
 
 ## 学习环境
 
