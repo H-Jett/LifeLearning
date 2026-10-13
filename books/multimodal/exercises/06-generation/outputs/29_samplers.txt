@@ -1,0 +1,18 @@
+CPU float64 analytic Gaussian, samples=40000, target_std=[0.5, 2.0], alpha_bar_T=0.00004036; same initial noise for all runs
+DDIM analytic eta=0, NFE=1000: empirical_std=[0.4994437974579923, 1.9916516117938046], max_relative_std_error=0.004174
+DDIM analytic eta=0, NFE=100: empirical_std=[0.486772038642707, 1.9646204810344863], max_relative_std_error=0.026456
+DDIM analytic eta=0, NFE=20: empirical_std=[0.43127072247649406, 1.8430412470671313], max_relative_std_error=0.137459
+DDIM analytic eta=0, NFE=5: empirical_std=[0.22551432578010255, 1.360026588267014], max_relative_std_error=0.548971
+DDIM analytic eta=0, NFE=1: empirical_std=[0.0015912746520768254, 0.025342022929604212], max_relative_std_error=0.996817
+DDIM analytic eta=1, NFE=1000: empirical_std=[0.4954925387210411, 1.9883374935804756], max_relative_std_error=0.009015
+DDIM analytic eta=1, NFE=100: empirical_std=[0.4704384346510262, 1.9475267573222677], max_relative_std_error=0.059123
+DDIM analytic eta=1, NFE=20: empirical_std=[0.3869577127627468, 1.719167122822869], max_relative_std_error=0.226085
+DDIM analytic eta=1, NFE=5: empirical_std=[0.21123969726558017, 1.1565448503966407], max_relative_std_error=0.577521
+DDIM analytic eta=1, NFE=1: empirical_std=[0.0015912746520768254, 0.025342022929604212], max_relative_std_error=0.996817
+Flow analytic independent-endpoint path + Euler NFE=1000: empirical_std=[0.5002096432725636, 1.9918376082686482], max_relative_std_error=0.004081
+Flow analytic independent-endpoint path + Euler NFE=100: empirical_std=[0.4935828599886481, 1.965449720021636], max_relative_std_error=0.017275
+Flow analytic independent-endpoint path + Euler NFE=20: empirical_std=[0.46513085005185595, 1.8521536566907295], max_relative_std_error=0.073923
+Flow analytic independent-endpoint path + Euler NFE=5: empirical_std=[0.3699333249747223, 1.4730765772842187], max_relative_std_error=0.263462
+Flow analytic independent-endpoint path + Euler NFE=1: empirical_std=[0.0, 0.0], max_relative_std_error=1.000000
+NFE按每次解析场调用计，不含CFG双条件/额外网络；未训练Flow Matching/蒸馏/Consistency网络，未测真实图像质量或计算时延。
+一维边缘std只是受限诊断；终端先验有小近似偏差，有限样本也有统计误差，不能当精确密度复现。

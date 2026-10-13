@@ -118,6 +118,12 @@ cross-attention 得到整图表示（SigLIP、CoCa 用），可看作把 CLS 的
 
 ## 模型与架构
 
+<a id="flow-matching"></a>
+**Flow Matching** — 按定义的概率路径回归速度场，以ODE等生成采样；路径、端点耦合、时间方向和求解器需明确。它不是简单将epsilon重命名为velocity。→ 第29章
+
+<a id="nfe"></a>
+**NFE（Number of Function Evaluations）** — 生成过程中场/网络的评估次数。需注明多路条件、高阶求解与额外网络口径；相同NFE不保证相同计算量。→ 第29章
+
 <a id="diffusion"></a>
 **Diffusion（扩散模型）** — 通过带噪数据学习反向去噪或相关生成过程，从噪声迭代构造样本。每轮联合更新多个位置不意味着位置独立。→ 第27–29章
 

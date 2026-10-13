@@ -71,7 +71,8 @@
 - 🛠 [实战项目4 · VLM服务压测与调优](chapters/05-inference/P4-serving-bench.md)（骨架与评分器可用）
 - ✅ 第 27 章 [生成范式总览](chapters/06-generation/27-generation-families.md)
 - ✅ 第 28 章 [扩散基础](chapters/06-generation/28-ddpm-basics.md)
-- 🔜 第 29 章 · 采样加速
+- ✅ 第 29 章 [采样加速](chapters/06-generation/29-sampling-acceleration.md)
+- 🔜 第 30 章 · 架构演进
 
 ## 学习环境
 
