@@ -35,7 +35,7 @@ MC等待结局才更新，没有价值自举，但长路径回报可能方差高
 
 DP小模型的解可作为独立真源，MC让环境路径验证转移表与奖励索引。记录策略、每个状态样本数、terminal值和折扣。模型正确性不由残差保证；如果模拟器与表都共享同一错误，应加入手工路径解析（本章向右三步$-.05+.9(-.05)+.9^2=0.715$）。
 
-参考：[David Silver DP讲义](https://www.davidsilver.uk/wp-content/uploads/2020/03/DP.pdf)、[MC/TD讲义](https://www.davidsilver.uk/wp-content/uploads/2020/03/MC-TD.pdf)，并与Sutton–Barto第4/5章定义核对；查阅2026-10-13。本章是自包含有限链，未复现大型控制任务。
+参考：[Stanford CS234官方笔记：DP、MC与TD](https://web.stanford.edu/class/archive/cs/cs234/cs234.1224/CS234Win2019/slides/lnotes3.pdf)，并与[Sutton–Barto作者草稿第4/5章](https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf)定义核对；查阅2026-10-13。本章是自包含有限链，未复现大型控制任务。
 
 [^mc]: [蒙特卡洛估计](../../glossary.md#monte-carlo)。
 

@@ -1,5 +1,8 @@
 # 术语表
 
+<a id="bootstrap"></a>
+**自举（bootstrapping）**：更新目标包含已有的价值估计；不是统计bootstrap重采样。TD误差为一步奖励加折扣下一价值减当前价值。
+
 <a id="monte-carlo"></a>
 **蒙特卡洛价值估计（MC）**：用实际采样的完整回报估计价值，不用下一状态的当前价值作目标；first-visit与every-visit的采样统计不同。
 
