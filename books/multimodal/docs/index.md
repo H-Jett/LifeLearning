@@ -48,7 +48,8 @@
 - ✅ 第 7 章 [LLaVA系](chapters/02-vlm-architecture/07-llava.md)
 - ✅ 第 8 章 [动态分辨率](chapters/02-vlm-architecture/08-dynamic-resolution.md)
 - ✅ 第 9 章 [位置编码、多图与视频](chapters/02-vlm-architecture/09-positions-video.md)
-- 🔜 第 10 章 · 主流模型拆解对比
+- ✅ 第 10 章 [主流模型拆解对比](chapters/02-vlm-architecture/10-model-interfaces.md)
+- 🔜 第 11 章 · 视觉token压缩
 
 ## 学习环境
 

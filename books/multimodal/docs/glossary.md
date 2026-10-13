@@ -5,6 +5,9 @@
 
 ## 视觉表征基础
 
+<a id="pixel-unshuffle"></a>
+**Pixel unshuffle（空间到通道重排）** — 将局部空间元素重排到通道维，减少空间位置数并增加通道；重排本身区别于平均池化，后续映射可能另有压缩。→ 第10章
+
 <a id="m-rope"></a>
 **M-RoPE（Multimodal Rotary Position Embedding）** — 为语言侧不同rotary通道段使用时间/高度/宽度坐标；文本三轴相同，视觉按网格/时间生成。位置跨度与实际token数量不同。→ 第9章
 

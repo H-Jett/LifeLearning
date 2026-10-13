@@ -41,7 +41,7 @@ VLM 架构与训练范式、多模态特有的工程问题。
 | 7 | [LLaVA系](chapters/02-vlm-architecture/07-llava.md) | 实际特征接入、answer-only目标与两种冻结策略 | ✅ |
 | 8 | [动态分辨率](chapters/02-vlm-architecture/08-dynamic-resolution.md) | 实际processor/merger、隔离mask与AnyRes/NaViT边界 | ✅ |
 | 9 | [位置编码、多图与视频](chapters/02-vlm-architecture/09-positions-video.md) | 实际M-RoPE偏移、时间dtype反例与采样边界 | ✅ |
-| 10 | 主流模型拆解对比 | Qwen2.5-VL / InternVL / LLaVA-OneVision / Gemma 3 | ⬜ |
+| 10 | [主流模型拆解对比](chapters/02-vlm-architecture/10-model-interfaces.md) | 固定config与四类接口、真实小Gemma projector | ✅ |
 | 11 | 视觉 token 压缩 | token pruning/merging：省算力与掉点的边界 | ⬜ |
 | — | 第二部分小结（速查） | 一页纸复习 | ⬜ |
 | 🛠 | **实战项目 2 · 手搓一个 mini-VLM** | CLIP + 小 LLM + MLP projector 拼出能跑前向的 VLM，输出与 HF 实现逐层对齐 | ⬜ |
