@@ -2,7 +2,7 @@
 
 ## 9.1 critic不是动作标签
 
-Actor给动作分布，critic给“从这个状态预计拿多少”。一步TD误差$\delta=r+\gamma V_\phi(s')-V_\phi(s)$可作为优势估计；若$V_\phi=V^\pi$且转移正确，条件期望等于$A^\pi(s,a)$。近似critic不准确时，bootstrap优势可能有偏，不能用第8章纯状态基线证明消除所有误差。
+Actor-Critic[^ac]中actor给动作分布，critic给“从这个状态预计拿多少”。一步TD误差$\delta=r+\gamma V_\phi(s')-V_\phi(s)$可作为优势估计；若$V_\phi=V^\pi$且转移正确，条件期望等于$A^\pi(s,a)$。近似critic不准确时，bootstrap优势可能有偏，不能用第8章纯状态基线证明消除所有误差。
 
 actor最小化$-\log\pi_\theta(a\mid s)\operatorname{stopgrad}(\hat A)$；critic拟合停止梯度的回报目标。共享骨干时，critic loss仍会更新共享参数；仅detach优势不等于两路完全隔离。本章用独立表格参数，便于核验。
 
@@ -39,7 +39,7 @@ critic原始参数不受[0,1]约束，因此能短暂超过真实最大回报1�
 
 参考还包括[Spinning Up VPG的actor/critic伪代码](https://spinningup.openai.com/en/latest/algorithms/vpg.html)，查阅2026-10-13。实验是同步batch的自定一步TD Actor-Critic，不是完整SB3 A2C、异步A3C或论文成绩复现。
 
-[^ac]: [Actor-Critic](../../glossary.md#actor-critic)。本章由actor与critic[^ac]两套独立参数组成。
+[^ac]: [Actor-Critic](../../glossary.md#actor-critic)。本章由两套独立参数组成。
 
 ## 9.5 思考题
 

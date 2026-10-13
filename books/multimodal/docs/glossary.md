@@ -98,7 +98,7 @@ cross-attention 得到整图表示（SigLIP、CoCa 用），可看作把 CLS 的
 
 <a id="infonce"></a>
 **InfoNCE** — 对比学习损失：把"找出配对样本"变成 batch 内的 N 选 1 分类，
-**batch 内其他样本即负样本**，所以 batch size = 负样本数。CLIP 用它的对称版（图→文 + 文→图）。→ 第 3 章
+batch内其它非配对样本提供候选负样本：全局N对图文时每anchor通常有N−1个，而非N个；false negatives仍需处理。CLIP用图→文和文→图目标平均。→ 第3章
 
 <a id="temperature"></a>
 **温度系数 τ（logit_scale）** — 相似度除以 τ 后再 softmax，控制分布锐度：
