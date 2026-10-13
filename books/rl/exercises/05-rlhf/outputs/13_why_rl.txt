@@ -1,0 +1,5 @@
+actual CPU population SFT: probabilities=[0.7999999999988034, 0.10000000000059825, 0.10000000000059825], declared_expected_quality=0.300000
+actual exact-expectation reward optimization beta=0.2: probs=[0.00036063844184554316, 0.0066904380448046825, 0.9929489235133498], reward=1.992588, new_reference_KL=2.258450, vs_closed_form_max_error=8.202e-10
+actual exact-expectation reward optimization beta=0.5: probs=[0.11430660689679052, 0.10557724169371889, 0.7801161514094905], reward=1.665810, new_reference_KL=1.385892, vs_closed_form_max_error=1.964e-09
+actual exact-expectation reward optimization beta=2.0: probs=[0.6468826725120906, 0.13331615113939396, 0.21980117634851556], reward=0.572919, new_reference_KL=0.074012, vs_closed_form_max_error=1.325e-09
+三动作质量数字与示范分布为自定；无语言模型、人类偏好、在线rollout或SFT/RL通用优劣结论。

@@ -95,6 +95,9 @@ nav:
       - 第 11 章 · PPO: chapters/04-policy-optimization/11-ppo.md
       - 第 12 章 · 广义优势估计: chapters/04-policy-optimization/12-gae.md
       - 🛠 项目2 · PPO与GAE: chapters/04-policy-optimization/P2-ppo-gae.md
+  - 第五部分 · RLHF:
+      - chapters/05-rlhf/00-intro.md
+      - 第 13 章 · 为什么LLM需要RL: chapters/05-rlhf/13-why-rl.md
   - 思考题参考答案:
       - 第 1 章: qa/01-mdp-qa.md
       - 第 2 章: qa/02-returns-bellman-qa.md
@@ -108,6 +111,7 @@ nav:
       - 第 10 章: qa/10-trpo-qa.md
       - 第 11 章: qa/11-ppo-qa.md
       - 第 12 章: qa/12-gae-qa.md
+      - 第 13 章: qa/13-why-rl-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改
