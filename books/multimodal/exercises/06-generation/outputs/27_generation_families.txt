@@ -1,0 +1,9 @@
+EXACT enumeration: states=16, AR conditional product vs joint max_error=1.110e-16
+actual sampled AR draws=20000, empirical_joint_max_error=0.002721, exact_pixel_marginals=[0.5, 0.5, 0.5, 0.5]
+pair order=top_horizontal,bottom_horizontal,left_vertical,right_vertical
+exact_adjacent_agreement=[0.9111853564806565, 0.9111853564806565, 0.8248417067960103, 0.8248417067960103]
+AR_sample_agreement=[0.91135, 0.9151, 0.82065, 0.8243]
+parallel_independent_baseline_agreement=[0.49905, 0.496, 0.49625, 0.4932], empirical_pixel_marginals=[0.49435, 0.5015, 0.4974, 0.4924]
+conditional first_pixel=1: constraint_success=1.00, exact_next_pixel_probability=0.911185, sampled_next_pixel_probability=0.912950
+未运行PixelRNN、DDPM或LDM网络；并行独立baseline不是扩散，迭代并行去噪可以有联合依赖。
+4像素精确概率实验不比较真实图像质量、网络速度、VAE重构或生成模型优劣。

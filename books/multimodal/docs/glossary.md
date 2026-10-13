@@ -118,6 +118,12 @@ cross-attention 得到整图表示（SigLIP、CoCa 用），可看作把 CLS 的
 
 ## 模型与架构
 
+<a id="diffusion"></a>
+**Diffusion（扩散模型）** — 通过带噪数据学习反向去噪或相关生成过程，从噪声迭代构造样本。每轮联合更新多个位置不意味着位置独立。→ 第27–29章
+
+<a id="latent-diffusion"></a>
+**Latent diffusion（潜空间扩散）** — 在自动编码器的压缩表示中学习和采样生成过程，再解码到像素；表示空间和生成范式需分别说明。→ 第27、30章
+
 <a id="lora"></a>
 **LoRA（Low-Rank Adaptation）** — 冻结原矩阵W，学习低秩更新`alpha/r × BA`。注入层、rank、缩放、其他可训练模块需明确；只训练输出头adapter不等于给所有attention层加LoRA。→ 项目3
 

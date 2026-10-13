@@ -113,6 +113,9 @@ nav:
       - 第 25 章 · 引擎支持: chapters/05-inference/25-engine-support.md
       - 第 26 章 · 量化与端侧: chapters/05-inference/26-quantization-edge.md
       - 🛠 实战项目 4 · VLM服务压测: chapters/05-inference/P4-serving-bench.md
+  - 第六部分 · 扩散与统一模型:
+      - chapters/06-generation/00-intro.md
+      - 第 27 章 · 生成范式总览: chapters/06-generation/27-generation-families.md
   - 思考题参考答案:
       - 第 1 章: qa/01-image-to-tokens-qa.md
       - 第 2 章: qa/02-vit-qa.md
@@ -140,6 +143,7 @@ nav:
       - 第 24 章: qa/24-cache-reuse-qa.md
       - 第 25 章: qa/25-engine-support-qa.md
       - 第 26 章: qa/26-quantization-edge-qa.md
+      - 第 27 章: qa/27-generation-families-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改
