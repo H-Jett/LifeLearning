@@ -1,5 +1,8 @@
 # 术语表
 
+<a id="baseline"></a>
+**策略梯度基线（baseline）**：从回报权重减去不依赖当前动作的量，条件score期望为0时不改期望梯度；有限batch基线和梯度传播需另检查。
+
 <a id="policy-gradient"></a>
 **策略梯度**：对参数化策略的期望回报求梯度；score-function估计通过动作log概率求导，不要求对环境或离散动作求导。
 

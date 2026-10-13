@@ -86,6 +86,7 @@ nav:
   - 第三部分 · 策略梯度:
       - chapters/03-policy-gradient/00-intro.md
       - 第 7 章 · 策略梯度与REINFORCE: chapters/03-policy-gradient/07-reinforce.md
+      - 第 8 章 · 基线与方差: chapters/03-policy-gradient/08-baselines.md
   - 思考题参考答案:
       - 第 1 章: qa/01-mdp-qa.md
       - 第 2 章: qa/02-returns-bellman-qa.md
@@ -94,6 +95,7 @@ nav:
       - 第 5 章: qa/05-td-q-learning-qa.md
       - 第 6 章: qa/06-dqn-qa.md
       - 第 7 章: qa/07-reinforce-qa.md
+      - 第 8 章: qa/08-baselines-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

@@ -38,7 +38,8 @@
 - ✅ 第 5 章 [时序差分与Q-learning](chapters/02-value-methods/05-td-q-learning.md)
 - ✅ 第 6 章 [深度Q网络](chapters/02-value-methods/06-dqn.md)
 - ✅ 第 7 章 [策略梯度与REINFORCE](chapters/03-policy-gradient/07-reinforce.md)
-- 🔜 第 8 章 · 基线与方差
+- ✅ 第 8 章 [基线与方差](chapters/03-policy-gradient/08-baselines.md)
+- 🔜 第 9 章 · Actor-Critic
 - 硬件：NVIDIA RTX 5090 (32 GiB) 单卡即可跑完前几部分的练习；LLM 后训练部分按需上更大显存。
 
 章节按路线图依次补齐，练习输出与答案随章节同步；具体进度见上方列表。
