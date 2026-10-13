@@ -89,6 +89,9 @@ nav:
       - 第 8 章 · 基线与方差: chapters/03-policy-gradient/08-baselines.md
       - 第 9 章 · Actor-Critic: chapters/03-policy-gradient/09-actor-critic.md
       - 🛠 项目1 · REINFORCE: chapters/03-policy-gradient/P1-reinforce.md
+  - 第四部分 · 现代策略优化:
+      - chapters/04-policy-optimization/00-intro.md
+      - 第 10 章 · 信赖域与TRPO: chapters/04-policy-optimization/10-trpo.md
   - 思考题参考答案:
       - 第 1 章: qa/01-mdp-qa.md
       - 第 2 章: qa/02-returns-bellman-qa.md
@@ -99,6 +102,7 @@ nav:
       - 第 7 章: qa/07-reinforce-qa.md
       - 第 8 章: qa/08-baselines-qa.md
       - 第 9 章: qa/09-actor-critic-qa.md
+      - 第 10 章: qa/10-trpo-qa.md
 
 extra_css:
   - assets/palette.css   # 由 books.yml 下发，勿手改

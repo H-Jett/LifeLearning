@@ -1,5 +1,8 @@
 # 术语表
 
+<a id="trust-region"></a>
+**信赖域（trust region）**：限制新旧策略分布变化的局部优化区域；KL约束方向、状态平均方式及近似求解需明确。
+
 <a id="actor-critic"></a>
 **Actor-Critic**：actor表示并优化策略，critic估计回报或优势供actor更新；critic目标误差和actor策略误差需要分别验收。
 

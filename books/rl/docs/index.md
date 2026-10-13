@@ -40,7 +40,8 @@
 - ✅ 第 7 章 [策略梯度与REINFORCE](chapters/03-policy-gradient/07-reinforce.md)
 - ✅ 第 8 章 [基线与方差](chapters/03-policy-gradient/08-baselines.md)
 - ✅ 第 9 章 [Actor-Critic](chapters/03-policy-gradient/09-actor-critic.md)
-- 🔜 第 10 章 · 信赖域与TRPO
+- ✅ 第 10 章 [信赖域与TRPO](chapters/04-policy-optimization/10-trpo.md)
+- 🔜 第 11 章 · PPO
 - 🛠 [项目1 · 手写REINFORCE](chapters/03-policy-gradient/P1-reinforce.md)（骨架与独立评分器可用）
 - 硬件：NVIDIA RTX 5090 (32 GiB) 单卡即可跑完前几部分的练习；LLM 后训练部分按需上更大显存。
 
