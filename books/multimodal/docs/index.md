@@ -81,7 +81,8 @@
 - ✅ 第 35 章 [Speech LLM](chapters/07-audio-omni/35-speech-llm.md)
 - ✅ 第 36 章 [Omni模型](chapters/07-audio-omni/36-omni.md)
 - ✅ 第 37 章 [从零训一个mini-VLM](chapters/07-audio-omni/37-train-mini-vlm.md)
-- 🔜 第 38 章 · VLM提速与评测
+- ✅ 第 38 章 [VLM提速与评测](chapters/07-audio-omni/38-optimize-evaluate.md)
+- 🔜 第 39 章 · 面试专题
 
 ## 学习环境
 
