@@ -82,9 +82,11 @@
 - ✅ 第 36 章 [Omni模型](chapters/07-audio-omni/36-omni.md)
 - ✅ 第 37 章 [从零训一个mini-VLM](chapters/07-audio-omni/37-train-mini-vlm.md)
 - ✅ 第 38 章 [VLM提速与评测](chapters/07-audio-omni/38-optimize-evaluate.md)
-- 🔜 第 39 章 · 面试专题
+- ✅ 第 39 章 [面试专题](chapters/07-audio-omni/39-interview.md)
 
 ## 学习环境
+
+39章正文、真实练习输出、答案册与5个项目已补齐。第37–38章是受控mini-VLM训练与同权重性能回归；项目保留待读者完成的骨架。
 
 - 硬件：NVIDIA RTX 5090 (32 GiB) 单卡即可跑完第一部分的全部练习
 - 软件：torch 2.8 (CUDA) · transformers 4.55 · Pillow 11 · numpy 1.26

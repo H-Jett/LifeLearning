@@ -15,6 +15,10 @@ flowchart LR
 
 ## 38.2 缓存改变执行范围
 
+视觉缓存不同于[前缀缓存](../../glossary.md#prefix-caching)[^cache]：这里保存投影特征，后者复用骨干前缀计算。
+
+[^cache]: [KV cache](../../glossary.md#kv-cache)与视觉特征分别需要预算和失效管理。
+
 [HF4.55.2源码](https://github.com/huggingface/transformers/blob/v4.55.2/src/transformers/models/llava/modeling_llava.py)中，视觉输出经projector后替换图像占位符embedding；[HF接口文档](https://huggingface.co/docs/transformers/v4.55.4/en/model_doc/llava)说明特征与输入embedding接口。本章重用已投影特征，仍执行语言prefill，不复用KV。
 
 120条请求特征有效载荷491520字节。正常cache与重算logit最大误差0；滚动错配特征，准确率降为0.25。因此上线需第24章所讲的像素、处理器与权重版本缓存键、租户隔离及容量策略。本例提前准备特征，没有实现缓存键查询、淘汰、复制或miss处理。命中计时不能代表总工作负载。
@@ -48,7 +52,7 @@ flowchart LR
 
 > 📖 **参考答案**：[Q1](../../qa/38-optimize-evaluate-qa.md#q1) · [Q2](../../qa/38-optimize-evaluate-qa.md#q2) · [Q3](../../qa/38-optimize-evaluate-qa.md#q3)
 
-## 38.代码与实际输出
+## 38.6 代码与实际输出
 
 在本书目录运行 `python scripts/run_exercises.py 38`。
 

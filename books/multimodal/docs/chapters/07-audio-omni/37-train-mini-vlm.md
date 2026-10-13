@@ -24,7 +24,7 @@ flowchart LR
 
 ## 37.3 实际训练与结果
 
-单RTX5090、FP32/eager、AdamW lr0.001、weight_decay0、batch24、clip_grad_norm1，800步有放回采样。视觉塔参数逐一比较完全不变；train时单独设视觉塔eval。优化连接器和语言参数，真实answer-only交叉熵如下。
+单RTX5090、FP32/eager、AdamW lr0.001、weight_decay0、batch24、clip_grad_norm1，800步有放回采样。冻结[^freeze]的视觉塔参数逐一比较完全不变；train时单独设视觉塔eval。优化连接器和语言参数，真实answer-only交叉熵如下。
 
 ![实际loss与20步均值](figures/ch37_training.png)
 
@@ -44,7 +44,9 @@ flowchart LR
 
 > 实际训通组合模型并验收视觉消融，未进行自然图片指令微调、多轮对话或开放文本生成。上述原始论文、作者仓库及固定HF文档查阅日期2026-10-13。
 
-## 37.思考题
+[^freeze]: [冻结策略](../../glossary.md#freezing-policy)，本章冻结随机视觉塔而训练连接器与语言部分。
+
+## 37.5 思考题
 
 1. 同图两个问题为什么必须一起拆分？
 2. 评测为何删答案token？
@@ -52,7 +54,7 @@ flowchart LR
 
 > 📖 **参考答案**：[Q1](../../qa/37-train-mini-vlm-qa.md#q1) · [Q2](../../qa/37-train-mini-vlm-qa.md#q2) · [Q3](../../qa/37-train-mini-vlm-qa.md#q3)
 
-## 37.代码与实际输出
+## 37.6 代码与实际输出
 
 在本书目录运行 `python scripts/run_exercises.py 37`。
 
