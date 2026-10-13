@@ -88,6 +88,7 @@ nav:
       - 第 7 章 · 策略梯度与REINFORCE: chapters/03-policy-gradient/07-reinforce.md
       - 第 8 章 · 基线与方差: chapters/03-policy-gradient/08-baselines.md
       - 第 9 章 · Actor-Critic: chapters/03-policy-gradient/09-actor-critic.md
+      - 🛠 项目1 · REINFORCE: chapters/03-policy-gradient/P1-reinforce.md
   - 思考题参考答案:
       - 第 1 章: qa/01-mdp-qa.md
       - 第 2 章: qa/02-returns-bellman-qa.md
