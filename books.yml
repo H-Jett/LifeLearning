@@ -40,7 +40,7 @@ books:
     subtitle: 从纯文本 LLM 出发，讲清多模态
     description: 面向熟悉纯文本 LLM、零多模态基础的工程师；处处从文本世界做类比再讲差异，配 RTX 5090 真机实验。
     status: 正文已补齐
-    progress: 七部分 · 39章正文、实验、答案与5个项目已补齐
+    progress: 七部分 · 39章正文、实验、答案与5个项目材料已补齐
     palette:                       # 赤橙，与 infra 的青蓝感知距离 ≥ 120
       primary: "#B5541F"           # 赤橙：页头 / 主色
       accent: "#D2743C"            # 链接 hover / 强调
@@ -53,7 +53,7 @@ books:
     subtitle: 从 MDP、策略梯度到 RLHF/GRPO
     description: 面向懂深度学习与 LLM、但没系统学过 RL 的工程师；从最小 RL 骨架讲到今天 LLM 后训练在用的方法。
     status: 正文已补齐
-    progress: 七部分 · 21章正文、实验、答案与4个项目已补齐
+    progress: 七部分 · 21章正文、实验、答案与4个项目材料已补齐
     palette:                       # 紫罗兰，与 infra 青蓝(185)、mm 赤橙(257)均 ≥ 120
       primary: "#6D3FB0"           # 紫罗兰：页头 / 主色
       accent: "#8A5CD0"            # 链接 hover / 强调
