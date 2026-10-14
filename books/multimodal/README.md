@@ -13,7 +13,9 @@
 
 从 [`docs/index.md`](docs/index.md) 开始读；课程全貌见 [`docs/roadmap.md`](docs/roadmap.md)。
 
-39章正文、实际练习输出、答案册和5个项目已补齐。项目保留读者TODO，参考实现不入库；受控模型与未运行benchmark的边界见各章。
+39章正文、实际练习输出、答案册与5个项目的题目、骨架和评分器已补齐。
+项目TODO由读者完成，初始评分失败属于预期；参考实现不入库。
+章节注明实际运行范围：第25章是本地HTTP协议实验，第36章是时间轴机制实验，完整引擎部署和Omni评测属于进阶实践。
 
 ## 快速入口
 
@@ -65,7 +67,7 @@ export MM_CLIP=models/clip-vit-base-patch32
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install mkdocs-material
+pip install -r ../../requirements.txt
 mkdocs serve            # 打开 http://127.0.0.1:8000
 ```
 
