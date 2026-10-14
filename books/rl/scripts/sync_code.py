@@ -24,7 +24,7 @@
 
   然后：
       python scripts/sync_code.py          # 把 .py 内容写进所有 .md 标记区
-      python scripts/sync_code.py --check   # 只校验是否已同步；不一致则退出码 1（给 CI 用）
+      python scripts/sync_code.py --check   # 校验附录与Mermaid围栏；有错误则退出码 1（给 CI 用）
 """
 
 import argparse
@@ -53,6 +53,9 @@ BLOCK_RE = re.compile(
 # .py 文件后缀 → fenced 代码块的语言标注
 LANG = {".py": "python", ".sh": "bash", ".yaml": "yaml", ".yml": "yaml"}
 
+# 被转义的围栏会变成普通文字；MkDocs 严格构建也不会为它报错。
+ESCAPED_MERMAID_RE = re.compile(r"(?m)^[ \t]*\\`\\`\\`mermaid[ \t]*$")
+
 
 def build_block(kind: str, rel_path: str) -> str:
     """根据标记类型和相对路径读取文件，生成 START..END 之间应有的完整文本。"""
@@ -69,8 +72,14 @@ def build_block(kind: str, rel_path: str) -> str:
 
 
 def process(md_path: Path, check: bool) -> bool:
-    """处理单个 .md。返回 True 表示该文件已（或已经）同步，False 表示 check 模式下发现不一致。"""
+    """处理单个 .md；围栏错误或 check 模式下附录不同步时返回 False。"""
     text = md_path.read_text(encoding="utf-8")
+    escaped = ESCAPED_MERMAID_RE.search(text)
+    if escaped:
+        line = text.count("\n", 0, escaped.start()) + 1
+        log.error("Mermaid 围栏被转义: %s:%d，请使用未转义的三个反引号。",
+                  md_path.relative_to(REPO_ROOT), line)
+        return False
     ok = True
     n = 0
 
@@ -109,12 +118,13 @@ def main() -> int:
     for md in md_files:
         all_ok &= process(md, args.check)
 
-    if args.check:
-        if all_ok:
-            log.info("校验通过：所有代码附录均已与源码同步。")
-            return 0
-        log.error("校验失败：有代码附录未同步，请运行 `python scripts/sync_code.py`。")
+    if not all_ok:
+        log.error("校验失败：请修正 Markdown 围栏或运行 `python scripts/sync_code.py` 同步附录。")
         return 1
+
+    if args.check:
+        log.info("校验通过：所有代码附录均已与源码同步，未发现转义的Mermaid围栏。")
+        return 0
     log.info("同步完成。")
     return 0
 

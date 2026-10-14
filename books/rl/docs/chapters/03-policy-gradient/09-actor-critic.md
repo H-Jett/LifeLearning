@@ -10,14 +10,14 @@ actor最小化$-\log\pi_\theta(a\mid s)\operatorname{stopgrad}(\hat A)$；critic
 
 A3C论文描述异步actor-learners；A2C通常汇总同一轮多个环境的rollout后同步更新。同步不意味着动作argmax，仍可随机采样。[A3C报告v2](https://arxiv.org/abs/1602.01783v2)与[SB3 2.7.0 A2C说明](https://stable-baselines3.readthedocs.io/en/v2.7.0/modules/a2c.html)用于核对命名；框架的n-step、优化器、归一化等需固定配置。
 
-\`\`\`mermaid
+```mermaid
 flowchart LR
  P[actor采样] --> D[状态与奖励]
  D --> V[critic预测]
  V --> A[停止梯度的优势]
  A --> U[actor更新]
  D --> T[停止梯度的TD目标] --> C[critic回归]
-\`\`\`
+```
 
 ## 9.3 实际两步TD学习
 

@@ -14,7 +14,7 @@ $\bar\theta$是target参数，Huber在大误差处减小平方惩罚；不是收
 
 输入5状态one-hot，经32宽ReLU输出两个动作；CPU真实交互3000步，epsilon0.2，replay容量1000、batch32有放回抽样，Adam0.003，每100步硬复制target。episode自然结束后随机从1–3开始，与前两章相同奖励/折扣。
 
-\`\`\`mermaid
+```mermaid
 flowchart LR
  N[online动作] --> E[环境转移] --> R[replay]
  R --> B[抽样batch] --> Q[online预测Q]
@@ -22,7 +22,7 @@ flowchart LR
  Q --> L[Huber loss]
  T --> L --> N
  N -. 每100步复制 .-> T
-\`\`\`
+```
 
 学到$Q$约为[−.05,.715]、[.5935,.85]、[.715,1]，六位显示与解析式误差0，贪心均向右。first/last batch loss为0.051546/接近0，target参数grad始终None。这是实际神经训练结果，**没有replay/target消融，不以此证明缺掉任一项必然失败**。
 

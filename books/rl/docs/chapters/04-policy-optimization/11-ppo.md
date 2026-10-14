@@ -29,13 +29,13 @@ CPU float64实际计算epsilon0.2，ratios=[.5,.9,1.1,1.5]：
 
 单状态Bernoulli动作奖励等于动作，初始p0.5，每轮重新采256条、4epoch、30轮、SGD0.5。优势使用这个小任务可解析的old价值，不训练critic或GAE。实际结果在输出中，独立精确期望奖励提升到>0.9。
 
-\`\`\`mermaid
+```mermaid
 flowchart LR
  O[old采样并存logp] --> A[固定优势]
  A --> M[多个epoch裁剪更新]
  M --> K[监控KL与质量]
  K --> N[重新采样下一轮]
-\`\`\`
+```
 
 目标归一化、value clipping、entropy bonus、优势标准化和提前停更需分别记录；不能把某库默认值说成PPO定义。参考：[PPO论文](https://arxiv.org/abs/1707.06347)、[Spinning Up PPO说明](https://spinningup.openai.com/en/latest/algorithms/ppo.html)，查阅2026-10-13。本章实际检查梯度并训练自定bandit，不复现完整PPO控制或LLM性能。
 

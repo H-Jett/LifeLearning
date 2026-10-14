@@ -6,14 +6,14 @@
 
 [HybridFlow v2报告](https://arxiv.org/abs/2409.19256v2)与[verl HybridFlow编程说明](https://verl.readthedocs.io/en/latest/hybrid_flow.html)讨论将多角色数据流映射到训练/生成并行，权重reshard与角色切换；本章未运行该框架或复现其速度数字。
 
-\`\`\`mermaid
+```mermaid
 flowchart LR
  W[固定版本生成权重] --> R[rollout引擎与KV]
  R --> D[token/behavior logp/版本]
  D --> S[规则或奖励模型]
  S --> T[训练并行与激活]
  T --> C[同步或异步权重更新] --> W
-\`\`\`
+```
 
 ## 20.2 实际同模型计算窗口
 

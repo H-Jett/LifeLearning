@@ -29,13 +29,13 @@ CPU随机HF Llama vocab8、hidden32、1层、eager。两个prompt分别偏好[3,
 
 这里只核对原始方法定位，没有运行IPO/KTO或比较榜单。偏好噪声、长度混杂和数据覆盖不足仍会传入训练；更低loss不消除它们。离线训练不采新候选，部署策略变化后可能离开标注覆盖范围，需独立评测或补数据。
 
-\`\`\`mermaid
+```mermaid
 flowchart LR
  X[同prompt chosen与rejected] --> P[actor回答logp]
  X --> R[冻结reference回答logp]
  P --> D[两回答相对log比值差]
  R --> D --> L[偏好分类loss]
-\`\`\`
+```
 
 查阅2026-10-13。没有在线DPO、真实偏好数据、变长答案实验或通用性能比较；本例两个答案长度相同，无法检验sum/mean的长度差异。
 

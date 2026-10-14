@@ -29,13 +29,13 @@ CPU两段路径相邻存储：rewards=[1,2,3,4]，V=[.5,.6,.7,.8]，next_V=[.6,5
 
 逆递推与独立有限加权和误差0。lambda1首项价值目标6.85，等于$1+.9\times2+.9^2\times5$；第二段首项目标6.6，等于$3+.9\times4$。忽略截断尾或跨reset连上后段都会产生明显误差（见实际输出）。
 
-\`\`\`mermaid
+```mermaid
 flowchart LR
  R[奖励与真实next value] --> D[terminal控制bootstrap]
  D --> A[从后向前递推]
  E[ended控制跨episode] --> A
  A --> T[优势加当前V为回归目标]
-\`\`\`
+```
 
 ## 12.4 接进PPO之前检查
 

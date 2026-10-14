@@ -26,13 +26,13 @@ CPU transformers4.55.2，随机Llama vocab16、hidden32、1层、eager；批4，
 
 训练前重算old logp/value，gamma1、lambda.95，按每序列终止计算GAE。新比率初始均1，最小化回答token均值的PPO loss＋0.5 value MSE；一次SGD0.01后actor发生更新，reference无grad、padding logp直接梯度0。真实采样ID、loss、参数变化与字节见输出。
 
-\`\`\`mermaid
+```mermaid
 flowchart LR
  P[actor真实采样] --> D[保存token与old logp/value]
  D --> R[reference logp与终局规则]
  R --> A[回答mask与GAE]
  A --> U[PPO加value更新] --> C[参数与mask验收]
-\`\`\`
+```
 
 这次初始reference与old相同，KL shaping为0，不能称已检验非零KL控制；更新后new/old比率范围另报。固定长度是本章任务结束条件，未测试真实EOS、开放语言质量或多epoch成功率。
 

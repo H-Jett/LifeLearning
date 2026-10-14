@@ -20,13 +20,13 @@ $$\max_\theta\,\mathbb E_{\rm old}[\rho\hat A],\qquad
 
 单状态三动作bandit，reward=[0,1,2]，两个自由logit、第三固定0，避免softmax平移自由度使矩阵奇异。CPU float64用自动微分求Hessian，阻尼1e−5、预算0.01，线性方程解方向。
 
-\`\`\`mermaid
+```mermaid
 flowchart LR
  G[目标梯度g] --> H[求解F方向]
  H --> N[按二次预算缩放]
  N --> K[检查真实KL和收益]
  K --> B[不合格则减半回溯]
-\`\`\`
+```
 
 实际数字见输出：二次预算0.01，检查真实KL后接受合格候选，精确期望奖励提升。另做50倍普通梯度步，展示KL明显超出预算。这里只有一个状态，所以surrogate等于精确奖励差；多步环境的状态分布变化并未复现。
 
