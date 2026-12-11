@@ -1,0 +1,8 @@
+forward t=20: expected_mean=[0.26687985958158933, -0.35583981277545246], empirical_mean=[0.266698501181347, -0.3548158347830491], expected_variance=0.208613, empirical_variance=[0.20903941197213669, 0.21043065696966487]
+posterior mean vs Gaussian precision max_error=1.110e-16, epsilon_form_error=1.110e-16, posterior_variance=0.021037; true_epsilon uses known x0, not a learned predictor
+actual GPU=NVIDIA GeForce RTX 5090, torch=2.8.0a0+5228986c39.nv25.05; FP32 2D MLP, T=100, alpha_bar_T=0.001907, steps=2500, batch=256, Adam=.001
+fixed heldout noise MSE before=1.034532, after=0.257024
+real_reference: nearest_center_distance_mean=0.187413, within_radius_.4_fraction=0.973000, nearest_mode_fractions=[0.24275001883506775, 0.25300002098083496, 0.25550001859664917, 0.2487500160932541]
+untrained_sample: nearest_center_distance_mean=42.077511, within_radius_.4_fraction=0.000500, nearest_mode_fractions=[0.2225000113248825, 0.24575001001358032, 0.24650001525878906, 0.2852500081062317]
+trained_sample: nearest_center_distance_mean=0.205836, within_radius_.4_fraction=0.925750, nearest_mode_fractions=[0.24925000965595245, 0.2252500057220459, 0.2672500014305115, 0.25824999809265137]
+样本保存到.exercise-artifacts/mm28_samples.npz供绘图；四模式二维数据不是自然图片，没有FID/文字条件/图像质量复现。

@@ -1,0 +1,21 @@
+Python=3.12.3, device=CPU, dependency=standard-library
+解析回报、gamma 边界、终止/截断、无效动作检查通过。
+
+p(invest)=0.0: [('start', 'cash', 1.0, 'terminal', True, False)]
+
+p(invest)=1.0: [('start', 'invest', -0.2, 'work', False, False), ('work', 'finish', 2.0, 'terminal', True, False)]
+
+固定策略评估：episodes=10000, gamma=0.9, seed=20261012
+policy        exact_G   sampled_G      SE     work_visits mean_step_reward
+cash          1.0000      1.0000    0.0000               0           1.0000
+mixed         1.3000      1.2984    0.0030            4974           0.9336
+invest        1.6000      1.6000    0.0000           10000           0.9000
+
+折扣改变目标：
+gamma=0.4: cash_G=1.00, invest_G=0.60
+gamma=0.9: cash_G=1.00, invest_G=1.60
+gamma=1.0: cash_G=1.00, invest_G=1.80
+
+外部 max_steps=1: [('start', 'invest', -0.2, 'work', False, True)]
+观测片段回报=-0.20; 完整 invest 路径回报=1.60
+本练习只评估固定策略，没有训练网络或执行 RL 更新。

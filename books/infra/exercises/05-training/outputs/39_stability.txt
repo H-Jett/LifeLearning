@@ -1,0 +1,7 @@
+global clip: returned preclip_norm=5.000000, after_norm=1.000000
+per-parameter clip is different: combined_norm=1.414213
+wrong clip-before-unscale, scale=10: final_norm=0.100000, desired=1
+non-finite norm rejected; optimizer.step was not called
+anomaly detection caught intentionally bad backward despite finite forward
+same CPU seed/config: 4-step losses and final weights match exactly; changed seed differs
+仅 CPU 功能和同版本复现；无 GPU 跨版本确定性、真实 loss spike 或长期稳定性结论。

@@ -1,0 +1,9 @@
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+static-linked: dot=32 virtual=7 destroyed=1 constexpr=10 const_checks=passed
+shared-linked: dot=32 virtual=7 destroyed=1 constexpr=10 const_checks=passed
+C ABI ctypes call: dot=32
+compiler rejected: write through pointer-to-const
+compiler rejected: rebind const pointer
+compiler rejected: wrong override signature
+CMakeLists.txt generated for equivalent targets; CMake configure/build not executed
+CPU编译与链接功能实验，无虚函数/模板性能排名。产物保留在 .exercise-artifacts/45-cpp/ 新子目录。

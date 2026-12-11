@@ -1,0 +1,9 @@
+torch=2.8.0a0+5228986c39.nv25.05; input=synthetic patch features, no images/checkpoints
+[Gloo] Rank 1 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+[Gloo] Rank 0 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+actual backend=gloo, world_size=2, CPU float64, global_targets=7
+{'rank': 0, 'sequence': 4, 'targets': 2, 'gradient_error': 0.0, 'SGD_error': 0.0}
+{'rank': 1, 'sequence': 11, 'targets': 5, 'gradient_error': 0.0, 'SGD_error': 0.0}
+frozen_visual_parameters=56, trainable_parameters=173; frozen_weight_unchanged=True
+SINGLE-PROCESS linear partition algebra: column_error=0.000e+00, row_error=8.882e-16, row_gradient_error=7.105e-15
+没有GPU/NCCL性能、FSDP/TP/PP/CP/SP/MoE复现；线性分片仅为单进程代数验证。

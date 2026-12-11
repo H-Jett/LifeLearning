@@ -1,0 +1,25 @@
+GPU=NVIDIA GeForce RTX 5090, torch=2.8.0a0+5228986c39.nv25.05; custom tiny random model, one attention head, eager dense, FP32, SGD
+size=32, frozen_vision=False, raw_patches_per_image=16, language_tokens_per_sample=20, targets_per_step=4
+  ANALYTICAL major forward FLOPs vision=393216, connector=131072, language=2908160, sum=3432448; major train FLOPs=9904128
+  actual FP32 GPU full_step host_wall: warm5, 5groups*20steps median_ms=1.838, min_ms=1.763, max_ms=2.019, images_per_second=1087.9, language_tokens_per_second=21758.9, major_model_GFLOP_per_second=5.388
+  MFU未计算：没有选定并核实与实际dtype/稀疏性/时钟匹配的硬件峰值分母。
+size=64, frozen_vision=False, raw_patches_per_image=64, language_tokens_per_sample=68, targets_per_step=4
+  ANALYTICAL major forward FLOPs vision=1572864, connector=524288, language=11558912, sum=13656064; major train FLOPs=39395328
+  actual FP32 GPU full_step host_wall: warm5, 5groups*20steps median_ms=1.746, min_ms=1.740, max_ms=1.755, images_per_second=1145.5, language_tokens_per_second=77892.4, major_model_GFLOP_per_second=22.563
+  actual profiler major forward counted_FLOPs=13656064, analytical=13656064
+  profiler scope=vision, event_device=DeviceType.CPU: CPU_total_us=1995.220, device_total_us=22.464; inclusive, not additive wall time
+  profiler scope=vision, event_device=DeviceType.CUDA: CPU_total_us=0.000, device_total_us=128.063; inclusive, not additive wall time
+  profiler scope=connector, event_device=DeviceType.CPU: CPU_total_us=169.759, device_total_us=6.496; inclusive, not additive wall time
+  profiler scope=connector, event_device=DeviceType.CUDA: CPU_total_us=0.000, device_total_us=83.008; inclusive, not additive wall time
+  profiler scope=language, event_device=DeviceType.CPU: CPU_total_us=702.011, device_total_us=46.241; inclusive, not additive wall time
+  profiler scope=language, event_device=DeviceType.CUDA: CPU_total_us=0.000, device_total_us=628.284; inclusive, not additive wall time
+  MFU未计算：没有选定并核实与实际dtype/稀疏性/时钟匹配的硬件峰值分母。
+size=128, frozen_vision=False, raw_patches_per_image=256, language_tokens_per_sample=260, targets_per_step=4
+  ANALYTICAL major forward FLOPs vision=6291456, connector=2097152, language=69754880, sum=78143488; major train FLOPs=228139008
+  actual FP32 GPU full_step host_wall: warm5, 5groups*20steps median_ms=2.040, min_ms=2.034, max_ms=2.066, images_per_second=980.2, language_tokens_per_second=254854.5, major_model_GFLOP_per_second=111.812
+  MFU未计算：没有选定并核实与实际dtype/稀疏性/时钟匹配的硬件峰值分母。
+size=128, frozen_vision=True, raw_patches_per_image=256, language_tokens_per_sample=260, targets_per_step=4
+  ANALYTICAL major forward FLOPs vision=6291456, connector=2097152, language=69754880, sum=78143488; major train FLOPs=219750400
+  actual FP32 GPU full_step host_wall: warm5, 5groups*20steps median_ms=1.897, min_ms=1.892, max_ms=1.903, images_per_second=1054.4, language_tokens_per_second=274153.1, major_model_GFLOP_per_second=115.856
+  MFU未计算：没有选定并核实与实际dtype/稀疏性/时钟匹配的硬件峰值分母。
+FLOPs只计conv/线性/attention矩阵乘加，FMA=2，排除bias、激活、softmax、优化器、解码、H2D和通信；不代表完整VLM质量或端到端数据管线。

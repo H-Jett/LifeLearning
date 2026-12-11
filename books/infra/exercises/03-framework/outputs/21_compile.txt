@@ -1,0 +1,6 @@
+GPU=NVIDIA GeForce RTX 5090, torch=2.8.0a0+5228986c39.nv25.05
+shape=(512,781), first_call_s=2.596, eager_us=45.335, compiled_us=30.221, ratio=1.500
+shape=(512,1024), first_call_s=0.186, eager_us=46.170, compiled_us=29.608, ratio=1.559
+本版本 Dynamo explain: graphs=1, graph_breaks=0
+首次调用含可能命中缓存的编译/专门化；不是完全冷缓存成本。
+dynamic=False 为静态形状演示；没有训练反向、所有形状、XLA/TVM 或服务结果。

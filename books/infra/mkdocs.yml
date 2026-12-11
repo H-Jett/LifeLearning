@@ -1,0 +1,189 @@
+site_name: 算法工程师的 Infra 入门
+site_description: 一本边学边记、力求正确的 infra 入门书
+site_url: !ENV [BOOK_SITE_URL, "http://127.0.0.1:8000/"]   # 由 scripts/build_site.py 按 books.yml 注入
+repo_url: https://github.com/H-Jett/LifeLearning
+repo_name: H-Jett/LifeLearning
+edit_uri: edit/main/books/infra/docs/
+theme:
+  name: material
+  custom_dir: overrides        # PWA 注入（manifest / SW / 地址栏配色），由 build_site.py 生成
+  favicon: assets/favicon.svg
+  language: zh
+  palette:
+    # 亮色 / 暗色切换
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: 切换到暗色
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到亮色
+  features:
+    - navigation.instant           # 站内跳转不整页刷新，手机上体感接近 app
+    - navigation.instant.prefetch  # 悬停即预取（桌面端受益，触屏无副作用）
+    - navigation.instant.progress  # 慢网络下显示顶部进度条
+    - header.autohide              # 小屏下滚时收起页头，让出阅读区
+    - navigation.indexes    # 允许"章"节点本身是一个页面，补充内容缩进其下
+    - navigation.footer     # 页脚上一页/下一页翻页
+    - navigation.top        # 回到顶部
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.action.edit   # 每页「在 GitHub 上编辑」
+    - content.code.copy     # 代码块一键复制
+
+# 书内容放在 docs/（MkDocs 默认文档目录）。GitHub 上照样能浏览 docs/ 里的 .md，
+# 二者共用同一批文件，零内容重复。exercises/ 里的可运行代码留在仓库根，通过
+# scripts/sync_code.py 内联进章节，所以任何 Markdown 阅读器都能直接看到代码。
+
+# 只用 GitHub / 阅读器 / MkDocs 三边通用的可移植 Markdown 扩展。
+markdown_extensions:
+  - toc:
+      permalink: true
+  - tables
+  - footnotes
+  - admonition
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+plugins:
+  - search:
+      lang: zh
+
+nav:
+  - 首页: index.md
+  - 学习路线图: roadmap.md
+  - 术语表: glossary.md
+  - 第一部分 · 推理与服务:
+      - chapters/01-inference/00-intro.md
+      - 第 1 章 · Prefill 与 Decode:
+          - chapters/01-inference/01-prefill-decode.md
+          - 补充 A · GPU 存储层级与 HBM: chapters/01-inference/A1-gpu-storage-hbm.md
+          - 补充 B · CUDA 异步/同步与基准测试: chapters/01-inference/A2-cuda-async-sync-benchmark.md
+      - 第 2 章 · KV Cache: chapters/01-inference/02-kv-cache.md
+      - 第 3 章 · Batching: chapters/01-inference/03-batching.md
+      - 第 4 章 · PagedAttention: chapters/01-inference/04-paged-attention.md
+      - 第 5 章 · 前缀复用: chapters/01-inference/05-prefix-caching.md
+      - 第 6 章 · 量化: chapters/01-inference/06-quantization.md
+      - 第 7 章 · 投机解码: chapters/01-inference/07-speculative-decoding.md
+      - 第 8 章 · 服务指标与压测: chapters/01-inference/08-serving-metrics.md
+      - 第 9 章 · 推理引擎全景: chapters/01-inference/09-engines.md
+      - 第一部分小结（速查）: chapters/01-inference/summary.md
+  - 第二部分 · GPU 架构与算子优化:
+      - chapters/02-gpu-kernels/00-intro.md
+      - 第 10 章 · GPU 架构深入: chapters/02-gpu-kernels/10-gpu-arch.md
+      - 第 11 章 · CUDA 编程模型: chapters/02-gpu-kernels/11-cuda-model.md
+      - 第 12 章 · 性能分析: chapters/02-gpu-kernels/12-profiling.md
+      - 第 13 章 · 算子优化基本功: chapters/02-gpu-kernels/13-kernel-basics.md
+      - 第 14 章 · 手撕经典 kernel ①: chapters/02-gpu-kernels/14-row-kernels.md
+      - 第 15 章 · 手撕经典 kernel ②: chapters/02-gpu-kernels/15-matrix-scan.md
+      - 第 16 章 · Triton 实战: chapters/02-gpu-kernels/16-triton-practice.md
+      - 第 17 章 · FlashAttention 拆解: chapters/02-gpu-kernels/17-flash-attention.md
+      - 第 18 章 · 低精度算子: chapters/02-gpu-kernels/18-low-precision.md
+      - 第 19 章 · NVIDIA 现代 kernel 栈: chapters/02-gpu-kernels/19-modern-kernel-stack.md
+  - 第三部分 · 框架与编译优化:
+      - chapters/03-framework/00-intro.md
+      - 第 20 章 · 计算图与图捕获: chapters/03-framework/20-cuda-graph.md
+      - 第 21 章 · 编译栈: chapters/03-framework/21-compilation.md
+      - 第 22 章 · 内存管理: chapters/03-framework/22-memory-management.md
+      - 第 23 章 · 调度与重叠: chapters/03-framework/23-overlap.md
+      - 第 24 章 · 推理框架内部: chapters/03-framework/24-engine-internals.md
+      - 第 25 章 · 端到端调优实战: chapters/03-framework/25-tuning-loop.md
+  - 第四部分 · 分布式训练：并行与通信:
+      - chapters/04-distributed/00-intro.md
+      - 第 26 章 · 数据并行与 DDP: chapters/04-distributed/26-ddp.md
+      - 第 27 章 · ZeRO 与 FSDP: chapters/04-distributed/27-zero-fsdp.md
+      - 第 28 章 · 张量并行: chapters/04-distributed/28-tensor-parallel.md
+      - 第 29 章 · 流水线并行: chapters/04-distributed/29-pipeline.md
+      - 第 30 章 · 序列、上下文与多维并行: chapters/04-distributed/30-sequence-context.md
+      - 第 31 章 · 专家并行: chapters/04-distributed/31-moe.md
+      - 第 32 章 · NCCL 与集合通信: chapters/04-distributed/32-collectives.md
+      - 第 33 章 · 网络拓扑与通信调优: chapters/04-distributed/33-topology.md
+  - 第五部分 · 大模型训练工程与规模化:
+      - chapters/05-training/00-intro.md
+      - 第 34 章 · 训练显存预算与 offload: chapters/05-training/34-training-memory.md
+      - 第 35 章 · 混合精度与 FP8 训练: chapters/05-training/35-mixed-precision.md
+      - 第 36 章 · 数据管线与 IO: chapters/05-training/36-data-pipeline.md
+      - 第 37 章 · 分布式 checkpoint 与容错: chapters/05-training/37-checkpoint.md
+      - 第 38 章 · 训练效率与扩展性: chapters/05-training/38-efficiency.md
+      - 第 39 章 · 训练稳定性与调试: chapters/05-training/39-stability.md
+      - 第 40 章 · 训练框架内部: chapters/05-training/40-frameworks.md
+      - 第 41 章 · 集群、启动与可观测: chapters/05-training/41-cluster-observability.md
+  - 第六部分 · 综合实战:
+      - chapters/06-capstone/00-intro.md
+      - 第 42 章 · 本地推理服务综合项目: chapters/06-capstone/42-local-serving.md
+      - 第 43 章 · 端到端训练综合项目: chapters/06-capstone/43-training-project.md
+      - 第 44 章 · 自定义融合算子集成: chapters/06-capstone/44-fused-training.md
+  - 第七部分 · 拓展与面试:
+      - chapters/07-extra/00-intro.md
+      - 第 45 章 · C++与工程基础: chapters/07-extra/45-cpp-engineering.md
+      - 第 46 章 · OS与网络基础: chapters/07-extra/46-os-network.md
+      - 第 47 章 · ML与CV速览: chapters/07-extra/47-ml-cv.md
+      - 第 48 章 · AI infra面试: chapters/07-extra/48-interview.md
+  - 思考题参考答案:
+      - 第 1 章: qa/01-prefill-decode-qa.md
+      - 第 2 章: qa/02-kv-cache-qa.md
+      - 第 3 章: qa/03-batching-qa.md
+      - 第 4 章: qa/04-paged-attention-qa.md
+      - 第 5 章: qa/05-prefix-caching-qa.md
+      - 第 6 章: qa/06-quantization-qa.md
+      - 第 7 章: qa/07-speculative-decoding-qa.md
+      - 第 8 章: qa/08-serving-metrics-qa.md
+      - 第 9 章: qa/09-engines-qa.md
+      - 第 10 章: qa/10-gpu-arch-qa.md
+      - 第 11 章: qa/11-cuda-model-qa.md
+      - 第 12 章: qa/12-profiling-qa.md
+      - 第 13 章: qa/13-kernel-basics-qa.md
+      - 第 14 章: qa/14-row-kernels-qa.md
+      - 第 15 章: qa/15-matrix-scan-qa.md
+      - 第 16 章: qa/16-triton-practice-qa.md
+      - 第 17 章: qa/17-flash-attention-qa.md
+      - 第 18 章: qa/18-low-precision-qa.md
+      - 第 19 章: qa/19-modern-kernel-stack-qa.md
+      - 第 20 章: qa/20-cuda-graph-qa.md
+      - 第 21 章: qa/21-compilation-qa.md
+      - 第 22 章: qa/22-memory-management-qa.md
+      - 第 23 章: qa/23-overlap-qa.md
+      - 第 24 章: qa/24-engine-internals-qa.md
+      - 第 25 章: qa/25-tuning-loop-qa.md
+      - 第 26 章: qa/26-ddp-qa.md
+      - 第 27 章: qa/27-zero-fsdp-qa.md
+      - 第 28 章: qa/28-tensor-parallel-qa.md
+      - 第 29 章: qa/29-pipeline-qa.md
+      - 第 30 章: qa/30-sequence-context-qa.md
+      - 第 31 章: qa/31-moe-qa.md
+      - 第 32 章: qa/32-collectives-qa.md
+      - 第 33 章: qa/33-topology-qa.md
+      - 第 34 章: qa/34-training-memory-qa.md
+      - 第 35 章: qa/35-mixed-precision-qa.md
+      - 第 36 章: qa/36-data-pipeline-qa.md
+      - 第 37 章: qa/37-checkpoint-qa.md
+      - 第 38 章: qa/38-efficiency-qa.md
+      - 第 39 章: qa/39-stability-qa.md
+      - 第 40 章: qa/40-frameworks-qa.md
+      - 第 41 章: qa/41-cluster-observability-qa.md
+      - 第 42 章: qa/42-local-serving-qa.md
+      - 第 43 章: qa/43-training-project-qa.md
+      - 第 44 章: qa/44-fused-training-qa.md
+      - 第 45 章: qa/45-cpp-engineering-qa.md
+      - 第 46 章: qa/46-os-network-qa.md
+      - 第 47 章: qa/47-ml-cv-qa.md
+      - 第 48 章: qa/48-interview-qa.md
+
+extra:
+  homepage: !ENV [SHELF_URL, "/"]
+
+extra_css:
+  - assets/palette.css   # 由 books.yml 下发，勿手改

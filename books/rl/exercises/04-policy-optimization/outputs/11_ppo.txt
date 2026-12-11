@@ -1,0 +1,4 @@
+actual clip objective values= [0.5, 0.9, 1.1, 1.2, -0.8, -0.9, -1.1, -1.5] ; derivative wrt ratio= [1.0, 1.0, 1.0, 0.0, 0.0, -1.0, -1.0, -1.0]
+negative sample-only check: action1 ratio=1.000, full_old_new_KL=0.793752
+actual CPU PPO-style bandit:30 fresh batches x4 epochs,batch256,SGD.5,clip.2; exact_expected_reward .5->0.982591
+无critic/GAE，多epoch内old_logp固定；clip不硬约束概率比率、所有状态KL或回报改善。

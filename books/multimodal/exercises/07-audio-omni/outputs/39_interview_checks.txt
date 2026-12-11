@@ -1,0 +1,4 @@
+declared merged-grid budget 448x672, patch=14, merge=2, visual_tokens=384, text=100, batch=3, actual BF16 KV_tensor_bytes=743424
+actual shifted answer loss=2.620305, valid_targets=4; prompt logits and last unshifted position have zero direct loss gradients
+actual frozen downstream layer: upstream_gradient_norm=3.473082, downstream_parameter_gradient=None
+固定下游权重不阻断上游链式梯度；包住下游no_grad会切断它。预算忽略allocator/权重/激活/排队，不是显存容量承诺。

@@ -1,10 +1,10 @@
-# 走走停停
+# LifeLearning
 
 > 📖 **在线阅读**：<https://h-jett.github.io/LifeLearning/>
 
-一个方向一个仓库；这个仓库放**「走走停停」的书**。每本书自成体系、独立成站。
+按书架选择读物。每本书都有独立的章节导航、练习和搜索。
 
-## 书目
+## 走走停停
 
 | 书 | 主题 | 在线阅读 | 目录 |
 |---|---|---|---|
@@ -16,9 +16,18 @@
 | **烘焙的原理** | 原料的七个角色 + 膨发三条路线 + 烘焙百分比：看懂配方，进而自己改配方 | [/baking/](https://h-jett.github.io/LifeLearning/baking/) | [`books/baking`](books/baking) |
 | **系统学缠论** | 定义链条（分型→笔→线段→中枢→背驰→买卖点）与可检验判据；不荐股、不预测 | [/chanlun/](https://h-jett.github.io/LifeLearning/chanlun/) | [`books/chanlun`](books/chanlun) |
 
+## AGI 技术
+
+| 书 | 主题 | 在线阅读 | 目录 |
+|---|---|---|---|
+| **算法工程师的 Infra 入门** | 推理 → GPU 算子 → 框架 → 分布式训练，配 RTX 5090 真机实验 | [/infra/](https://h-jett.github.io/LifeLearning/infra/) | [`books/infra`](books/infra) |
+| **多模态入门** | 从纯文本 LLM 出发，给 LLM 工程师的多模态一本书 | [/multimodal/](https://h-jett.github.io/LifeLearning/multimodal/) | [`books/multimodal`](books/multimodal) |
+| **强化学习：从基础到 LLM 后训练** | 从 MDP、策略梯度讲到 RLHF/PPO/GRPO，配实际学习和机制实验 | [/rl/](https://h-jett.github.io/LifeLearning/rl/) | [`books/rl`](books/rl) |
+
+
 ## 共同的写法
 
-- **教学法**：概念 → 思考题 → 实操（分「无器具版 / 有条件版」两档）；思考题答案单独成册。
+- **教学法**：概念 → 思考题 → 实操（生活书提供实操方案，技术书配代码练习和实验输出）；思考题答案单独成册。
 - **正确性纪律**：数值必须有出处；流传的说法逐条标注**证据强度**（✅ 有共识 / ⚠️ 有争议 / ❌ 明确错误）；
   查不到一手来源的**宁可不写**。
 - **可移植 Markdown**：在 GitHub / 任意 Markdown 阅读器 / MkDocs 三边都能读。
@@ -39,7 +48,7 @@ books/<slug>/              # 一本书 = 一个完整的 MkDocs 工程
 ## 本地构建
 
 ```bash
-pip install mkdocs-material pyyaml
+pip install -r requirements.txt
 
 python scripts/build_site.py                # 全部书（含各书自己的校验）
 python scripts/build_site.py --only tea     # 只构建一本
@@ -59,13 +68,6 @@ cd books/tea && mkdocs serve
 1. `books/<slug>/` 建一个完整的 MkDocs 工程（可照抄现有任意一本的骨架）；
 2. `mkdocs.yml` 里 `site_url` 写成 `!ENV [BOOK_SITE_URL, "http://127.0.0.1:8000/"]`，
    `edit_uri` 写成 `edit/main/books/<slug>/docs/`；
-3. 在 `books.yml` 加一条记录（含该书自己的校验命令）。
+3. 在 `books.yml` 加一条记录（填写所属书架 `shelf` 和该书自己的校验命令）。
 
 索引页会自动出现新卡片，不用手工维护列表。
-
-## 姊妹仓库
-
-| 仓库 | 主题 |
-|---|---|
-| [InfraLearning](https://github.com/H-Jett/InfraLearning) | 算法工程师的 Infra 入门（推理 → 分布式训练） |
-| [MultiModalLearning](https://github.com/H-Jett/MultiModalLearning) | 多模态入门：给 LLM 工程师的一本书 |

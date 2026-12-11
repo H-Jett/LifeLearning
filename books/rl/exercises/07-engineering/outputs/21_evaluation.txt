@@ -1,0 +1,6 @@
+exact candidate subset enumeration n=10,correct=3,k=2: pass@k=0.533333, enumeration=0.533333
+declared parsing fixture before: correct=2, all_requests=6, parsed=4, fair_accuracy=0.333333, conditional_only_accuracy=0.500000
+declared parsing fixture after: correct=2, all_requests=6, parsed=3, fair_accuracy=0.333333, conditional_only_accuracy=0.666667
+actual CPU calculation on declared6-prompt x4-response fixture: before=0.375000, after=0.500000, paired_delta=0.125000, prompt_cluster_bootstrap95=[-0.041667,0.250000], replicates=10000
+declared best-of4: oracle_any_success=1, proxy_selected_quality=0; pass@k oracle event is not selected-answer quality
+不是真实模型benchmark；CI只有6个prompt且条件固定，不包含训练seed/judge系统误差，也未执行候选代码。

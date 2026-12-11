@@ -1,0 +1,4 @@
+GPU=NVIDIA GeForce RTX 5090, torch=2.8.0a0+5228986c39.nv25.05
+8 batches×4MiB，pinned 源全程保留，double buffer/event 依赖结果通过
+synchronized wall: serial_ms=1.083, pipeline_ms=1.444, ratio=0.750
+没有时间线/硬件重叠计数；结果不能证明每次拷贝与计算都发生重叠，也不含 CPU 数据准备。

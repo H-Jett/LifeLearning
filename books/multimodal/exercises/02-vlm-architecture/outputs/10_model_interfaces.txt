@@ -1,0 +1,7 @@
+checkpoint=Qwen/Qwen2.5-VL-3B-Instruct, revision=66285546d2b821cf421d4f5eb2576359d3770cd3, model_type=qwen2_5_vl, vision={'patch_size': 14, 'hidden_size': 1280, 'out_hidden_size': 2048, 'spatial_merge_size': 2}, language_hidden=2048, extra={}
+checkpoint=OpenGVLab/InternVL2_5-2B, revision=573169ee54df216786bb9a189e9a32a060a008cf, model_type=internvl_chat, vision={'image_size': 448, 'patch_size': 14, 'hidden_size': 1024, 'model_type': 'intern_vit_6b'}, language_hidden=2048, extra={'force_image_size': 448, 'downsample_ratio': 0.5}
+checkpoint=llava-hf/llava-onevision-qwen2-0.5b-ov-hf, revision=74dd0bf867a4cda7950c17663794267c60cf4b40, model_type=llava_onevision, vision={'image_size': 384, 'patch_size': 14, 'hidden_size': 1152, 'model_type': 'siglip_vision_model'}, language_hidden=896, extra={'vision_feature_layer': -1, 'vision_feature_select_strategy': 'full'}
+配置下载不加载权重，不import remote modeling代码；三条固定SHA配置快照。
+Gemma3 tiny projector device=cuda, transformers=4.55.2: [1,64,32]->[1, 16, 48], pooling_kernel=2, output_error=7.451e-08, input_grad_error=4.470e-08
+zero-mean within-pool perturbation: input_change=.1, projected_max_change=5.960e-08; shows pooling non-injectivity, not OCR accuracy
+Gemma3未下载checkpoint；此处实际运行固定HF小配置projector，不是四模型完整质量/速度对比。

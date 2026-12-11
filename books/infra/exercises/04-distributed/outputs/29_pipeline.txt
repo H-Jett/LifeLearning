@@ -1,0 +1,9 @@
+CPU/Gloo 2 stages, float64, micro-batch sizes=[2, 2, 3], fill-drain
+[Gloo] Rank 1 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+[Gloo] Rank 0 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+rank=0: gradient max_abs_error=2.776e-17; one SGD step matches full model
+rank=1: gradient max_abs_error=6.939e-17; one SGD step matches full model
+ideal model only: stages=4, microbatches=1, useful_fraction=0.2500
+ideal model only: stages=4, microbatches=4, useful_fraction=0.5714
+ideal model only: stages=4, microbatches=16, useful_fraction=0.8421
+真实进程功能对照；未运行框架 PP 调度器、1F1B、GPU 或吞吐测试。

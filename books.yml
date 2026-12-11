@@ -9,19 +9,23 @@ base_url: https://h-jett.github.io/LifeLearning/
 repo_url: https://github.com/H-Jett/LifeLearning
 
 # PWA（手机「添加到主屏幕」后的表现）
-app_name: 走走停停
-app_short_name: 走走停停
+app_name: LifeLearning
+app_short_name: LifeLearning
 app_theme_color: "#2C2C2A"        # 书架首页的地址栏配色（各书用自己的，见下）
 app_background_color: "#FBFBFA"
 
-site_title: 走走停停
-site_tagline: 一个方向一个仓库 · 这里放「走走停停」的书
+site_title: LifeLearning
+site_tagline: AGI 技术与生活学习书架
 site_description: >-
-  每本书自成体系、独立成站：概念 → 思考题 → 实操，力求正确，
-  结论尽量给出处，流传的说法逐条标注证据强度。
+  从 GPU 推理实验到咖啡萃取，按主题选择一本书，阅读章节、思考题与实践项目。
+
+shelves:
+  life: 走走停停
+  agi: AGI 技术
 
 books:
   - slug: tea
+    shelf: life
     dir: books/tea
     title: 系统学茶
     subtitle: 从一片叶子到一杯茶汤
@@ -36,6 +40,7 @@ books:
       - python scripts/check_book.py --quiet
 
   - slug: jewelry
+    shelf: life
     dir: books/jewelry
     title: 珠宝入门
     subtitle: 从宝石学原理到选购决策
@@ -49,6 +54,7 @@ books:
       - python scripts/check_book.py
 
   - slug: coffee
+    shelf: life
     dir: books/coffee
     title: 系统学咖啡
     subtitle: 从一颗生豆到一杯咖啡
@@ -62,6 +68,7 @@ books:
       - python scripts/check_book.py
 
   - slug: wine
+    shelf: life
     dir: books/wine
     title: 系统品酒
     subtitle: 从葡萄酒到烈酒
@@ -75,6 +82,7 @@ books:
       - python scripts/check_book.py
 
   - slug: chanlun
+    shelf: life
     dir: books/chanlun
     title: 系统学缠论
     subtitle: 从走势分类到可检验的判据
@@ -88,6 +96,7 @@ books:
       - python scripts/check_book.py
 
   - slug: cooking
+    shelf: life
     dir: books/cooking
     title: 做菜的原理
     subtitle: 从照着菜谱做到自己决定怎么做
@@ -101,6 +110,7 @@ books:
       - python scripts/check_book.py
 
   - slug: baking
+    shelf: life
     dir: books/baking
     title: 烘焙的原理
     subtitle: 从看懂配方到自己改配方
@@ -112,3 +122,45 @@ books:
       accent: "#C4629E"
     checks:
       - python scripts/check_book.py
+
+  - slug: infra
+    shelf: agi
+    dir: books/infra
+    title: 算法工程师的 Infra 入门
+    subtitle: 从推理到 GPU 算子、分布式训练
+    description: 推理→算子→框架→分布式训练，配 CPU/GPU 真机实验与明确范围的数学模型。
+    status: 正文已补齐
+    progress: 七部分 · 48章正文、实验与参考答案已补齐
+    palette:                       # 这本书的专属配色（不与其他书重复，见构建脚本的查重）
+      primary: "#0E7490"           # 青蓝：页头 / 主色
+      accent: "#2AA0BF"            # 链接 hover / 强调
+    checks:                        # 这本书自己的校验命令（在书目录下执行，照搬其原 CI）
+      - python scripts/sync_code.py --check
+
+  - slug: multimodal
+    shelf: agi
+    dir: books/multimodal
+    title: 多模态入门：给 LLM 工程师的一本书
+    subtitle: 从纯文本 LLM 出发，讲清多模态
+    description: 面向熟悉纯文本 LLM、零多模态基础的工程师；处处从文本世界做类比再讲差异，配 RTX 5090 真机实验。
+    status: 正文已补齐
+    progress: 七部分 · 39章正文、实验、答案与5个项目材料已补齐
+    palette:                       # 赤橙，与 infra 的青蓝感知距离 ≥ 120
+      primary: "#B5541F"           # 赤橙：页头 / 主色
+      accent: "#D2743C"            # 链接 hover / 强调
+    checks:
+      - python scripts/sync_code.py --check
+
+  - slug: rl
+    shelf: agi
+    dir: books/rl
+    title: 强化学习：从基础到 LLM 后训练
+    subtitle: 从 MDP、策略梯度到 RLHF/GRPO
+    description: 面向懂深度学习与 LLM、但没系统学过 RL 的工程师；从最小 RL 骨架讲到今天 LLM 后训练在用的方法。
+    status: 正文已补齐
+    progress: 七部分 · 21章正文、实验、答案与4个项目材料已补齐
+    palette:                       # 紫罗兰，与 infra 青蓝(185)、mm 赤橙(257)均 ≥ 120
+      primary: "#6D3FB0"           # 紫罗兰：页头 / 主色
+      accent: "#8A5CD0"            # 链接 hover / 强调
+    checks:
+      - python scripts/sync_code.py --check

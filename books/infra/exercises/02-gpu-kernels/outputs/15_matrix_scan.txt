@@ -1,0 +1,14 @@
+GPU=NVIDIA GeForce RTX 5090, torch=2.8.0a0+5228986c39.nv25.05, triton=3.3.0
+SGEMM 1×1 @ 1×1 split=1: max_abs_error=1.147e-08; scratch=4B
+SGEMM 1×1 @ 1×1 split=4: max_abs_error=1.147e-08; scratch=16B
+SGEMM 137×133 @ 133×119 split=1: max_abs_error=1.751e-05; scratch=65212B
+SGEMM 137×133 @ 133×119 split=4: max_abs_error=8.129e-06; scratch=260848B
+SGEMM 64×65 @ 65×64 split=1: max_abs_error=8.052e-06; scratch=16384B
+SGEMM 64×65 @ 65×64 split=4: max_abs_error=5.523e-06; scratch=65536B
+transpose 137×119 -> 119×137: exact
+cols=1: scan/稳定 compaction/top-1 values 通过
+cols=7: scan/稳定 compaction/top-3 values 通过
+cols=33: scan/稳定 compaction/top-3 values 通过
+cols=255: scan/稳定 compaction/top-3 values 通过
+手写 bitonic CPU 网络：[7, 1, 4, 1, 9, -2, 6, 0] -> [-2, 0, 1, 1, 4, 6, 7, 9]; compares=24
+只检查正确性；未基准比较 cuBLAS/CUB，未实现跨 block scan 或 top-k 索引。

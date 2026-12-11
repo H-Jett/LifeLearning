@@ -1,0 +1,6 @@
+actual CPU declared integer/rational protocol cases=14, valid_correct=5, strict_false_accepts=0, strict_false_rejects=0, substring_false_accepts=7, substring_false_rejects=2
+cases: [('5', True), ('10/2', True), (' 5 ', True), ('15', False), ('5 or 7', False), ('answer: 5', False), ('NaN', False), ('5/0', False), ('100/20', True), ('0005', True), ('-5', False), ('5.0', False), ('', False), ('<over-limit>', False)]
+actual binary reward simulation p=0.01,G8: informative_group_fraction=0.080140, analytical=0.077255
+actual binary reward simulation p=0.5,G8: informative_group_fraction=0.992440, analytical=0.992188
+actual binary reward simulation p=0.99,G8: informative_group_fraction=0.076940, analytical=0.077255
+没有执行候选代码、调用AI judge或训练RLVR；数学oracle仅覆盖整数/有理数等值，不检查推理过程。

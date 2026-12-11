@@ -6,13 +6,9 @@
 
 ## 1. 这个仓库是什么
 
-一个方向一个仓库。这个仓库是「**走走停停的书**」这个方向，站点
-<https://h-jett.github.io/LifeLearning/>。
-
-目前七本：`books/tea`（系统学茶）、`books/jewelry`（珠宝入门）、`books/coffee`（系统学咖啡）、
-`books/baking`（烘焙的原理）、
-`books/wine`（系统品酒）、`books/cooking`（做菜的原理）、`books/chanlun`（系统学缠论）。技术方向的书在另一个仓库 `H-Jett/AGILearning`（infra / multimodal / rl），
-两个书架互不引用。
+LifeLearning 收录「走走停停」和「AGI 技术」两个书架，站点为
+<https://h-jett.github.io/LifeLearning/>。书架名称和书籍归属在 `books.yml` 维护。
+每本书继续使用 `books/<slug>/`，分类只影响书架导航。
 
 ## 2. 铁律：书与书之间互不干涉
 

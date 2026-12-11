@@ -1,0 +1,5 @@
+actual update=1, sample_reward=0.281250, critic_MSE=0.140625
+actual update=100, sample_reward=0.984375, critic_MSE=0.009081
+actual update=800, sample_reward=1.000000, critic_MSE=0.000006
+actual CPU synchronous Actor-Critic:800 updates,64 episodes/update,1-step TD,gamma1; exact_success before=0.250000, after=0.997396, learned_V=[1.0043376684188843, 0.0, 1.000688910484314], true_current_V=[0.9973962306976318, 0.0, 0.9984991550445557], max_value_error=0.006941
+三种决策状态为start/first_action0/first_action1，第二步后terminal；没有共享网络、异步worker、Gym或A3C成绩复现。

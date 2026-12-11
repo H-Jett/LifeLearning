@@ -1,0 +1,8 @@
+torch=2.8.0a0+5228986c39.nv25.05, transformers=4.55.2; CPU FP32, random tiny HF, actual pixels and model forward
+visual cache: requests=3, hits=1, misses=2, exact_vs_recompute_errors=[0.0, 0.0, 0.0]
+two images have identical placeholder IDs=True, different_content_keys=True, wrong_image_feature_logits_error=0.417785
+key invalidation checks=['vision_revision', 'projector_revision', 'processor', 'feature_layer', 'namespace']; metadata labels not actual weight-change experiments
+feature tensor payload bytes=1024; unbounded teaching dictionary, no eviction policy
+actual KV prefix branches: original_length=5, branch_lengths=[7, 7], logits_errors=[2.9802322387695312e-08, 5.960464477539063e-08]
+copy.deepcopy复制K/V作隔离，未实现共享页/refcount/零复制；参考重算另跑，命中计数不代表整个程序只调用两次视觉塔。
+未运行vLLM/SGLang APC、时延/并发或命中率工作负载压测；无随机模型语义质量结论。

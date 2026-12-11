@@ -1,0 +1,5 @@
+actual population-std group advantages: [[-0.9999999800000003, -0.9999999800000003, 0.9999999800000003, 0.9999999800000003], [0.0, 0.0, 0.0, 0.0]]
+actual CPU 100 fresh group updates,prompts2,G8,SGD.3,betaKL0,no critic: exact_success .5->[0.9673954192361399, 0.9644981830703984]
+actual length1/4 objective gradients: sequence_mean=[-0.5, 0.5], global_token_mean=[-0.2, 0.8]
+exact current-distribution expectation: nonnegative_k3=[0.5837092681258449, 0.09500362924573569], E[k3]=0.192745, new_reference_KL=0.192745
+组std是本例population约定；一次新数据更新不检验off-policy多epoch修正，无DeepSeek/TRL/LLM性能复现。

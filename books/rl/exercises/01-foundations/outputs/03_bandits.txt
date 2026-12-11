@@ -1,0 +1,6 @@
+actual CPU stationary 3-arm Bernoulli: means=[.2,.5,.8], 100 independent seeds x1000 pulls
+greedy: pseudo_regret_mean=600.000, across_seed_SE=0.000, realized_reward_mean=202.500
+epsilon: pseudo_regret_mean=47.706, across_seed_SE=1.810, realized_reward_mean=751.640
+optimistic: pseudo_regret_mean=32.562, across_seed_SE=8.904, realized_reward_mean=766.370
+ucb: pseudo_regret_mean=38.445, across_seed_SE=0.644, realized_reward_mean=760.500
+pseudo-regret用已知均值评估而非用于agent；argmax确定性打破平局使零初始化纯贪心卡在arm0。无非平稳或LLM复现。

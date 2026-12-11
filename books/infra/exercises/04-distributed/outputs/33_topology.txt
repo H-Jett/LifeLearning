@@ -1,0 +1,20 @@
+nvidia-smi topo -m: physical GPU matrix
+GPU GPU0 GPU1 GPU2 GPU3 GPU4 GPU5
+GPU0 X PXB PXB PXB PXB PXB
+GPU1 PXB X PIX PXB PXB PXB
+GPU2 PXB PIX X PXB PXB PXB
+GPU3 PXB PXB PXB X PIX PXB
+GPU4 PXB PXB PXB PIX X PXB
+GPU5 PXB PXB PXB PXB PXB X
+observed off-diagonal path codes=['PIX', 'PXB']
+nvidia-smi topo -p2p r: read capability, not transfer performance
+GPU GPU0 GPU1 GPU2 GPU3 GPU4 GPU5
+GPU0 X OK OK OK OK OK
+GPU1 OK X OK OK OK OK
+GPU2 OK OK X OK OK OK
+GPU3 OK OK OK X OK OK
+GPU4 OK OK OK OK X OK
+GPU5 OK OK OK OK OK X
+visible CUDA devices=2
+visible pair 0->1: peer_access=True; reverse=True
+拓扑标签和 P2P 能力不证明 NCCL 选用该路径；未测多机、rail、IB 或 NVSHMEM。

@@ -1,0 +1,3 @@
+actual CPU tiny HF DPO:2 opposite-context pairs,answer2 tokens including EOS6,beta.2,Adam.003,200 steps; loss 0.693147->0.001928
+actual chosen_sequence_logp before=[-4.083117485046387, -4.2093377113342285], after=[-0.08585967868566513, -0.7682639360427856], rejected_after=[-31.41207504272461, -32.09484100341797], relative_margins=[31.251798629760742, 31.372278213500977], first_answer_argmax=[3, 4], reference_grad=None
+没有把prompt概率加入序列logp；相同2-token答案的sum不能验证变长mean/sum差异。无真实偏好或通用语义质量结论。

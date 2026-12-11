@@ -1,0 +1,8 @@
+GPU=NVIDIA GeForce RTX 5090; torch=2.8.0a0+5228986c39.nv25.05; triton=3.3.0
+shape=[3, 1], layout=contiguous, x_stride=(1, 1), mask_stride=(1, 1), max_error=0.000e+00; finite/row_sum/all-masked/input-unchanged PASS
+shape=[7, 33], layout=slice, x_stride=(66, 2), mask_stride=(66, 2), max_error=1.192e-07; finite/row_sum/all-masked/input-unchanged PASS
+shape=[5, 257], layout=transpose, x_stride=(1, 5), mask_stride=(1, 5), max_error=5.960e-08; finite/row_sum/all-masked/input-unchanged PASS
+shape=[4, 2048], layout=contiguous, x_stride=(2048, 1), mask_stride=(2048, 1), max_error=1.192e-07; finite/row_sum/all-masked/input-unchanged PASS
+shape=[0, 33], layout=contiguous, x_stride=(33, 1), mask_stride=(33, 1), max_error=0.000e+00; finite/row_sum/all-masked/input-unchanged PASS
+CPU contract rejection PASS
+本章自拟规格，不是平台原题提交；仅前向功能验证，无性能排名/反向/NaN或Inf输入支持。

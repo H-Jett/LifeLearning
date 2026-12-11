@@ -1,0 +1,9 @@
+causal=False: stable merge max_abs_error=8.882e-16; naive mean fails
+causal=True: stable merge max_abs_error=2.550e-16; naive mean fails
+token-local LayerNorm forward matches exactly; hidden dimension remains complete
+DP group through rank0=[0, 8]
+PP group through rank0=[0, 4]
+TP group through rank0=[0, 2]
+CP group through rank0=[0, 1]
+logical world=16; batch=2 sequences * 4 microbatches * DP2 = 16 sequences, not 32
+CPU float64 单进程模型；无真实 CP/SP 通信、反向或性能测试。

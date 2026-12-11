@@ -1,0 +1,7 @@
+normal, capacity=None: assigned=[6, 6, 4], kept=[6, 6, 4], dropped_assignments=0, grad_error=2.220e-16
+normal, capacity=6: assigned=[6, 6, 4], kept=[6, 6, 4], dropped_assignments=0, grad_error=2.220e-16
+unused-expert, capacity=None: assigned=[8, 8, 0], kept=[8, 8, 0], dropped_assignments=0, grad_error=4.441e-16
+unused-expert, capacity=6: assigned=[8, 8, 0], kept=[6, 6, 0], dropped_assignments=4, grad_error=2.220e-16
+逐 token 真源与分专家 index_add：输出/输入梯度/专家梯度/选中 gate 梯度均对齐。
+容量策略：每专家按 token/slot 顺序保留前 C 项，丢弃后不重归一化。
+CPU float64 单进程；未训练 router、未运行 EP/all-to-all，不评价模型质量或性能。

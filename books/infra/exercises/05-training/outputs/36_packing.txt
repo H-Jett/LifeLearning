@@ -1,0 +1,6 @@
+DistributedSampler drop_last=False: visits=18, unique=17, repeated=1, missing=0; epoch shuffle changes
+DistributedSampler drop_last=True: visits=15, unique=15, repeated=0, missing=2; epoch shuffle changes
+isolated packing: padded_slots=24, packed_slots=16, input_tokens=16, effective_targets=12
+global mean CE: independent=12.056728060, packed=12.056728060
+without document isolation: max logit difference=1.272419; negative example detected
+CPU float64、内存中四篇随机文档；无 TB IO、worker 吞吐或训练性能评测。

@@ -1,0 +1,3 @@
+actual exact J=0.220655, grad=[0.09933145495594292, 0.1321035262283419], sample REINFORCE grad=[0.09875741766958859, 0.13134009887546969], max_error=0.000763, n=50000
+actual CPU 200 REINFORCE updates,batch256,SGD.3, gamma1: exact expected reward before=0.220655, after=0.957525, action1_probabilities=[0.9787854243231765, 0.9782785486267975]
+state=(time,history)，策略只使用time；奖励仅两步均选1时为1，无baseline或critic、无控制benchmark。

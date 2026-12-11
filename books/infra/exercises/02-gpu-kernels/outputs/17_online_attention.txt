@@ -1,0 +1,8 @@
+GPU=NVIDIA GeForce RTX 5090, torch=2.8.0a0+5228986c39.nv25.05, triton=3.3.0
+N=1/33/67/128，D=32/64，双向/因果：全部与 float64 对照通过
+未来 V 扰动不影响首 query：通过
+
+单次前向新增 PyTorch allocated 峰值；不是总显存/保留缓存
+N=512, dense_peak=2228224B, online_peak=131072B, one_score_matrix=1048576B
+N=1024, dense_peak=8650752B, online_peak=262144B, one_score_matrix=4194304B
+只验证前向与分块存储；没有实现或测量 FlashAttention-2/3 的完整优化。

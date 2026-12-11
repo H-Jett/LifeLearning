@@ -1,0 +1,6 @@
+exact Bernoulli p=.8 none: baseline=0.000, mean_gradient=0.160000, single_sample_variance=0.006400
+exact Bernoulli p=.8 value: baseline=0.800, mean_gradient=0.160000, single_sample_variance=0.057600
+exact Bernoulli p=.8 optimal_scalar: baseline=0.200, mean_gradient=0.160000, single_sample_variance=0.000000
+action-dependent baseline=reward: mean_gradient=0.000000 vs true=0.160000
+exact batch2: own-batch mean baseline gradient=0.080000; leave-one-out baseline gradient=0.160000
+解析式枚举而非LLM训练。价值基线可增方差，本例最小方差基线0.2，而V=0.8。

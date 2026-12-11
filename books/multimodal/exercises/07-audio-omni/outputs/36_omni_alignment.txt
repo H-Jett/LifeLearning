@@ -1,0 +1,5 @@
+actual CPU timeline: audio=40, video=4x4 patches, fused_length=56, time_range=[0.000,0.975] seconds
+first interleaved records: [('audio', 0.0), ('video', 0.0), ('video', 0.0), ('video', 0.0), ('video', 0.0), ('audio', 0.025), ('audio', 0.05), ('audio', 0.075)]
+common clock shift invariance max_error=3.331e-16
+negative control local index as seconds: attention_logit_max_error=7.690731
+尚未运行Omni权重、输入编码器、Talker、codec或波形生成；所有rate/频率都是本实验设定。

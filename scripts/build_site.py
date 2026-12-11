@@ -11,7 +11,7 @@
      → **仓库改名时只改 books.yml 一行**。
   4. **配色下发**：每本书一套专属配色（books.yml 的 palette），由本脚本生成
      `books/<slug>/docs/assets/palette.css` 与 `books/<slug>/overrides/main.html`，
-     保证「网页主题 / 索引卡片 / 手机地址栏」三处颜色一致；并**查重**，两本书不许撞色。
+     保证「网页主题 / 索引卡片 / 手机地址栏」三处颜色一致，并在每个书架内查重。
   5. **PWA**：书架级 manifest + service worker（scope 覆盖整个站点），
      手机可「添加到主屏幕」、独立窗口打开、离线可读。
 
@@ -169,10 +169,10 @@ OVERRIDES_MAIN = """{{% extends "base.html" %}}
     **刻意不显示书架名**——书的页面不跟仓库/书架的标题绑定，
     书架以后改名，书这边一个字都不用动。 #}}
 {{% block announce %}}
-  <a class="shelf-back" href="{base}" title="返回书架，查看全部书目">
+  <a class="shelf-back" href="{base}#{shelf}" title="查看同一书架的书目">
     <span class="shelf-back__mark">🧐</span>
     <span class="shelf-back__text">返回书架</span>
-    <span class="shelf-back__cta">全部书目 →</span>
+    <span class="shelf-back__cta">同类书目 →</span>
   </a>
 {{% endblock %}}
 
@@ -227,7 +227,7 @@ def book_generated_files(book: dict, base_path: str) -> dict[Path, str]:
             accent_light=mix(accent, "#FFFFFF", 0.30),
         ),
         book_dir / "overrides" / "main.html": OVERRIDES_MAIN.format(
-            banner=GENERATED_BANNER, base=base_path,
+            banner=GENERATED_BANNER, base=base_path, shelf=html.escape(book["shelf"], quote=True),
             app_title=book["title"], primary=primary,
         ),
     }
@@ -274,7 +274,7 @@ def build_book(book: dict, base_url: str, skip_checks: bool, build: bool) -> Non
     out = SITE_DIR / book["slug"]
     env = dict(os.environ,
                BOOK_SITE_URL=f"{base_url}{book['slug']}/",
-               SHELF_URL=base_url)          # 供 extra.homepage：点站名/logo 回书架
+               SHELF_URL=f"{base_url}#{book['shelf']}")
     log.info("  $ mkdocs build --strict  (BOOK_SITE_URL=%s)", env["BOOK_SITE_URL"])
     subprocess.run(["mkdocs", "build", "--strict", "-d", str(out)],
                    cwd=book_dir, env=env, check=True)
@@ -429,6 +429,9 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
   }}
   .wrap {{ max-width: 860px; margin: 0 auto; padding: 56px 20px 80px; }}
   header {{ margin-bottom: 36px; }}
+  nav {{ display: flex; gap: 1.5rem; margin-top: 1rem; }}
+  nav a {{ color: inherit; text-underline-offset: .2em; }}
+  section + section {{ margin-top: 2.5rem; }}
   h1 {{ font-size: 28px; margin: 0 0 8px; letter-spacing: -.01em; }}
   .tagline {{ color: var(--muted); font-size: 15px; margin: 0 0 14px; }}
   .desc {{ color: var(--muted); font-size: 14.5px; max-width: 62ch; margin: 0; }}
@@ -444,7 +447,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
   a.card::before {{
     content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--accent);
   }}
-  .card h2 {{ font-size: 19px; margin: 0 0 4px; }}
+  .card h3 {{ font-size: 19px; margin: 0 0 4px; }}
   .card .sub {{ color: var(--muted); font-size: 13.5px; margin: 0 0 10px; }}
   .card p {{ font-size: 14px; margin: 0 0 12px; }}
   .meta {{ display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 12.5px; }}
@@ -468,9 +471,10 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
     <h1>{site_title}</h1>
     <p class="tagline">{site_tagline}</p>
     <p class="desc">{site_description}</p>
+    <nav aria-label="选择书架">{shelf_links}</nav>
   </header>
-  <main class="grid">
-{cards}
+  <main>
+{sections}
   </main>
   <footer>
     源码与勘误：<a href="{repo_url}">{repo_short}</a>
@@ -488,7 +492,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 """
 
 CARD_TEMPLATE = """    <a class="card" href="{slug}/" style="--accent: {accent}">
-      <h2>{title}</h2>
+      <h3>{title}</h3>
       <p class="sub">{subtitle}</p>
       <p>{description}</p>
       <div class="meta">
@@ -498,17 +502,40 @@ CARD_TEMPLATE = """    <a class="card" href="{slug}/" style="--accent: {accent}"
     </a>"""
 
 
-def render_index(cfg: dict, base_path: str) -> None:
+def group_books(cfg: dict) -> dict[str, list[dict]]:
+    shelves = {key: [] for key in cfg["shelves"]}
+    slugs = set()
+    for book in cfg["books"]:
+        slug = book["slug"]
+        if slug in slugs:
+            raise ValueError(f"书目路径重复: {slug}")
+        if book.get("shelf") not in shelves:
+            raise ValueError(f"{slug}: 请在 books.yml 中指定已登记的书架")
+        slugs.add(slug)
+        shelves[book["shelf"]].append(book)
+    return shelves
+
+
+def render_index(cfg: dict, base_path: str, shelves: dict[str, list[dict]]) -> None:
     e = lambda s: html.escape(str(s), quote=True)
-    cards = "\n".join(
-        CARD_TEMPLATE.format(
-            slug=e(b["slug"]), accent=e(b["palette"]["primary"]),
-            title=e(b["title"]), subtitle=e(b.get("subtitle", "")),
-            description=e(b.get("description", "")),
-            status=e(b.get("status", "")), progress=e(b.get("progress", "")),
+    links, sections = [], []
+    for key, books in shelves.items():
+        name = e(cfg["shelves"][key])
+        anchor = e(key)
+        links.append(f'<a href="#{anchor}">{name}</a>')
+        cards = "\n".join(
+            CARD_TEMPLATE.format(
+                slug=e(b["slug"]), accent=e(b["palette"]["primary"]),
+                title=e(b["title"]), subtitle=e(b.get("subtitle", "")),
+                description=e(b.get("description", "")),
+                status=e(b.get("status", "")), progress=e(b.get("progress", "")),
+            )
+            for b in books
         )
-        for b in cfg["books"]
-    )
+        sections.append(
+            f'<section id="{anchor}"><h2>{name}</h2>\n<div class="grid">\n'
+            f'{cards}\n</div></section>'
+        )
     repo_url = cfg.get("repo_url", "")
     page = INDEX_TEMPLATE.format(
         site_title=e(cfg.get("site_title", "书架")),
@@ -517,7 +544,7 @@ def render_index(cfg: dict, base_path: str) -> None:
         theme_color=e(cfg.get("app_theme_color", "#2C2C2A")),
         app_short_name=e(cfg.get("app_short_name", cfg.get("site_title", ""))),
         repo_url=e(repo_url), repo_short=e(repo_url.replace("https://github.com/", "")),
-        base_path=e(base_path), cards=cards,
+        base_path=e(base_path), shelf_links="\n".join(links), sections="\n".join(sections),
     )
     (SITE_DIR / "index.html").write_text(page, encoding="utf-8")
     (SITE_DIR / ".nojekyll").write_text("", encoding="utf-8")
@@ -539,7 +566,9 @@ def main() -> int:
     base_url = cfg["base_url"]
     base_path = urlparse(base_url).path or "/"
 
-    check_palettes(cfg["books"])
+    shelves = group_books(cfg)
+    for shelf_books in shelves.values():
+        check_palettes(shelf_books)
 
     books = cfg["books"]
     if args.only:
@@ -564,7 +593,7 @@ def main() -> int:
         build_book(b, base_url, args.skip_checks, build)
 
     if build:
-        render_index(cfg, base_path)   # 索引始终按 books.yml 全量渲染，即使只构建了一本
+        render_index(cfg, base_path, shelves)
         emit_pwa(cfg, base_path)
         log.info("完成：site/ 下 %d 本书 + 索引页 + PWA", len(cfg["books"]))
     else:

@@ -1,0 +1,6 @@
+torch=2.8.0a0+5228986c39.nv25.05, triton=3.3.0, GPU=NVIDIA GeForce RTX 5090
+forward and dx/dresidual/dweight: N=1/33/256, random/zero; FP32 finite-difference gradcheck passed
+full model train step fused=False: median wall ms=0.5807
+full model train step fused=True: median wall ms=0.5797
+model output/gradient/one SGD update match; baseline/fused ratio=1.002
+基线为PyTorch residual+F.rms_norm；双方均eager、FP32、一阶训练。无compile/AMP/多GPU或长期质量结论。

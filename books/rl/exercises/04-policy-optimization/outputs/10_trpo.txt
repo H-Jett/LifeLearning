@@ -1,0 +1,4 @@
+actual CPU local quadratic=0.010000, exact_old_new_KL=0.010073, budget=0.01
+actual accepted backtrack_fraction=0.500, KL=0.002511, exact_expected_reward before=0.889585, after=0.950349
+negative control large unconstrained gradient step: KL=8.034225, probs=[1.8054880210940159e-09, 0.7732055016295768, 0.2267944965649352]
+只解单状态bandit的2维局部问题，显式Hessian/solve；没有大网络CG、状态分布变化或TRPO控制性能复现。

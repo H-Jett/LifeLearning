@@ -1,0 +1,11 @@
+GPU=NVIDIA GeForce RTX 5090, torch=2.8.0a0+5228986c39.nv25.05, transformers=4.55.2; FP32, eager attention, random tiny models
+size=32, patches=16, language_sequence=20, freeze_vision=False: param_bytes=684800, grad_if_all_trainable_used=684800, actual_grad_bytes=550400, Adam_moment_bytes=1100800, part_bytes={'vision_tower': 322560, 'multi_modal_projector': 33280, 'language_model': 312576, 'lm_head': 16384}
+  FP32 batch=2 full_step: start_allocated_MiB=17.996, peak_allocated_MiB=19.311, peak_reserved_MiB=24.000, loss=3.592991; effective_targets=4
+size=64, patches=64, language_sequence=68, freeze_vision=False: param_bytes=697088, grad_if_all_trainable_used=697088, actual_grad_bytes=562688, Adam_moment_bytes=1125376, part_bytes={'vision_tower': 334848, 'multi_modal_projector': 33280, 'language_model': 312576, 'lm_head': 16384}
+  FP32 batch=2 full_step: start_allocated_MiB=18.105, peak_allocated_MiB=20.517, peak_reserved_MiB=26.000, loss=3.744245; effective_targets=4
+size=128, patches=256, language_sequence=260, freeze_vision=False: param_bytes=746240, grad_if_all_trainable_used=746240, actual_grad_bytes=611840, Adam_moment_bytes=1223680, part_bytes={'vision_tower': 384000, 'multi_modal_projector': 33280, 'language_model': 312576, 'lm_head': 16384}
+  FP32 batch=2 full_step: start_allocated_MiB=18.537, peak_allocated_MiB=36.481, peak_reserved_MiB=52.000, loss=3.571587; effective_targets=4
+size=128, patches=256, language_sequence=260, freeze_vision=True: param_bytes=746240, grad_if_all_trainable_used=362240, actual_grad_bytes=362240, Adam_moment_bytes=724480, part_bytes={'vision_tower': 384000, 'multi_modal_projector': 33280, 'language_model': 312576, 'lm_head': 16384}
+  FP32 batch=2 full_step: start_allocated_MiB=18.055, peak_allocated_MiB=32.086, peak_reserved_MiB=52.000, loss=3.568719; effective_targets=4
+每次trial函数结束释放对象，但allocator reserved可保留前次缓存；allocated与reserved不得混用。
+无AMP/checkpoint/offload/分布式，未测生产模型容量或吞吐；随机loss不代表语义质量。

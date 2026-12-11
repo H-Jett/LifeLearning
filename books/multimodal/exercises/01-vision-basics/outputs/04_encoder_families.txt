@@ -1,0 +1,17 @@
+device=cuda:0, torch=2.8.0a0+5228986c39.nv25.05, transformers=4.55.2
+A) 只改负 pair logit[0,1]，观察正 pair logit[0,0] 的梯度
+negative=-1.0 CLIP   loss=0.048587 grad_positive=-0.023713
+negative=-1.0 SigLIP loss=0.440190 grad_positive=-0.059601
+negative= 3.0 CLIP   loss=0.680925 grad_positive=-0.194621
+negative= 3.0 SigLIP loss=1.807853 grad_positive=-0.059601
+
+B) SigLIP 按列分块，与完整矩阵和 BCEWithLogits 对照
+full_loss=3.06628422 chunked_loss=3.06628422
+loss_diff=0.000e+00 gradient_max_diff=0.000e+00
+只是验证加法可分块；保留全部 autograd 图的写法不保证训练峰值显存下降。
+
+C) 随机初始化的小视觉塔：image=32×32, patch=8, hidden=64, layers=2
+CLIP   sequence=(1, 17, 64) pooled=(1, 64) patches=(1, 16, 64)
+SigLIP sequence=(1, 16, 64) pooled=(1, 64) patches=(1, 16, 64)
+DINOv2 sequence=(1, 17, 64) pooled=(1, 64) patches=(1, 16, 64)
+形状检查全部通过；随机权重没有图文对齐或视觉识别能力，EVA 未做前向实验。

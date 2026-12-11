@@ -1,0 +1,9 @@
+device=cuda, torch=2.8.0a0+5228986c39.nv25.05, transformers=4.55.2
+linear: output=[2, 7, 48], parameters=1584, affine_midpoint_error=0.000000
+MLP: output=[2, 7, 48], parameters=3936, affine_midpoint_error=0.205711
+HF Q-Former: input_N=7, query_Q=4, output=[2, 4, 32], feature_grad_norm=0.040945, permutation_error=1.192e-07
+HF Q-Former: input_N=19, query_Q=4, output=[2, 4, 32], feature_grad_norm=0.024859, permutation_error=5.960e-08
+gated cross-attention: gate=0.0, text_length=5, identity_diff=0.000000, gate_grad=48.239746, visual_grad_norm=0.000000
+gated cross-attention: gate=0.5, text_length=5, identity_diff=0.521068, gate_grad=79.097939, visual_grad_norm=12.471933
+frozen downstream: projector_grad_norm=0.485261, frozen_parameter_grad=None; detach blocks upstream graph
+全部随机权重/特征；Q-Former用真实接口，其余为最小机制。未做预训练/完整Flamingo/质量/速度实验。

@@ -1,0 +1,9 @@
+transformers=4.55.2; actual PreTrainedTokenizerFast, toy whitespace vocabulary
+expanded_tokens=['[BOS]', '[SYSTEM]', 'use', 'visual', 'evidence', '[END]', '[USER]', '[IMG]', '[IMG]', 'read', 'word', '[END]', '[ASSISTANT]', 'BLUE', '[END]', '[USER]', 'sum', 'bars', '4', '7', '[END]', '[ASSISTANT]', '11', '[END]']
+assistant_targets=['BLUE', '[END]', '11', '[END]'], count=4, after_shift=4, image_placeholders=2
+negative template trailing whitespace inside generation: target_count=11, includes_user_marker=True; char-offset boundary regression detected
+truncate to first 10 positions: effective_targets=0; must reject/handle explicitly, not compute empty mean
+800x400 ->448x224 ->center crop224: original_box=[240.0, 100.0, 400.0, 220.0], mapped_box=[22.400000000000006, 56.00000000000001, 112.00000000000003, 123.20000000000002], inverse_max_error=0.000e+00
+left edge box after crop/clipping=[0.0, 0.0, 0.0, 56.00000000000001]; empty visible region=True, old grounding answer invalid
+controlled chart metadata bars=[4, 7], derived_answer=11; labels from supplied metadata, not model reading an actual chart
+BLUE/11为受控符号目标；未运行OCR/图表模型，未使用预训练VLM词表/processor，未调用外部教师。

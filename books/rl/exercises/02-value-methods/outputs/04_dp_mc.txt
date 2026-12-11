@@ -1,0 +1,5 @@
+actual CPU equal-policy V=[0.         0.05682773 0.23739496 0.58182773 0.        ]; policy_iteration stable_after=2 evaluations, actions=[1 1 1], optimal_V=[0.    0.715 0.85  1.    0.   ]
+actual first-visit MC state=1: visits=20000, mean=0.051856, SE=0.002099, exact=0.056828
+actual first-visit MC state=2: visits=9996, mean=0.226437, SE=0.004383, exact=0.237395
+actual first-visit MC state=3: visits=6640, mean=0.566955, SE=0.006207, exact=0.581828
+DP知道模型，MC只用采样奖励；全部episode自然吸收结束，无截断当终止。未运行Gym/Atari。

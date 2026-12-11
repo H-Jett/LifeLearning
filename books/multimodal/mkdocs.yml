@@ -1,0 +1,179 @@
+site_name: 多模态入门：给 LLM 工程师的一本书
+site_description: 从纯文本 LLM 出发、边学边记、力求正确的多模态入门书
+site_url: !ENV [BOOK_SITE_URL, "http://127.0.0.1:8000/"]   # 由 scripts/build_site.py 按 books.yml 注入
+
+# 仓库链接：右上角显示 GitHub 图标 + 每页右上"编辑此页"
+repo_url: https://github.com/H-Jett/LifeLearning
+repo_name: H-Jett/LifeLearning
+edit_uri: edit/main/books/multimodal/docs/
+
+theme:
+  name: material
+  custom_dir: overrides        # PWA 注入（manifest / SW / 地址栏配色），由 build_site.py 生成
+  favicon: assets/favicon.svg
+  language: zh
+  icon:
+    repo: fontawesome/brands/github
+  palette:
+    # 亮色 / 暗色切换
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: 切换到暗色
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到亮色
+  features:
+    - navigation.instant           # 站内跳转不整页刷新，手机上体感接近 app
+    - navigation.instant.prefetch  # 悬停即预取（桌面端受益，触屏无副作用）
+    - navigation.instant.progress  # 慢网络下显示顶部进度条
+    - header.autohide              # 小屏下滚时收起页头，让出阅读区
+    - navigation.indexes    # 允许"章"节点本身是一个页面，补充内容缩进其下
+    - navigation.footer     # 页脚上一页/下一页翻页
+    - content.action.edit   # 每页"在 GitHub 上编辑"
+    - navigation.top        # 回到顶部
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy     # 代码块一键复制
+
+# 书内容放在 docs/（MkDocs 默认文档目录）。GitHub 上照样能浏览 docs/ 里的 .md，
+# 二者共用同一批文件，零内容重复。exercises/ 里的可运行代码留在仓库根，通过
+# scripts/sync_code.py 内联进章节，所以任何 Markdown 阅读器都能直接看到代码。
+
+# 只用 GitHub / 阅读器 / MkDocs 三边通用的可移植 Markdown 扩展。
+markdown_extensions:
+  - toc:
+      permalink: true
+  - tables
+  - footnotes
+  - admonition
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+plugins:
+  - search:
+      lang: zh
+
+nav:
+  - 首页: index.md
+  - 学习路线图: roadmap.md
+  - 术语表: glossary.md
+  - 第一部分 · 视觉表征基础:
+      - chapters/01-vision-basics/00-intro.md
+      - 第 1 章 · 图像如何变成 token: chapters/01-vision-basics/01-image-to-tokens.md
+      - 第 2 章 · ViT：把 Transformer 用到图像上: chapters/01-vision-basics/02-vit.md
+      - 第 3 章 · CLIP：对比学习怎么把图文对齐: chapters/01-vision-basics/03-clip.md
+      - 第 4 章 · 视觉编码器家族: chapters/01-vision-basics/04-encoder-families.md
+      - 第 5 章 · 预处理与分辨率: chapters/01-vision-basics/05-preprocessing.md
+      - 第一部分小结: chapters/01-vision-basics/summary.md
+      - 🛠 实战项目 1 · 图像 token 预算计算器: chapters/01-vision-basics/P1-token-budget.md
+  - 第二部分 · VLM架构:
+      - chapters/02-vlm-architecture/00-intro.md
+      - 第 6 章 · 连接器三条路线: chapters/02-vlm-architecture/06-connectors.md
+      - 第 7 章 · LLaVA系: chapters/02-vlm-architecture/07-llava.md
+      - 第 8 章 · 动态分辨率: chapters/02-vlm-architecture/08-dynamic-resolution.md
+      - 第 9 章 · 位置编码、多图与视频: chapters/02-vlm-architecture/09-positions-video.md
+      - 第 10 章 · 主流模型拆解对比: chapters/02-vlm-architecture/10-model-interfaces.md
+      - 第 11 章 · 视觉token压缩: chapters/02-vlm-architecture/11-token-compression.md
+      - 第二部分小结: chapters/02-vlm-architecture/summary.md
+      - 🛠 实战项目 2 · 手搓mini-VLM: chapters/02-vlm-architecture/P2-mini-vlm.md
+  - 第三部分 · 多模态训练范式:
+      - chapters/03-training-paradigms/00-intro.md
+      - 第 12 章 · 训练阶段与冻结策略: chapters/03-training-paradigms/12-training-stages.md
+      - 第 13 章 · 多模态数据管线: chapters/03-training-paradigms/13-data-pipeline.md
+      - 第 14 章 · 指令数据构造: chapters/03-training-paradigms/14-instruction-data.md
+      - 第 15 章 · 偏好对齐与幻觉: chapters/03-training-paradigms/15-preference-grounding.md
+      - 第 16 章 · 评测体系: chapters/03-training-paradigms/16-evaluation.md
+  - 第四部分 · 多模态训练工程:
+      - chapters/04-training-engineering/00-intro.md
+      - 第 17 章 · 显存预算: chapters/04-training-engineering/17-memory-budget.md
+      - 第 18 章 · 变长视觉token: chapters/04-training-engineering/18-variable-tokens.md
+      - 第 19 章 · 并行策略: chapters/04-training-engineering/19-parallel-strategies.md
+      - 第 20 章 · 数据吞吐: chapters/04-training-engineering/20-data-throughput.md
+      - 第 21 章 · 稳定性与调试: chapters/04-training-engineering/21-stability-debugging.md
+      - 第 22 章 · MFU与性能剖析: chapters/04-training-engineering/22-mfu-profiling.md
+      - 🛠 实战项目 3 · 训一个VLM: chapters/04-training-engineering/P3-vlm-sft.md
+  - 第五部分 · 多模态推理与部署:
+      - chapters/05-inference/00-intro.md
+      - 第 23 章 · VLM推理特征: chapters/05-inference/23-vlm-inference.md
+      - 第 24 章 · 缓存与复用: chapters/05-inference/24-cache-reuse.md
+      - 第 25 章 · 引擎支持: chapters/05-inference/25-engine-support.md
+      - 第 26 章 · 量化与端侧: chapters/05-inference/26-quantization-edge.md
+      - 🛠 实战项目 4 · VLM服务压测: chapters/05-inference/P4-serving-bench.md
+  - 第六部分 · 扩散与统一模型:
+      - chapters/06-generation/00-intro.md
+      - 第 27 章 · 生成范式总览: chapters/06-generation/27-generation-families.md
+      - 第 28 章 · 扩散基础: chapters/06-generation/28-ddpm-basics.md
+      - 第 29 章 · 采样加速: chapters/06-generation/29-sampling-acceleration.md
+      - 第 30 章 · 架构演进: chapters/06-generation/30-architecture-evolution.md
+      - 第 31 章 · 条件与可控: chapters/06-generation/31-conditioning-control.md
+      - 第 32 章 · 视频生成: chapters/06-generation/32-video-generation.md
+      - 第 33 章 · 理解与生成统一: chapters/06-generation/33-unified-understanding-generation.md
+      - 🛠 实战项目 5 · 从零实现扩散: chapters/06-generation/P5-ddpm.md
+  - 第七部分 · 音频、全模态与实战:
+      - chapters/07-audio-omni/00-intro.md
+      - 第 34 章 · 语音表征与ASR: chapters/07-audio-omni/34-audio-asr.md
+      - 第 35 章 · Speech LLM: chapters/07-audio-omni/35-speech-llm.md
+      - 第 36 章 · Omni模型: chapters/07-audio-omni/36-omni.md
+      - 第 37 章 · 从零训一个mini-VLM: chapters/07-audio-omni/37-train-mini-vlm.md
+      - 第 38 章 · VLM提速与评测: chapters/07-audio-omni/38-optimize-evaluate.md
+      - 第 39 章 · 面试专题: chapters/07-audio-omni/39-interview.md
+  - 思考题参考答案:
+      - 第 1 章: qa/01-image-to-tokens-qa.md
+      - 第 2 章: qa/02-vit-qa.md
+      - 第 3 章: qa/03-clip-qa.md
+      - 第 4 章: qa/04-encoder-families-qa.md
+      - 第 5 章: qa/05-preprocessing-qa.md
+      - 第 6 章: qa/06-connectors-qa.md
+      - 第 7 章: qa/07-llava-qa.md
+      - 第 8 章: qa/08-dynamic-resolution-qa.md
+      - 第 9 章: qa/09-positions-video-qa.md
+      - 第 10 章: qa/10-model-interfaces-qa.md
+      - 第 11 章: qa/11-token-compression-qa.md
+      - 第 12 章: qa/12-training-stages-qa.md
+      - 第 13 章: qa/13-data-pipeline-qa.md
+      - 第 14 章: qa/14-instruction-data-qa.md
+      - 第 15 章: qa/15-preference-grounding-qa.md
+      - 第 16 章: qa/16-evaluation-qa.md
+      - 第 17 章: qa/17-memory-budget-qa.md
+      - 第 18 章: qa/18-variable-tokens-qa.md
+      - 第 19 章: qa/19-parallel-strategies-qa.md
+      - 第 20 章: qa/20-data-throughput-qa.md
+      - 第 21 章: qa/21-stability-debugging-qa.md
+      - 第 22 章: qa/22-mfu-profiling-qa.md
+      - 第 23 章: qa/23-vlm-inference-qa.md
+      - 第 24 章: qa/24-cache-reuse-qa.md
+      - 第 25 章: qa/25-engine-support-qa.md
+      - 第 26 章: qa/26-quantization-edge-qa.md
+      - 第 27 章: qa/27-generation-families-qa.md
+      - 第 28 章: qa/28-ddpm-basics-qa.md
+      - 第 29 章: qa/29-sampling-acceleration-qa.md
+      - 第 30 章: qa/30-architecture-evolution-qa.md
+      - 第 31 章: qa/31-conditioning-control-qa.md
+      - 第 32 章: qa/32-video-generation-qa.md
+      - 第 33 章: qa/33-unified-understanding-generation-qa.md
+      - 第 34 章: qa/34-audio-asr-qa.md
+      - 第 35 章: qa/35-speech-llm-qa.md
+      - 第 36 章: qa/36-omni-qa.md
+      - 第 37 章: qa/37-train-mini-vlm-qa.md
+      - 第 38 章: qa/38-optimize-evaluate-qa.md
+      - 第 39 章: qa/39-interview-qa.md
+
+extra:
+  homepage: !ENV [SHELF_URL, "/"]
+
+extra_css:
+  - assets/palette.css   # 由 books.yml 下发，勿手改

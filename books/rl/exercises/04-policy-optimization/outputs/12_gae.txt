@@ -1,0 +1,5 @@
+actual CPU lambda=0.0: delta=[1.04 5.9  3.02 3.2 ], advantage=[1.04 5.9  3.02 3.2 ], value_target=[1.54 6.5  3.72 4.  ], finite_sum_error=0.000e+00
+actual CPU lambda=0.95: delta=[1.04 5.9  3.02 3.2 ], advantage=[6.0845 5.9    5.756  3.2   ], value_target=[6.5845 6.5    6.456  4.    ], finite_sum_error=0.000e+00
+actual CPU lambda=1.0: delta=[1.04 5.9  3.02 3.2 ], advantage=[6.35 5.9  5.9  3.2 ], value_target=[6.85 6.5  6.6  4.  ], finite_sum_error=0.000e+00
+negative controls: zero_bootstrap_at_truncation_error=4.500000, continue_trace_across_reset_error=4.921380
+第一段外部截断尾价值5，第二段自然终止；数据为明确fixture，无真实critic/控制性能或最佳lambda声明。

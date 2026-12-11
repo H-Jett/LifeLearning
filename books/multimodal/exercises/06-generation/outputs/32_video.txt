@@ -1,0 +1,9 @@
+clean moving point: raw_adjacent_MSE=0.031250, known_warp_MSE=0.000000, reference_MSE=0.000000, peak_column_trajectory_MAE=0.000000
+independent noise: raw_adjacent_MSE=0.052440, known_warp_MSE=0.019940, reference_MSE=0.009669, peak_column_trajectory_MAE=0.000000
+motion-coherent noise: raw_adjacent_MSE=0.048157, known_warp_MSE=0.000000, reference_MSE=0.008030, peak_column_trajectory_MAE=0.000000
+static first frame repeated: raw_adjacent_MSE=0.000000, known_warp_MSE=0.031250, reference_MSE=0.027344, peak_column_trajectory_MAE=3.500000
+temporal mean3, blur baseline: raw_adjacent_MSE=0.005819, known_warp_MSE=0.008428, reference_MSE=0.012863, peak_column_trajectory_MAE=0.750000
+actual Conv3d future perturbation t>=5: causal_prefix_t0_to4_error=0.0, symmetric_padding_prefix_error=5.984548; not full causal VAE
+ANALYTICAL attention T=8, spatial_tokens=64: joint_score_entries=262144, spatial_then_temporal_entries=36864; factorized attention changes connectivity, not exact same operator
+TOY declared first-frame-preserving compression: pixels=[49,128,128], latent_grid=[13,16,16], positions=3328; formula assumes F=1+k*4, not a specific model config
+未运行视频VAE、CogVideoX/Wan/VideoDDPM、长视频生成、光流网络、FVD或采样性能；周期warp是人为已知运动。

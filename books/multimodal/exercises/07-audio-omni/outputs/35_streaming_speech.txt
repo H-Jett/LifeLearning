@@ -1,0 +1,9 @@
+actual CPU causal Conv1d chunks=[3, 5, 2, 7], output=[1, 6, 17], whole_vs_stream_max_error=0.000e+00
+actual CPU causal Conv1d chunks=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], output=[1, 6, 17], whole_vs_stream_max_error=1.776e-15
+actual CPU causal Conv1d chunks=[17], output=[1, 6, 17], whole_vs_stream_max_error=0.000e+00
+negative control reset history at each chunk: output_error=6.948972
+actual in-memory interruption: generation=1, discarded_buffer_chunks=1, stale_result_drops=1, played=['already-played', 'new-turn-audio']
+这里只处理版本/播放队列，不停止任何模型计算；已播放音频无法撤回。无麦克风/codec/TTS模型或真实打断延迟。
+HYPOTHETICAL serial latency seconds={'chunk_wait': 0.08, 'endpoint_wait': 0.24, 'ASR_compute': 0.04, 'LLM_first': 0.05, 'audio_first_chunk_compute': 0.03, 'network': 0.01, 'playback_buffer': 0.04}, sum=0.490; declared budget, NOT measured
+DECLARED codec budget: duration=10s, frames/s=50, codebooks=8, total_discrete_codes=4000; serialization=4000 positions vs parallel_codebook_heads=500 time positions
+codebook预算不是EnCodec/Moshi配置复现；未训练Speech LLM、测语音质量/真实RTF/音视频同步或服务SLO。

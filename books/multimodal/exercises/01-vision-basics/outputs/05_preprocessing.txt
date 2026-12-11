@@ -1,0 +1,12 @@
+CPU preprocessing: transformers=4.55.2, Pillow=11.2.1
+explicit resize short=224, center_crop=224x224, resample=3, factor=0.00392156862745098
+mean=[0.48145466, 0.4578275, 0.40821073]; std=[0.26862954, 0.26130258, 0.27577711]
+[图片] 本地无缓存，尝试下载示例图 ...
+[图片] 下载完成：assets/sample/cat.jpg
+[图片] 使用示例图 assets/sample/cat.jpg，尺寸 960×686
+common sample: input_WH=(960, 686), output=[1, 3, 224, 224]; functionality only, no semantic scoring
+800x400: aspect resize=448x224 then crop horizontal=[112,336); red marker pixels crop=0, stretch=9856
+normalization independent max_error=1.118e-07; double-rescale max_difference=2.521246
+plain ViT patch=16, grid=14x14, patches=196, dense_score_elements_per_head=38416; arithmetic only, excludes CLS
+plain ViT patch=16, grid=28x28, patches=784, dense_score_elements_per_head=614656; arithmetic only, excludes CLS
+resize/crop可改变可见像素；以上未测OCR、准确率、模型特征或GPU吞吐。

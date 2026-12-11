@@ -1,0 +1,7 @@
+CPU stage mechanics, torch=2.8.0a0+5228986c39.nv25.05; random MLP, MSE targets
+alignment: trainable_parameters=144, loss=0.980640, update_max={'vision': 0.0, 'connector': 0.0010034739971160889, 'language': 0.0}, optimizer_names=['connector.weight', 'connector.bias']
+instruction: trainable_parameters=212, loss=0.976487, update_max={'vision': 0.0, 'connector': 0.0010034739971160889, 'language': 0.0010024458169937134}, optimizer_names=['connector.weight', 'connector.bias', 'language.weight', 'language.bias']
+joint: trainable_parameters=316, loss=0.968241, update_max={'vision': 0.0010027885437011719, 'connector': 0.0010034739971160889, 'language': 0.0010024309158325195}, optimizer_names=['vision.0.weight', 'vision.0.bias', 'connector.weight', 'connector.bias', 'language.weight', 'language.bias']
+freeze with stale grad: AdamW parameter_change=0.101000; clear grad=None then step change=0 PASS
+freeze does not set eval: dropout_train_different=True, eval_same=True; BN running_mean_change=0.300000 under no_grad
+每阶段新建optimizer且先清grad；不保留跨阶段Adam状态。未评估真实对齐/SFT、灾难遗忘或收敛。

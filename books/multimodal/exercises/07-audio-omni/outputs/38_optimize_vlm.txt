@@ -1,0 +1,11 @@
+actual heldout FP32 full: accuracy=1.000000, vs_reference_logit_max_error=0.000000, answer_disagreements=0/120
+actual heldout FP32 feature hit: accuracy=1.000000, vs_reference_logit_max_error=0.000000, answer_disagreements=0/120
+actual heldout BF16 full: accuracy=1.000000, vs_reference_logit_max_error=0.045114, answer_disagreements=0/120
+negative cache mismatch accuracy=0.250000
+feature cache payload for120 requests=491520 bytes; no key lookup, eviction, copying or miss costs timed
+actual batch1 synchronized host timing FP32 visual+connector: median_ms=0.768, group_min=0.758, group_max=0.778
+actual batch1 synchronized host timing FP32 full: median_ms=6.417, group_min=6.406, group_max=6.439
+actual batch1 synchronized host timing FP32 feature hit: median_ms=5.381, group_min=5.351, group_max=5.481
+actual batch1 synchronized host timing BF16 full: median_ms=6.574, group_min=6.556, group_max=6.584
+5 warmups, 5 groups x20, same tiny trained weights/input, eager, GPU=NVIDIA GeForce RTX 5090
+模型forward窗口含CPU调度；不含图片解码/H2D/HTTP/排队/生成token，不是服务TTFT或通用不掉点结论。

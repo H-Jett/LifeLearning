@@ -1,0 +1,4 @@
+mask future-image perturbation position3: preceding_text_error=0.0, earlier_image_position2_change=0.205880, fully_causal_position2_change=0.0
+actual random shared model: text_next_token_targets=1, masked_image_targets=2, text_loss=2.308687, image_loss=2.838570, weighted_gradient_error=4.163e-17, shared_gradient_cosine=0.112767
+constructed conflict: grad_taskA=-2.0, grad_taskB=2.0, equally_weighted_total_grad=0.0
+图像槽是人工离散ID，没有视觉编码器/codebook解码器；未生成图片或训练Janus/Show-o，不推测闭源原生图像产品结构。

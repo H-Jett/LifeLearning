@@ -1,0 +1,7 @@
+CPU preference mechanics, torch=2.8.0a0+5228986c39.nv25.05; two synthetic observation IDs with opposite preferred symbols
+conditional=True, steps=120, beta=.5, loss_first=0.693147, loss_last=0.012747, chosen_probabilities=[0.999838921755123, 0.999838921755123], reference_frozen=True
+conditional=False, steps=120, beta=.5, loss_first=0.693147, loss_last=0.693147, chosen_probabilities=[0.5, 0.5], reference_frozen=True
+constructed relative preference: chosen_prob .4->.35, rejected .3->.1, beta-scaled_margin=0.482540>0; positive margin does not guarantee chosen absolute probability rises
+sequence A token_probs=.8,.8,.8: sum_logp=-0.669431, mean_logp=-0.223144; B token_prob=.6: sum_logp=-0.510826; ranking flips with mean; no DPO reference correction in this illustration
+toy object questions: accuracy=0.666667, precision=0.500000, recall=1.000000; always_no accuracy=0.666667, recall=0
+偏好优化仅拟合两个条件ID的符号，不证明grounding或消除幻觉；未跑奖励模型、PPO、mDPO或RLHF-V。

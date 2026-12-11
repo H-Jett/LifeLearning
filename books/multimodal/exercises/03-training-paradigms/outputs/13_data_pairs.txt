@@ -1,0 +1,5 @@
+same pixels, PNG compression 0/9: file_bytes=6244/120, file_sha_equal=False, decoded_RGB_sha_equal=True
+rows=6, unique_pair_keys=6, unique_image_keys=4, empty_text_ids=['c2']; multiple captions retained
+row-alternating split source overlap=['photo-A', 'photo-B', 'photo-C']; group split rows=4/2, source overlap=[]
+toy near-neighbor graph signals=[0.0, 0.06, 0.12], edges=[(0, 1), (1, 2)], one component=True, endpoint_difference=.12 > threshold=0.07
+pixel hash不处理近重复/EXIF自动方向/语义配对；metadata规则无法判teacher caption是否看图说真话。
